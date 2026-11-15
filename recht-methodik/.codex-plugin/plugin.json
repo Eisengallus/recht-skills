@@ -1,0 +1,32 @@
+{
+  "name": "recht-methodik",
+  "version": "0.0.1",
+  "description": "Juristische Methodenlehre für das deutsche Recht. Prüft die Methode der Rechtsanwendung: Ist der Weg von der Norm zum Ergebnis tragfähig? Kern sind die Auslegungskanones (Wortlaut, Systematik, Historie, Telos) samt Wortlautgrenze und Rangfolge; die Rechtsfortbildung — planwidrige Lücke, vergleichbare Interessenlage, Gesetzes- gegenüber Rechtsanalogie, teleologische Reduktion, Umkehr- und Erst-recht-Schluss, Analogieverbote (Art. 103 Abs. 2 GG); die verfassungs- und unionsrechtskonforme Auslegung; die Relationstechnik (Kläger-, Beklagten-, Beweisstation, Zulässigkeit vor Begründetheit). Use when: „prüfe die Auslegung“, „ist das noch vom Wortlaut gedeckt“, „ist eine Analogie zulässig“, „liegt eine planwidrige Lücke vor“, „baue die Relation“, „schreibe im Gutachtenstil“. Maßgeblich ist, ob der methodische Schritt trägt — nicht, ob das Ergebnis gefällt. Keine Rechtsdienstleistung im Sinne des RDG.",
+  "author": {
+    "name": "Eisengallus",
+    "url": "https://eisengallus.de"
+  },
+  "homepage": "https://eisengallus.de",
+  "repository": "https://github.com/Eisengallus/recht-skills",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "law",
+    "german-law",
+    "deutsches-recht",
+    "methodenlehre",
+    "legal-methodology",
+    "statutory-interpretation",
+    "analogy",
+    "subsumption",
+    "critical-thinking"
+  ],
+  "skills": ".",
+  "interface": {
+    "displayName": "Methodik-Skill für das deutsche Recht (recht-methodik)",
+    "shortDescription": "Prüft die METHODE der Rechtsanwendung: Auslegungskanones und Wortlautgrenze, Analogie und teleologische Reduktion samt Analogieverboten, verfassungs- und unionsrechtskonforme Auslegung, Relationstechnik, Gutachten- gegenüber Urteilsstil.",
+    "developerName": "Eisengallus",
+    "category": "Legal",
+    "websiteURL": "https://eisengallus.de"
+  }
+}
