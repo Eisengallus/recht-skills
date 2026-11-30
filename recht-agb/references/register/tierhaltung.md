@@ -73,8 +73,8 @@ der Prüfung.
 **Verwandte/abweichende Entscheidungen:** VIII ZR 10/92 (20.01.1993, NJW
 1993, 1061 — ausnahmsloses Haustierverbot unwirksam; nicht in der Quelle, die erst 2000 beginnt); VIII ZR 77/03 (Revisibilität der Auslegung verbreiteter
 Formularklauseln); VIII ZR 329/11 und VIII ZR 168/12 (unten). VIII ZB 57/16
-(30.01.2018) betrifft nur den Beschwerdewert einer Klage auf Zustimmung zur
-Tierhaltung, keine Klausel.
+(30.01.2018) betrifft den Beschwerdewert einer Klage auf Zustimmung zur
+Tierhaltung und die nachzuholende Berufungszulassung (Rn. 9 ff.), keine Klausel.
 
 ---
 
@@ -126,7 +126,7 @@ Vorbehalt darf nicht in freies Ermessen münden.
 
 **Verwandte/abweichende Entscheidungen:** VIII ZR 340/06 (oben — Vorbehalt
 mit zu enger Ausnahme); VIII ZR 168/12 (unten — der Senat schließt aus
-dieser Entscheidung a maiore ad minus auf das Generalverbot); VIII ZR 10/92
+dieser Entscheidung a minore ad maius auf das Generalverbot); VIII ZR 10/92
 (20.01.1993; nicht in der Quelle).
 
 ---
@@ -177,7 +177,7 @@ zur Individualvereinbarung: Ein ausgehandeltes Hundeverbot unterliegt nicht §
 307 BGB.
 
 **Verwandte/abweichende Entscheidungen:** VIII ZR 329/11 (oben — die
-Entscheidung, aus der der Senat a maiore ad minus schließt); VIII ZR 340/06 (oben — Kriterienkatalog der Abwägung, Rn. 18 f., hier in Rn. 19 übernommen;
+Entscheidung, aus der der Senat a minore ad maius schließt); VIII ZR 340/06 (oben — Kriterienkatalog der Abwägung, Rn. 18 f., hier in Rn. 19 übernommen;
 Rn. 21 verweist nur allgemein auf die Abwägung nach § 535 Abs. 1 BGB); VIII ZR 10/92 (20.01.1993, NJW 1993, 1061; nicht in der Quelle);
 VIII ZB 57/16 (30.01.2018, Beschwerdewert einer Klage auf Zustimmung zur
-Hundehaltung — verwandt, kein Klauselfall).
+Hundehaltung und nachzuholende Berufungszulassung, Rn. 9 ff. — verwandt, kein Klauselfall).

@@ -182,8 +182,8 @@ grundsätzlich nicht erkennen — eine für sich genommen unauffällige Klausel 
 Zusammenspiel mit einer anderen, isoliert unbedenklichen Regelung trotzdem unwirksam
 sein. Wohnraummiete, Verwender: Klägerin (Vermieterin).
 
-**Verwandte/abweichende Entscheidungen:** Bestätigt den älteren Rechtsentscheid vom
-02.12.1992 - VIII ARZ 5/92, NJW 1993, 532 (Ursprung der Summierungseffekt-Doktrin) und
+**Verwandte/abweichende Entscheidungen:** Bestätigt den älteren Beschluss vom
+02.12.1992 - VIII ARZ 5/92, NJW 1993, 532 (Beschluss: „Ein Rechtsentscheid ergeht nicht") und
 das Urteil vom 14.05.2003 - VIII ZR 308/02, NJW 2003, 2234. Isoliert betrachtet
 identische Klausel: VIII ZR 351/04 (oben) — dort ohne die zusätzliche
 Individualklausel, deshalb im Ergebnis wirksam. Vergleichbarer Summierungsfall (dort

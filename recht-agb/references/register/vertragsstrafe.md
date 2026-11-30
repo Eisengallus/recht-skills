@@ -41,8 +41,11 @@ ausdrücklich nur VII ZR 276/84 und dessen 10-%-Obergrenze (amtlicher
 Leitsatz b: „Aufgabe von … VII ZR 276/84"). Der tragende Grund dieser
 Entscheidung war nicht die Gesamthöhe (die lag mit 5 % bereits unter der
 damaligen 10-%-Toleranz und wurde nicht beanstandet), sondern das
-Zusammenwirken des Tagessatzes mit der Gesamthöhe; der Tagessatz allein
-trägt die Unwirksamkeit nicht. Dieser Grund bleibt von VII ZR 210/01
+Zusammenwirken des Tagessatzes mit der Gesamthöhe; beanstandet wird der
+Tagessatz von 0,5 % auch bei einer Obergrenze von 5 % (II 2 b: „Der
+vereinbarte Tagessatz von 0,5 % der Auftragssumme ist auch bei einer
+Obergrenze von 5 % der Auftragssumme zu beanstanden"), und VII ZR 41/01 liest
+die Entscheidung als „ungeachtet einer Obergrenze" unwirksam. Dieser Grund bleibt von VII ZR 210/01
 unberührt; dort wird die Entscheidung bei der Begründung der neuen,
 generellen 5-%-Grenze zustimmend zitiert.
 

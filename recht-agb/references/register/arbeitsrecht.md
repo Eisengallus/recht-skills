@@ -306,7 +306,8 @@ derselbe wie bei `9 AZR 162/18` oben, aber auf eine andere Rechtsgrundlage
 (AEntG/PflegeArbbV statt MiLoG) gestützt. Formulararbeitsvertrag, B2C
 (Pflegehilfskraft).
 
-**Verwandte/abweichende Entscheidungen:** Vorläufer derselben Doktrin für den
-allgemeinen gesetzlichen Mindestlohn: `9 AZR 162/18` (oben). Zum Fehlen einer
+**Verwandte/abweichende Entscheidungen:** Dieselbe Doktrin für den
+allgemeinen gesetzlichen Mindestlohn, in `9 AZR 162/18` (oben, 18.09.2018, jünger
+als diese Entscheidung vom 24.08.2016 und sie zitierend). Zum Fehlen einer
 geltungserhaltenden Reduktion im AGB-Arbeitsrecht allgemein: BAG 28.09.2005 —
 5 AZR 52/05 — (BAGE 116, 66, dort zitiert), nicht in diesem Register.
