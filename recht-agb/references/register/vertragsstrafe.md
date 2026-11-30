@@ -24,11 +24,12 @@ betrachtet über dem liegt, was in zehn Arbeitstagen an Schaden typischerweise
 entsteht.
 
 **Geltungszeitraum und Randbedingungen:** Entschieden nach § 9 Abs. 1 AGBG
-(Alt-Fassung — die Schuldrechtsreform zum 01.01.2002 lag noch nicht vor,
-diese Entscheidung selbst nennt keine Übergangsfrage). Materiell in § 307
-Abs. 1 BGB fortgeführt; eine gerichtliche Bestätigung dieses konkreten Tagessatz/Obergrenze-Verhältnisses unter neuem Recht führt das Register nicht. Keine Vertrauensschutz-
-oder Übergangsregelung in der Entscheidung selbst. Beide Vertragsparteien
-sind Unternehmer (Bauvertrag über ein Mehrfamilienhaus, 19 Wohnungen).
+(Alt-Fassung — die Schuldrechtsreform zum 01.01.2002 lag noch nicht vor, diese
+Entscheidung selbst nennt keine Übergangsfrage). Materiell in § 307 Abs. 1 BGB
+fortgeführt; eine gerichtliche Bestätigung dieses konkreten
+Tagessatz/Obergrenze-Verhältnisses unter neuem Recht führt das Register nicht.
+Keine Vertrauensschutz- oder Übergangsregelung in der Entscheidung selbst.
+Bauvertrag über ein Mehrfamilienhaus, 19 Wohnungen.
 
 **Verwandte/abweichende Entscheidungen:** VII ZR 276/84 (25.09.1986, ältere
 10-%-Obergrenze noch gebilligt); bestätigt und angewandt durch VII ZR 41/01
@@ -125,10 +126,11 @@ BGHZ, BGHR (amtliche Sammlung; ECLI:DE:BGH:2024:150224UVIIZR42.22.0)
 Obergrenze selbst nicht zu beanstanden — 5 % wird eingehalten (Ziffer 2.2).
 Unwirksam ist die Klausel wegen ihrer **Bezugsgröße**: Sie knüpft an die
 „im Auftragsschreiben genannte" Auftragssumme an, also den vor Ausführung
-vereinbarten Wert. Maßgeblich für die 5-%-Grenze ist nach der Rechtsprechung
-des Senats aber die tatsächlich geschuldete Vergütung (Abrechnungssumme in
-objektiv richtiger Höhe), weil sich der Verlust des Auftragnehmers daran
-bemisst, was er wirklich verdient. Bei einem **Einheitspreisvertrag**
+vereinbarten Wert. Die Senatsrechtsprechung zur 5-%-Grenze (Rn. 38: eine Höchstgrenze von mehr als 5 % der Auftragssumme
+benachteiligt den Auftragnehmer unangemessen) bezieht sich auf die tatsächlich geschuldete Vergütung:
+Maßgebliche Bezugsgröße ist „die Abrechnungssumme in ihrer objektiv richtigen Höhe“ (Rn. 40; dafür stützt sich
+das Urteil auf Kommentarliteratur und auf die Orientierung der Grenze am tatsächlichen „Verdienst“ des
+Auftragnehmers), weil sich der Verlust des Auftragnehmers daran bemisst, was er wirklich verdient. Bei einem **Einheitspreisvertrag**
 steht die Abrechnungssumme im Zeitpunkt des Auftragsschreibens noch nicht
 fest; sinkt das tatsächlich ausgeführte Volumen gegenüber dem bei
 Vertragsschluss zugrunde gelegten (z. B. durch geringere tatsächliche

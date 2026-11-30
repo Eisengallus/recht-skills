@@ -58,8 +58,9 @@ Schädiger **kraft Gesetzes** auf ihn über (cessio legis). Das ist kein eigener
 sondern eine Verschiebung auf der **Aktivseite** — und deshalb **vor** der Anspruchsprüfung zu
 klären: Wer Inhaber ist, entscheidet sich, bevor feststeht, welcher Anspruch besteht.
 
-Das **Angehörigenprivileg** (§ 86 Abs. 3 VVG) sperrt den Übergang gegen mit dem
-Versicherungsnehmer in häuslicher Gemeinschaft lebende Familienangehörige, außer bei Vorsatz.
+Das **Angehörigenprivileg** (§ 86 Abs. 3 VVG) sperrt den Übergang gegen jede Person, mit der
+der Versicherungsnehmer bei Eintritt des Schadens in häuslicher Gemeinschaft lebt — Familienangehörigkeit
+ist nicht Voraussetzung —, außer bei Vorsatz.
 
 ## 4 Die Einwendungsschicht des VVG
 
@@ -67,8 +68,8 @@ Drei Tatbestände, an drei verschiedene Zeitpunkte geknüpft — sie werden rege
 
 | Zeitpunkt | Tatbestand | Normen |
 |---|---|---|
-| **vor** Vertragserklärung | vorvertragliche Anzeigepflicht | §§ 19–22 VVG |
-| **nach** Vertragsschluss, **vor** dem Versicherungsfall | Gefahrerhöhung | §§ 23–27 VVG |
+| **bis** zur Vertragserklärung (bei Fragen des Versicherers bis zur Vertragsannahme, § 19 Abs. 1 Satz 2 VVG) | vorvertragliche Anzeigepflicht | §§ 19–22 VVG |
+| **ab** Abgabe der Vertragserklärung, **vor** dem Versicherungsfall | Gefahrerhöhung | §§ 23–27 VVG |
 | vor **oder** nach dem Versicherungsfall | Obliegenheitsverletzung | § 28 VVG |
 
 **Die Anzeigepflicht folgt dem Frageprinzip** (§ 19 Abs. 1 Satz 1 VVG): Anzuzeigen ist nur, wonach
@@ -81,11 +82,13 @@ Versicherungsnehmer sie selbst vor, trifft ihn eine Unterlassungspflicht (Abs. 1
 unabhängig von seinem Willen ein oder erkennt er sie nachträglich, eine Anzeigepflicht
 (Abs. 2, 3).
 
-**Die Obliegenheit ist keine einklagbare Pflicht** (§ 28 VVG), sondern eine
-Verhaltensanforderung, deren Verletzung den Versicherungsschutz kostet. Zwei Voraussetzungen
-werden übersehen: Die Leistungsfreiheit muss **im Vertrag vorgesehen** sein (Abs. 2), und bei
-Obliegenheiten **nach** dem Versicherungsfall setzt sie eine **vorherige Belehrung** in
-Textform voraus (Abs. 4). Fehlt die Belehrung, bleibt der Versicherer leistungspflichtig.
+**Die Obliegenheit ist keine einklagbare Pflicht**, sondern eine Verhaltensanforderung,
+deren Verletzung nach § 28 VVG den Versicherungsschutz kostet. Zwei Voraussetzungen werden
+übersehen: Die Leistungsfreiheit muss **im Vertrag vorgesehen** sein (Abs. 2), und bei
+**Auskunfts- oder Aufklärungsobliegenheiten** nach dem Versicherungsfall setzt sie eine
+**vorherige Belehrung** durch gesonderte Mitteilung in Textform voraus (Abs. 4); für andere
+Obliegenheiten nach dem Versicherungsfall gilt das nicht. Fehlt bei einer Auskunfts- oder
+Aufklärungsobliegenheit die Belehrung, bleibt der Versicherer leistungspflichtig.
 
 ### Die Rechtsfolgen — für die drei Tatbestände verschieden
 

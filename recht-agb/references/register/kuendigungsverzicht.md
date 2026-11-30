@@ -70,42 +70,42 @@ NJW 2004, 3117; WuM 2004, 542 (Fundstellen laut Zitat in VIII ZR 27/04, VIII ZR
 3/05, VIII ZR 30/08 und VIII ZR 230/09; nicht in BGHZ, Nachschlagewerk ja).
 Vorinstanzen AG Nordhorn, LG Osnabrück.
 
-**Tragender Grund:** Die Klausel ist wirksam. Der Senat verwirft zunächst den
-Ansatz des Berufungsgerichts, ein befristeter Kündigungsausschluss wirke wie eine
-Verlängerung der Kündigungsfrist und verstoße gegen § 573c Abs. 4 BGB: § 575
-Abs. 4 BGB soll „lediglich eine automatische Beendigung des Mietverhältnisses
-allein durch Zeitablauf verhindern"; „Dagegen dient sie nicht dem Schutz des
-Mieters vor einer längeren Bindung an den Vertrag" (unter II 1, im Anschluss an
-VIII ZR 81/03). Dass der
+**Tragender Grund:** Die Klausel ist wirksam. Der Senat hält die Klausel abweichend vom Berufungsgericht, das einen befristeten
+Kündigungsausschluss wie eine Verlängerung der Kündigungsfrist behandelt und nach § 573c
+Abs. 4 BGB für unwirksam gehalten hat, im Anschluss an VIII ZR 81/03 für wirksam. Sie
+verstößt nicht gegen § 575 Abs. 4 BGB, weil diese Vorschrift „lediglich eine automatische
+Beendigung des Mietverhältnisses allein durch Zeitablauf verhindern" soll; „Dagegen dient
+sie nicht dem Schutz des Mieters vor einer längeren Bindung an den Vertrag" (unter II 1). Dass der
 Ausschluss **formularmäßig** vereinbart ist, ändert daran nichts. Eine Abweichung
 von der gesetzlichen Regelung im Sinne des § 307 Abs. 2 Nr. 1 BGB liegt schon
 deshalb nicht vor, weil der Gesetzgeber der Mietrechtsreform selbst davon
 ausgegangen ist, dass das ordentliche Kündigungsrecht für einen vertraglich
-festgelegten Zeitraum ausgeschlossen werden kann; § 307 Abs. 2 Nr. 2 BGB greift
-aus demselben Grund nicht ein. Entscheidend für § 307 Abs. 1 BGB ist die
+festgelegten Zeitraum ausgeschlossen werden kann; § 307 Abs. 2 Nr. 2 BGB greift nicht ein: Der Schutzzweck des § 573c Abs. 4 BGB gebietet
+keine Einschränkung der Zulässigkeit eines Kündigungsverzichts (Senat aaO unter II 1 c). Entscheidend für § 307 Abs. 1 BGB ist die
 **Gegenseitigkeit**: Die Regelung benachteiligt die Mieter „jedenfalls deshalb
 nicht unangemessen im Sinne von § 307 BGB, weil sie für beide Seiten gelten soll"
 — sie ist „jedenfalls dann nicht wegen unangemessener Benachteiligung des Mieters
 nach § 307 Abs. 1 BGB unwirksam, wenn sich der Vermieter in gleicher Weise
 bindet".
 
-**Geltungszeitraum und Randbedingungen:** Mietvertrag vom 29.07.2002, Maßstab
-§ 307 BGB. Der Senat entscheidet über **zwei Jahre** und sagt zur Obergrenze
-nichts; sie zieht erst VIII ZR 27/04 bei vier Jahren. Der Klauseltext ist
-derselbe Formularsatz wie in VIII ZR 27/04 — dort mit handschriftlich
-eingesetzter Fünf statt der ausgeschriebenen zwei Jahre. **Das ist der Wert
-dieses Paares: Zwei Klauseln, die sich nur in einer Zahl unterscheiden, gehen
-gegensätzlich aus.** Die Entscheidung sagt nichts über einseitige Verzichte (dazu
-VIII ZR 154/04 und VIII ZR 30/08) und nichts über Mietsachen mit besonderem
-Mobilitätsbedarf (dazu VIII ZR 307/08, wo derselbe Zweijahreszeitraum fällt).
+**Geltungszeitraum und Randbedingungen:** Mietvertrag vom 29.07.2002, Maßstab §
+307 BGB. Der Senat entscheidet über **zwei Jahre** und sagt zur Obergrenze
+nichts; sie zieht erst VIII ZR 27/04 bei vier Jahren. Die ersten beiden Sätze
+der Klausel lauten wie in VIII ZR 27/04 — dort mit handschriftlich eingesetzter
+5 statt der ausgeschriebenen zwei Jahre; im dritten Satz heißt es hier „zur
+außerordentlichen Kündigung aus wichtigem Grund", dort „zur Kündigung aus
+wichtigem Grund", und dort steht die Klausel unter einer eigenen Überschrift.
+**Das ist der Wert dieses Paares: Zwei im Verzicht gleich gefasste Klauseln, die
+sich in der Laufzeit unterscheiden, gehen gegensätzlich aus.** Die Entscheidung
+sagt nichts über einseitige Verzichte (dazu VIII ZR 154/04 und VIII ZR 30/08)
+und nichts über Mietsachen mit besonderem Mobilitätsbedarf (dazu VIII ZR 307/08,
+wo derselbe Zweijahreszeitraum fällt).
 
-**Verwandte/abweichende Entscheidungen:** VIII ZR 81/03 (22.12.2003 — derselbe
-Ausschluss als **Individual**vereinbarung, deshalb ohne § 307 BGB; Grundlage
-dieser und aller folgenden Entscheidungen); VIII ZR 294/03 (14.07.2004) und
-VIII ZR 2/04 (06.10.2004) — beide bestätigen die Wirksamkeit eines beiderseitigen
-Ausschlusses von ein bis zwei Jahren, zitieren im Volltext aber nur eine
-Laufzeitangabe statt eines zusammenhängenden Klauselsatzes und stehen deshalb
-nicht als eigener Eintrag; VIII ZR 27/04 und VIII ZR 307/08 (unten).
+**Verwandte/abweichende Entscheidungen:** VIII ZR 81/03 (22.12.2003 — ein
+einseitiger Verzicht der Mieter für 60 Monate als **Individual**vereinbarung,
+wirksam); VIII ZR 294/03 (14.07.2004) und VIII ZR 2/04 (06.10.2004) — beide
+bestätigen die Wirksamkeit eines beiderseitigen Ausschlusses und stehen nicht
+als eigener Eintrag; VIII ZR 27/04 und VIII ZR 307/08 (unten).
 
 ---
 
@@ -157,12 +157,15 @@ geltungserhaltenden Reduktion verstieße (unter II 3).
 **Geltungszeitraum und Randbedingungen:** Mietvertrag vom 31.10.2001, deshalb
 nach Art. 229 § 5 Satz 1 EGBGB noch § 9 Abs. 1 AGBG statt § 307 Abs. 1 Satz 1
 BGB — der Senat führt beide Normen parallel, die Wertung ist dieselbe. **Die
-Grenze ist eine Regelgrenze, keine feste:** „Unter besonderen Umständen mag etwas
-anderes gelten", wofür hier nichts vorgetragen war. In welche Richtung solche
-Umstände wirken können, zeigt VIII ZR 307/08 — dort fallen zwei Jahre. Offen
-gelassen ist, ob die Klausel zugleich überraschend nach § 3 AGBG (§ 305c Abs. 1
-BGB) war. Wie der Vierjahreszeitraum **berechnet** wird, entscheidet erst
-VIII ZR 86/10.
+Grenze ist eine Regelgrenze, keine feste:** „Unter besonderen Umständen mag
+etwas anderes gelten", wofür hier nichts vorgetragen war. Der Satz folgt auf die
+Regel, dass ein Verzicht von mehr als vier Jahren in der Regel unwirksam ist;
+VIII ZR 307/08 gibt diese Regel mit der Einschränkung „jedenfalls bei Fehlen
+besonderer zusätzlicher Vorteile für den Mieter" wieder (Rn. 17). Davon zu
+trennen ist, dass dort auch ein Verzicht von zwei Jahren den Mieter unangemessen
+benachteiligt hat (Rn. 18). Offen gelassen ist, ob die Klausel zugleich
+überraschend nach § 3 AGBG (§ 305c Abs. 1 BGB) war. Wie der Vierjahreszeitraum
+**berechnet** wird, entscheidet erst VIII ZR 86/10.
 
 **Verwandte/abweichende Entscheidungen:** VIII ZR 379/03 (oben — derselbe
 Formularsatz mit zwei Jahren, wirksam); VIII ZR 3/05 (unten — dieselbe Grenze im
@@ -194,18 +197,23 @@ Leitsatz). Tragend ist der **Ausgleich**, nicht die Gegenseitigkeit: Der
 Gesetzgeber hat in § 557 a BGB, „dessen Absatz 3 die Klausel nachgebildet ist,
 bereits selbst den angemessenen Ausgleich zwischen den Interessen des Vermieters
 und des Mieters" vorgenommen. Die Staffelmiete nützt auch dem Mieter — während
-ihrer Laufzeit sind eine Erhöhung bis zur ortsüblichen Vergleichsmiete nach § 558
-BGB und eine Modernisierungserhöhung nach § 559 BGB ausgeschlossen (§ 557 a
-Abs. 2 Satz 2 BGB): „Das Risiko von Fehlkalkulationen bei langfristigen
+ihrer Laufzeit sind eine Erhöhung bis zur ortsüblichen Vergleichsmiete nach §
+558 BGB und eine Modernisierungserhöhung nach § 559 BGB ausgeschlossen (§ 557 a
+Abs. 2 Satz 2 BGB, Rn. 17). Zudem kann der Mieter, anders als der Vermieter,
+spätestens nach vier Jahren seit Abschluss der Staffelmietvereinbarung
+ordentlich kündigen: „Das Risiko von Fehlkalkulationen bei langfristigen
 Staffelmietvereinbarungen trägt mithin bei Wohnraummietverhältnissen der
-Vermieter". Deshalb muss der Ausgleich für den Verzicht „nicht notwendigerweise
-dadurch erfolgen, dass auch der Vermieter auf sein Kündigungsrecht verzichtet";
-bei der Prüfung, ob eine Klausel unangemessen benachteiligt, „ist der gesamte
-Vertragsinhalt zu würdigen" (Rn. 21 f.). Auch § 307 Abs. 2 Nr. 1 und Nr. 2 BGB
-sind nicht erfüllt: Der Gesetzgeber hat, wie die Materialien zu § 10 Abs. 2 MHG
-zeigen, gerade damit gerechnet, dass Vermieter solche Formularverträge
-„vorlegen" würden, und hat ihnen mit der Vierjahresgrenze Grenzen gesetzt, statt
-sie zu verbieten.
+Vermieter" (Rn. 18). Deshalb muss der Ausgleich für den Verzicht „nicht
+notwendigerweise dadurch erfolgen, dass auch der Vermieter auf sein
+Kündigungsrecht verzichtet"; bei der Prüfung, ob eine Klausel unangemessen
+benachteiligt, „ist der gesamte Vertragsinhalt zu würdigen" (Rn. 21 f.). Auch §
+307 Abs. 2 Nr. 1 und Nr. 2 BGB sind nicht erfüllt, weil § 557 a Abs. 3 Satz 1
+BGB den auf vier Jahre begrenzten Ausschluss zulässt (Rn. 14, 20). Für die
+Zulässigkeit durch Formularklausel spricht nach dem Senat auch, dass der
+Gesetzgeber erwartete, die Vermieter würden den Mietern Verträge „vorlegen", die
+das Kündigungsrecht des Mieters für längere Zeit ausschließen; dass er dabei
+gerade auch Formularverträge im Blick hatte und ihnen mit § 10 Abs. 2 MHG und §
+557 a Abs. 3 BGB Grenzen setzen wollte, hält der Senat für naheliegend (Rn. 22).
 
 **Geltungszeitraum und Randbedingungen:** Mietvertrag vom 16.01.2002 auf
 unbestimmte Zeit, Maßstab § 307 BGB und § 557 a BGB. **Die Klausel trägt nur mit
@@ -352,9 +360,11 @@ Satz 1 BGB.
 Tragend sind die **Umstände des Vertragsgegenstands**: Dem Mieter ist „ein
 schutzwürdiges Bedürfnis nach einem besonderen Maß an Mobilität und Flexibilität"
 zuzubilligen, „um auf Unwägbarkeiten des Studienverlaufs und ausbildungsbedingte
-Erfordernisse eines Ortswechsels angemessen reagieren zu können", während ins
-Gewicht fallende Gegeninteressen der Vermieterin — geringe Fluktuation, nahtlose
-Anschlussvermietung außerhalb des Semesters — nicht festzustellen waren. Besondere
+Erfordernisse eines Ortswechsels angemessen reagieren zu können", während das Berufungsgericht ins Gewicht fallende Interessen der Vermieterin, die Mieter für
+längere Zeit als die gesetzliche Kündigungsfrist zu binden, nicht erkennen konnte. Das von
+ihm festgestellte Interesse an geringer Fluktuation und nahtloser Anschlussvermietung
+(Vermeidung eines innerhalb des Semesters liegenden Mietendes) setzt die Vermieterin
+einseitig und ausnahmslos durch (Rn. 18). Besondere
 Bedeutung kommt dem Umstand zu, „dass das angemietete Zimmer mit dem vom
 Beklagten zu 2 verfolgten Zweck verknüpft war", am Ort studieren zu können
 (Rn. 18). Der Senat stellt die Wertung neben seine Rechtsprechung zu Schul- und
@@ -433,11 +443,11 @@ Er gilt für eine formularmäßige Verlängerungsklausel in einem **vor dem
 01.09.2001** geschlossenen **befristeten** Mietvertrag; für einen nach neuem
 Recht geschlossenen unbefristeten Vertrag mit Kündigungsverzicht bleibt es bei
 VIII ZR 27/04. Eine Fünfjahresbindung im Wohnraummietrecht ist daraus nicht als
-unbedenklich abzuleiten: Es kommt auf die Übergangsvorschrift und die Vertragskonstruktion an. Getragen wird das Ergebnis auch davon, dass § 2
-Ziffer 5 desselben Vertrags die gesetzlichen Kündigungsschutzbestimmungen für
-anwendbar erklärte und der Vermieter deshalb nur unter den Voraussetzungen der
-§§ 573 ff. BGB kündigen konnte (Rn. 19). Ob der Senat eine Fünfjahresverlängerung
-auch in einem Neuvertrag hielte, sagt das Urteil nicht.
+unbedenklich abzuleiten: Es kommt auf die Übergangsvorschrift und die
+Vertragskonstruktion an. Getragen wird das Ergebnis auch davon, dass § 2 Ziffer
+5 desselben Vertrags die gesetzlichen Kündigungsschutzbestimmungen für anwendbar
+erklärte (Rn. 19). Ob der Senat eine Fünfjahresverlängerung auch in einem
+Neuvertrag hielte, sagt das Urteil nicht.
 
 **Verwandte/abweichende Entscheidungen:** VIII ZR 27/04 und VIII ZR 307/08 (oben
 — die Rechtsprechung, deren Übertragung abgelehnt wird); VIII ZR 155/04
@@ -497,11 +507,10 @@ geschrieben. Am selben Maßstab entschieden ist VIII ZR 163/10 (02.03.2011).
 
 **Verwandte/abweichende Entscheidungen:** VIII ZR 23/16 (unten — dieselbe
 Vierjahresdauer, aber *zum Ablauf*, wirksam); VIII ZR 163/10 (02.03.2011 —
-dieselbe Frage, im Volltext ohne zusammenhängendes Klauselzitat, deshalb kein
-eigener Eintrag); VIII ZR 27/04 (oben); VIII ZR 154/04 (oben — die
-gesetzeskonforme Fassung *frühestens zum Ablauf dieses Zeitraums*); VIII ZR 81/03
-und VIII ZR 98/10 (Individualvereinbarung; VIII ZR 98/10 steht mit einer
-Kautionsklausel in `kaution.md`).
+dieselbe Frage; kein eigener Eintrag); VIII ZR 27/04 (oben); VIII ZR 154/04
+(oben — die gesetzeskonforme Fassung *frühestens zum Ablauf dieses Zeitraums*);
+VIII ZR 81/03 und VIII ZR 98/10 (Individualvereinbarung; VIII ZR 98/10 steht mit
+einer Kautionsklausel in `kaution.md`).
 
 ---
 

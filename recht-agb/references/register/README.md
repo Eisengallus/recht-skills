@@ -32,13 +32,14 @@ Gegen den BGH-Volltext verifiziert (§ 5 Abs. 1 UrhG):
   — eine unbedingte Endrenovierungspflicht ist bereits für sich
   genommen unwirksam, unabhängig von einem Summierungseffekt) und die
   unrenoviert übergebene Wohnung ohne Ausgleich (VIII ZR 185/14).
-- **VOB/B-Privilegierung** (`vob-b-privilegierung.md`, fünf Einträge): ein
-  vorgeschalteter Mechanismus — jede Abweichung von der VOB/B öffnet die
-  volle Inhaltskontrolle (Grundsatzentscheidung VII ZR 419/02, BGHZ 157,
-  346, fortgeführt bis VII ZR 34/20, 2023). **Anders als die übrigen Dateien
-  vergleicht diese Datei keine Einzelklausel, sondern eine Prüfstufe, die
-  jeder VOB/B-Einzelklausel vorgeschaltet ist** — Einzelheiten und die
-  Konsequenz für die Prüfreihenfolge in der Vorbemerkung der Datei selbst.
+- **VOB/B-Privilegierung** (`vob-b-privilegierung.md`, fünf Einträge): eine
+  Randbedingung — jede Abweichung von der VOB/B öffnet die volle
+  Inhaltskontrolle (Grundsatzentscheidung VII ZR 419/02, BGHZ 157, 346,
+  fortgeführt bis VII ZR 34/20, 2023). **Anders als die übrigen Dateien
+  führt diese Datei neben den abgleichbaren Klauseln die Bedingung, unter der
+  eine VOB/B-Einzelklausel überhaupt zur Inhaltskontrolle kam.** Diese Bedingung ist
+  Randbedingung des Präzedenzfalls, kein Prüfschritt — Einzelheiten in der Vorbemerkung
+  der Datei selbst.
 
 ## Konkurrenzschutz und Wertsicherungsklauseln
 
@@ -55,14 +56,14 @@ das steht in jeder der beiden Dateien selbst, nicht nur hier:
   Vorentscheidung XII ZR 131/08, die die Frage noch offenließ. Das sind alle drei dem
   Register bekannten Entscheidungen zu diesem Thema, keine Auswahl; ob es weitere gibt, sagt das
   Register nicht.
-- **Wertsicherungs-/Preisgleitklauseln** (`wertsicherungsklauseln.md`, zwei
-  Einträge): VIII ZR 10/03 und VIII ZR 151/03, beide preisgebundener
-  Wohnraum. **Nur diese zwei Entscheidungen sind einzeln verifiziert** — die
+- **Wertsicherungs-/Preisgleitklauseln** (`wertsicherungsklauseln.md`, drei
+  Einträge): VIII ZR 10/03, VIII ZR 99/03 und VIII ZR 151/03, preisgebundener
+  Wohnraum (bei VIII ZR 99/03 „ursprünglich" preisgebunden). **Nur diese drei Entscheidungen sind einzeln verifiziert** — die
   Datei sagt das selbst und macht keine Aussage über weitere Entscheidungen.
   VIII ZR 151/03 zeigt zugleich einen Klauselebene-Fall wie VII ZR 73/00:
   Derselbe Klauselwortlaut ist im Mieterhöhungs-Teil wirksam, im
-  Nebenkosten-Teil (durch eine andere Entscheidung, VIII ZR 99/03, hier
-  nicht als eigener Eintrag geführt) unwirksam.
+  Nebenkosten-Teil (durch eine andere Entscheidung, VIII ZR 99/03, in
+  derselben Datei als eigener Eintrag geführt) unwirksam.
 
 ## Arbeitsrecht
 
@@ -73,16 +74,22 @@ Grundlage sind Entscheidungen des Bundesarbeitsgerichts statt des Bundesgerichts
 - **Mitarbeiterdarlehen** (BAG 8 AZR 67/15): sofortige Gesamtfälligkeit bei
   Beendigung des Arbeitsverhältnisses, unwirksam nach § 307 Abs. 1 S. 1 BGB.
 - **Vertragsstrafe im Formulararbeitsvertrag** (BAG 8 AZR 130/13):
-  **Gegenbeispiel** — bei präziser, transparenzgebotskonformer Fassung
-  wirksam (§ 310 Abs. 4 S. 2 BGB).
+  **Gegenbeispiel** — die Vertragsstrafe war nicht verwirkt, weil der Arbeitgeber
+  fristlos kündigte; ob die Klausel der Inhaltskontrolle standhält, lässt der Senat
+  offen und äußert Bedenken aus dem Transparenzgebot (§ 307 Abs. 1 Satz 2 BGB).
 - **Ausbildungskosten-Rückzahlung** (BAG 9 AZR 434/15): unwirksam nach
   § 307 Abs. 1 S. 1 BGB, aber nur in Kombination mit einer separaten
   Gehaltsstaffelung (Doppelbelastung) — die Datei trägt eine
   Auflösungsprobe für den Fall, dass nur die Rückzahlungsklausel isoliert
   vorliegt.
 
-Ausschlussfristenklauseln stehen unten. Der Eintrag zum Mitarbeiterdarlehen (8 AZR 67/15)
-trägt die Ausschlussfristen-Frage selbst nicht.
+Ausschlussfristenklauseln stehen unten. Die in der Entscheidung zum Mitarbeiterdarlehen
+(8 AZR 67/15) mitgeprüfte arbeitsvertragliche Ausschlussfrist, die Ansprüche wegen Verletzung
+des Lebens, des Körpers oder der Gesundheit und bei vorsätzlichen Pflichtverletzungen ausnimmt,
+hielt unter angemessener Berücksichtigung der im Arbeitsrecht geltenden Besonderheiten der
+AGB-Kontrolle stand. Das Register führt sie nicht als eigenen Eintrag; das Nähere steht beim
+Mitarbeiterdarlehen. Dass eine Ausschlussfrist ohne diese Ausnahmen wirksam wäre, ist damit
+nicht gesagt.
 
 ## Verbraucherkredit, Reiserecht, Ausschlussfristen; OLG-Ebene nicht erschlossen
 
@@ -243,12 +250,14 @@ verlässlich:
 | VII ZR 192/01 | Nr. 16.1 des Verhandlungsprotokolls ist zitiert, doch die entscheidende Formulierung „auf erstes Anfordern" steht nur in einem gesondert **beschriebenen**, nicht zitierten Bürgschaftsmuster |
 | VII ZR 388/00 | Die Unterwerfungsklausel wird im Tatbestand ausschließlich zusammengefasst („Unter X des Vertrages unterwarfen die Kläger sich …"), nie im Wortlaut wiedergegeben |
 
-Kein inhaltlicher Verlust bei VII ZR 192/01: **VII ZR 502/99** entscheidet
-dieselbe Rechtsfrage (Bürgschaft auf erstes Anfordern als
-Vertragserfüllungssicherheit) und zitiert dafür eine vollständige,
-selbsttragende Klausel samt der Anforderungsklausel selbst — dieser Eintrag
-trägt die Doktrin, `sicherheitsleistung.md` verweist bei ihm auf VII ZR
-192/01 als bestätigte Vorentscheidung.
+Zu VII ZR 192/01: **VII ZR 502/99** entscheidet dieselbe Rechtsfrage (Bürgschaft auf erstes
+Anfordern als Vertragserfüllungssicherheit) und bestätigt VII ZR 192/01, auf dessen
+Entscheidungsgründe es Bezug nimmt. Die zitierte Klausel (Nr. 14) lässt für sich genommen
+nicht ohne Weiteres erkennen, ob die besonderen Anforderungen an den Inhalt der Bürgschaft
+auch für die Vertragserfüllungsbürgschaft gelten; das beseitigt erst das als Anlage
+beigefügte Bürgschaftsmuster. Der Eintrag zu VII ZR 502/99 stützt VII ZR 192/01, er ersetzt
+es nicht; `sicherheitsleistung.md` verweist bei ihm auf VII ZR 192/01 als bestätigte
+Vorentscheidung.
 
 Für VII ZR 41/01 und VII ZR 388/00 gibt es keinen registrierten Ersatz;
 ihre Rechtssätze sind nur über die Fundstelle, nicht über einen
@@ -263,10 +272,10 @@ Klauselvergleich, erschlossen.
 | `verguetung-nebenkosten.md` | Vergütungsnebenabreden | VII ZR 73/00 (zwei Einträge — siehe unten) |
 | `bautraegervertrag.md` | Bauträgervertrag | VII ZR 493/00 (zwei Einträge — siehe unten) |
 | `schoenheitsreparaturen-fristenplan.md` | Schönheitsreparaturen (Mietrecht) | VIII ZR 361/03, VIII ZR 351/04, VIII ZR 106/05, VIII ZR 163/05, VIII ZR 316/06, VIII ZR 185/14 |
-| `vob-b-privilegierung.md` | VOB/B-Privilegierung (vorgeschaltete Prüfstufe, keine Einzelklauseln) | VII ZR 419/02, VII ZR 129/02, VII ZR 226/05, VII ZR 212/07, VII ZR 34/20 |
+| `vob-b-privilegierung.md` | VOB/B-Privilegierung (Randbedingung; abgleichbar sind die auslösenden Abweichungen und die beanstandeten VOB/B-Bestimmungen) | VII ZR 419/02, VII ZR 129/02, VII ZR 226/05, VII ZR 212/07, VII ZR 34/20 |
 | `konkurrenzschutz-einkaufszentrum.md` | Konkurrenzschutz im Einkaufszentrum (Gewerberaummiete) | XII ZR 131/08, XII ZR 51/19, XII ZR 11/20 |
-| `wertsicherungsklauseln.md` | Wertsicherungs-/Preisgleitklauseln (preisgebundener Wohnraum) | VIII ZR 10/03, VIII ZR 151/03 |
-| `arbeitsrecht.md` | Arbeitsrecht (Formulararbeitsverträge; Entscheidungen des Bundesarbeitsgerichts) | BAG 8 AZR 67/15, BAG 8 AZR 130/13 (wirksam), BAG 9 AZR 434/15, BAG 9 AZR 162/18, BAG 5 AZR 703/15 |
+| `wertsicherungsklauseln.md` | Wertsicherungs-/Preisgleitklauseln (preisgebundener Wohnraum; bei VIII ZR 99/03 „ursprünglich" preisgebunden) | VIII ZR 10/03, VIII ZR 99/03, VIII ZR 151/03 |
+| `arbeitsrecht.md` | Arbeitsrecht (Formulararbeitsverträge; Entscheidungen des Bundesarbeitsgerichts) | BAG 8 AZR 67/15, BAG 8 AZR 130/13 (Gegenbeispiel, Wirksamkeit offen), BAG 9 AZR 434/15, BAG 9 AZR 162/18, BAG 5 AZR 703/15 |
 | `verbraucherkredit.md` | Verbraucherkreditrecht (Bankentgelte) | XI ZR 388/10 |
 | `reiserecht.md` | Reiserecht (Pauschalreiseverträge) | X ZR 13/14 (zwei Einträge) |
 | `tierhaltung.md` | Tierhaltung (Wohnraummietrecht) | VIII ZR 340/06, VIII ZR 329/11, VIII ZR 168/12 |

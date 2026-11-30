@@ -119,8 +119,12 @@ anerkannt, ihre Reichweite im Einzelnen aber fallabhängig:
 - **Vertragliche Haftungsmaßstäbe** (etwa gesetzlich gemilderte Haftung) können auf die
   konkurrierende Deliktshaftung durchschlagen, damit die Milderung nicht leerläuft — ob und
   wie weit, ist je Vorschrift **streitig**: `[prüfen: Rechtsprechung]`.
-- **Kurze vertragliche Verjährungsfristen** können konkurrierende Deliktsansprüche erfassen
-  (namentlich im Umfeld des § 548 BGB): `[prüfen: Rechtsprechung]`.
+- **Die kurze Verjährung des § 548 BGB** erfasst nach ständiger Rechtsprechung auch
+  konkurrierende Ansprüche des Vermieters aus unerlaubter Handlung und aus dem Eigentum wegen
+  Veränderungen oder Verschlechterungen der Mietsache (BGH, Urteil vom 31.08.2022 - VIII ZR 132/20,
+  Rn. 22; Urteil vom 29.06.2011 - VIII ZR 349/10, Rn. 12; Urteil vom 23.05.2006 - VI ZR 259/04,
+  Rn. 14). Für andere kurze vertragliche Fristen ist die Durchwirkung nicht gesichert:
+  `[prüfen: Rechtsprechung]`.
 
 Für den Skill folgt daraus: Behauptet ein Text, der Vertrag „verdränge" das Delikt, ist das
 ein Befund der Kategorie K (`defektkatalog.md`) — es sei denn, er begründet eine der

@@ -2,19 +2,26 @@
 
 **Vorbemerkung zum Zuschnitt dieser Datei — anders als die übrigen Registerdateien.**
 Die übrigen Sachgruppen vergleichen eine vorgelegte Klausel gegen eine konkrete,
-für unwirksam erklärte Klausel. Diese Datei trägt einen vorgeschalteten **Mechanismus**:
+für unwirksam erklärte Klausel. Diese Datei führt eine **Randbedingung**:
 Die VOB/B ist als Klauselwerk selbst AGB, unterliegt aber gemäß § 310 Abs. 1 Satz 3 BGB
 (bzw. der bis 2009 wortgleichen Senatsrechtsprechung zu § 9 AGBG) nur eingeschränkt der
-Inhaltskontrolle, solange sie ohne inhaltliche Abweichung "als Ganzes" vereinbart ist.
+Inhaltskontrolle, solange sie ohne inhaltliche Abweichung "als Ganzes" vereinbart ist —
+und das nur gegenüber Unternehmern, juristischen Personen des öffentlichen Rechts und
+öffentlich-rechtlichen Sondervermögen („In den Fällen des Satzes 1“, § 310 Abs. 1 Satz 3
+BGB). **Gegenüber Verbrauchern gilt die Privilegierung nicht:** Dort unterliegt jede
+VOB/B-Bestimmung der Inhaltskontrolle, auch wenn die VOB/B als Ganzes vereinbart ist
+(zur Rechtslage vor 2009 BGH, Urteil vom 24.07.2008 - VII ZR 55/07, BGHZ 178, 1, Rn. 28).
 Jede Entscheidung dieser Reihe entscheidet deshalb **zwei Fragen nacheinander**: (1) Ist
 die VOB/B noch als Ganzes vereinbart, oder öffnet eine Abweichung — gleich welchen
 Gewichts — die volle Inhaltskontrolle? (2) Erst wenn ja: Hält die konkret angegriffene
 VOB/B-Klausel dieser Inhaltskontrolle stand?
 
-**Für den Registerabgleich folgt daraus eine zwingende Prüfreihenfolge:** Ein Treffer
-gegen eine der übrigen Registerdateien setzt voraus, dass die VOB/B im vorgelegten
-Vertrag ihre Privilegierung bereits verloren hat (oder die geprüfte Klausel ohnehin
-außerhalb der VOB/B steht). Das Feld **"Klauselwortlaut"** führt bei den folgenden
+**Für den Registerabgleich folgt daraus eine Randbedingung, kein Prüfschritt:** Setzt
+ein Eintrag einer der übrigen Registerdateien voraus, dass die VOB/B ihre Privilegierung
+verloren hat (weil die entschiedene Klausel nur dann überhaupt zur Inhaltskontrolle kam),
+nennst du das als Randbedingung des Präzedenzfalls. Eine Aufforderung, den vorgelegten
+Vertrag auf sonstige VOB/B-Abweichungen zu durchsuchen, liegt darin nicht
+(`references/agb-kontrolle.md`, „Der VOB/B-Sonderfall“). Die auslösende Abweichung im Feld „Klauselwortlaut“ wird wie jede Registerklausel abgeglichen; Randbedingung ist nur der Verlust der Privilegierung für die übrigen VOB/B-Bestimmungen. Der Treffer nennt sie als die Abweichung, die die Privilegierung entfallen ließ, nicht als für unwirksam erklärte Klausel. Das Feld **"Klauselwortlaut"** führt bei den folgenden
 Einträgen deshalb zwei Ebenen: die **auslösende Abweichung** (die konkrete Klausel, die
 im jeweiligen Fall die Privilegierung zu Fall brachte) und, soweit die Entscheidung
 zusätzlich eine einzelne VOB/B-Bestimmung selbst für unwirksam erklärt, **diese
@@ -36,9 +43,10 @@ siehe Vorbemerkung oben)
 **Die auslösende Abweichung im entschiedenen Fall (hier nur zitiert, nicht Teil des Klauselwortlauts dieses Eintrags, da nicht als zusammenhängendes Zitat im Leitsatz geführt):** § 14 Abs. 2
 der von der Beklagten gestellten Geschäftsbedingungen — „für sämtliche Personen-,
 Sach- und Vermögensschäden, die schuldhaft aus Anlaß seiner Arbeiten oder aus deren
-Folgen entstehen" — eine verschuldensunabhängig weiter gefasste Haftung des
-Auftragnehmers, die von § 13 Nr. 7 Abs. 1 und Abs. 2 VOB/B abweicht (Erheblichkeits-
-und Kausalitätseinschränkungen der VOB/B entfallen).
+Folgen entstehen" — eine Haftung des Auftragnehmers, die von § 13 Nr. 7 Abs. 1 und
+Abs. 2 VOB/B abweicht: Nach den Gründen schuldet der Auftragnehmer Schadensersatz
+unabhängig von der Erheblichkeit eines Mangels und unabhängig von den einschränkenden
+Tatbeständen des § 13 Nr. 7 Abs. 2 VOB/B.
 
 **Fundstelle:** BGH VII. Zivilsenat, Urteil vom 22.01.2004, VII ZR 419/02 — BGHZ 157,
 346
@@ -82,8 +90,8 @@ VOB/B", im Urteilstext nur als Sammelbefund festgestellt, nicht einzeln mit
 Klauselwortlaut wiedergegeben):** Die konkret streitige VOB/B-Bestimmung selbst
 lautete: § 13 Nr. 4 Abs. 1 VOB/B — zweijährige Gewährleistungsfrist.
 
-**Fundstelle:** BGH VII. Zivilsenat, Urteil vom 15.04.2004, VII ZR 129/02 — nicht in
-BGHZ, BauR 2004, 668
+**Fundstelle:** BGH VII. Zivilsenat, Urteil vom 15.04.2004, VII ZR 129/02 — nicht in BGHZ (keine
+Zeitschriftenfundstelle im Volltext)
 
 **Tragender Grund:** Erste Anwendung der neuen Kippregel aus VII ZR 419/02 (wörtlich
 zitiert und übernommen). Weil die VOB/B im konkreten Vertrag nicht als Ganzes
@@ -94,8 +102,9 @@ Maßgeblich wurde deshalb die gesetzliche Frist von fünf Jahren (§ 638 Abs. 1 
 a. F.), nicht die zwei Jahre der VOB/B.
 
 **Geltungszeitraum und Randbedingungen:** Entschieden nach dem bis 31.12.2001
-geltenden Recht (Art. 229 § 5 Satz 1 EGBGB). B2B (Insolvenzverwalter als Kläger
-gegen bauausführende Beklagte).
+geltenden Recht (Art. 229 § 5 Satz 1 EGBGB). Kläger ist der Insolvenzverwalter über das Vermögen des Bauherrn (Gemeinschuldner), der das
+von der Beklagten errichtete Wohnhaus bezog; ob ein Verbraucher- oder ein
+Unternehmerverhältnis vorliegt, sagt das Urteil nicht.
 
 **Verwandte/abweichende Entscheidungen:** Wendet an: VII ZR 419/02 (siehe oben,
 wörtlich zitiert). Zur isolierten Unwirksamkeit der kurzen VOB/B-Verjährung: BGH,
@@ -128,13 +137,15 @@ BGHZ, BGHR ja, BauR 2007, 1404
 gilt „auch wenn [die Abweichung] sich in einem Vertrag mit einem öffentlichen
 Auftraggeber findet" — die besonderen Vertragsbedingungen öffentlicher Auftraggeber
 (hier: EVM (B) BVB/ZVB/E) sind nicht privilegiert, nur weil sie einheitlich für
-öffentliche Bauvorhaben gelten. Zweitens, in der Sache: Die Bürgschaft auf erstes
-Anfordern läuft dem Sicherungszweck der VOB/B zuwider, dem Auftragnehmer dauerhaft
-Liquidität zu erhalten — sie hält deshalb, weil die VOB/B nicht als Ganzes
-vereinbart war, der isolierten Inhaltskontrolle nicht stand (§ 9 AGBG). Als Folge
-konnte sich die Auftraggeberin auch nicht auf die Ausschlusswirkung der
-Schlusszahlung (§ 16 Nr. 3 VOB/B) berufen — auch diese Klausel hält isolierter
-Kontrolle nicht stand (BGHZ 101, 357; BGHZ 138, 176).
+öffentliche Bauvorhaben gelten. Zweitens, in der Sache: Die Bürgschaft auf erstes Anfordern (Nr. 26.3 iVm. Nr. 30 ZVB)
+weicht von § 17 Nr. 4 VOB/B ab, der eine solche Bürgschaft nicht zulässt; nach dem
+Sicherungssystem der VOB/B soll die Bürgschaft dem Auftragnehmer die Liquidität dauerhaft
+erhalten, und dem läuft die Bürgschaft auf erstes Anfordern zuwider (Rn. 19). Deshalb ist
+die VOB/B nicht als Ganzes vereinbart; über die Wirksamkeit der Bürgschaftsklausel selbst
+entscheidet das Urteil nicht. Folge: Die einzelnen VOB/B-Klauseln unterliegen der isolierten
+Inhaltskontrolle (§ 9 AGBG); an ihr scheitert § 16 Nr. 3 VOB/B (Ausschlusswirkung der
+Schlusszahlung), auf die sich die Auftraggeberin deshalb nicht berufen kann (Rn. 21; BGHZ
+101, 357; BGHZ 138, 176).
 
 **Geltungszeitraum und Randbedingungen:** Entschieden nach dem bis 31.12.2001
 geltenden Recht (Art. 229 § 5 Satz 1 EGBGB) — VOB/B 1998, vor der Neufassung 2002.
@@ -171,28 +182,31 @@ abschließende Wirkung beansprucht und damit auch die gesetzliche Verzugsverzins
 **Fundstelle:** BGH VII. Zivilsenat, Urteil vom 20.08.2009, VII ZR 212/07 — nicht in
 BGHZ, BGHR ja, amtlicher Leitsatz zu BGB § 307 Bf; VOB/B (2000) § 16 Nr. 5 Abs. 3 A
 
-**Tragender Grund:** Zweistufig, wie bei jedem Eintrag dieser Datei. (1) Die VOB/B war
-im konkreten Vertrag nicht als Ganzes vereinbart (vom Berufungsgericht festgestellt,
-von der Revision nicht angegriffen) — die Inhaltskontrolle war eröffnet. (2) Auf
-dieser Grundlage hält § 16 Nr. 5 Abs. 3 VOB/B der isolierten Inhaltskontrolle nicht
-stand: Er schließt die Anwendung des § 286 Abs. 3 BGB — eine gesetzliche Regelung,
-die dem Gläubiger die zusätzliche Mahnung erspart und damit dem
-Gerechtigkeitsgebot Ausdruck verleiht (BGHZ 89, 206, 211) — vollständig aus, ohne
-dass ein berechtigtes Interesse daran erkennbar wäre; das benachteiligt den
-Auftragnehmer unangemessen (§ 307 Abs. 2 Nr. 1 BGB). Amtlicher Leitsatz b) dieser
-Entscheidung (BGB § 254 Abs. 1 F) betrifft einen eigenständigen, hier nicht
-registerrelevanten Streitpunkt (Mitverschulden nach unwirksamer Teilkündigung).
+**Tragender Grund:** Zweistufig, wie bei jedem Eintrag dieser Datei. (1) Die
+VOB/B war im konkreten Vertrag nicht als Ganzes vereinbart (vom Berufungsgericht
+festgestellt, von der Revision nicht angegriffen) — die Inhaltskontrolle war
+eröffnet. (2) Auf dieser Grundlage hält § 16 Nr. 5 Abs. 3 VOB/B der isolierten
+Inhaltskontrolle nicht stand: Er schließt die Anwendung des § 286 Abs. 3 BGB
+vollständig aus (Rn. 49). Wesentliches Indiz für eine unangemessene Regelung ist
+die Abweichung von dispositiven gesetzlichen Bestimmungen, soweit diese dem
+Gerechtigkeitsgebot Ausdruck verleihen (Rn. 50, mit BGHZ 89, 206, 211); eine
+solche ist nach dem Senat § 286 Abs. 3 BGB, nach dem der Verzug nicht mehr davon
+abhängen soll, dass der Gläubiger zusätzlich mahnt (Rn. 50 f.). Ein berechtigtes
+Interesse am Ausschluss ist nicht erkennbar (Rn. 52); das benachteiligt den
+Auftragnehmer unangemessen (§ 307 Abs. 2 Nr. 1 BGB, Rn. 48). Der amtliche
+Leitsatz zu BGB § 254 Abs. 1 F dieser Entscheidung betrifft einen
+eigenständigen, hier nicht registerrelevanten Streitpunkt (Mitverschulden nach
+unwirksamer Teilkündigung).
 
-**Geltungszeitraum und Randbedingungen:** VOB/B (2000), vor der Einführung des § 310
-Abs. 1 Satz 3 BGB (01.01.2009) — die Entscheidung selbst (BGH VII ZR 212/07) datiert
-vom 20.08.2009, betrifft aber einen 2002 geschlossenen Vertrag. B2B (Wärmedämmarbeiten,
-Insolvenzverwalter als Kläger).
+**Geltungszeitraum und Randbedingungen:** VOB/B (2000), vor der Einführung des §
+310 Abs. 1 Satz 3 BGB (01.01.2009) — die Entscheidung selbst (BGH VII ZR 212/07)
+datiert vom 20.08.2009, betrifft aber einen 2002 geschlossenen Vertrag.
+Wärmedämmarbeiten, Insolvenzverwalter als Kläger.
 
 **Verwandte/abweichende Entscheidungen:** Wendet an: VII ZR 226/05 (BauR 2007, 1404,
-1406, ausdrücklich zitiert zur Frage, ob die VOB/B als Ganzes vereinbart ist). Zur
-Auslegung von AGB nach dem Verständnis des durchschnittlichen Vertragspartners: BGH,
-Urteil vom 27.11.2003 - VII ZR 53/03, BGHZ 157, 102, 106 (Anscheinsbeweis für
-Mehrfachverwendung).
+1406, ausdrücklich zitiert zur Frage, ob die VOB/B als Ganzes vereinbart ist). Zum Anschein der Mehrfachverwendung (Rn. 42): BGH, Urteil vom 27.11.2003 - VII ZR 53/03,
+BGHZ 157, 102, 106. Zur Auslegung von AGB nach dem Verständnis des durchschnittlichen
+Vertragspartners stützt sich das Urteil in Rn. 18 auf VIII ZR 339/03 und VII ZR 307/86.
 
 ---
 
@@ -208,11 +222,11 @@ Abs. 1 Satz 1, Abs. 2 Nr. 1 BGB und ist daher unwirksam." (amtlicher Leitsatz, B
 § 8 Nr. 3 Abs. 1)
 
 **Die auslösende Abweichung im entschiedenen Fall (hier nur zitiert, nicht Teil des Klauselwortlauts dieses Eintrags — im Urteil nur beschrieben, nicht als zusammenhängendes Klauselzitat
-geführt):** Die zusätzlichen Vertragsbedingungen wichen an mehreren, im Urteil
-einzeln benannten Stellen von der VOB/B (2002) ab — u. a. Ziffer II.2. Abs. 3 (die
+geführt):** Die Besonderen Vertragsbedingungen wichen an mehreren, im Urteil einzeln benannten Stellen
+von der VOB/B (2002) ab — u. a. Ziffer II.2. Abs. 3 (die
 Einheitspreise seien fest und unveränderbar, weicht von § 2 Nr. 3 VOB/B ab) und
-Ziffer II.11. Abs. 1 (Abschlagszahlungen nur bis 90 % statt 100 % nach § 16 Nr. 1
-Abs. 1 Satz 1 VOB/B). **Die für unwirksam erklärte VOB/B-Bestimmung:** § 4 Nr. 7 Satz 3
+Ziffer II.11. Abs. 1 (Abschlagszahlungen nur bis 90 % statt 100 % nach § 16 Nr. 1 Abs. 1 Satz 1 VOB/B; auf die Zusätzlichen Vertragsbedingungen, Nr. 19, kommt es
+nach Rn. 21 nicht an). **Die für unwirksam erklärte VOB/B-Bestimmung:** § 4 Nr. 7 Satz 3
 i. V. m. § 8 Nr. 3 Abs. 1 Satz 1 Var. 1 VOB/B (2002) — die Kündigungsregelung, nach der
 der Auftraggeber dem Auftragnehmer bei jeder während der Ausführung erkannten
 mangelhaften oder vertragswidrigen Leistung, nach fruchtloser Fristsetzung mit
@@ -250,8 +264,8 @@ B2B (Straßen-/Tiefbauarbeiten als Nachunternehmerin, Auftraggeberin Verwenderin
 unterstellt).
 
 **Verwandte/abweichende Entscheidungen:** Bestätigt und modifiziert (keine
-substanzielle Abweichung mehr erforderlich): VII ZR 419/02 (BGHZ 157, 346, Rn. 11,
-wörtlich zitiert). Zum ursprünglichen Ausgangspunkt der VOB/B-Privilegierung: BGH,
-Urteil vom 16.12.1982 - VII ZR 92/82, BGHZ 86, 135. Zum Kündigungsrecht aus
-wichtigem Grund als Rechtsgedanke des § 314 BGB: BGH, Urteil vom 07.04.2016 - VII ZR
-56/15, BGHZ 210, 1.
+substanzielle Abweichung mehr erforderlich): VII ZR 419/02 (BGHZ 157, 346, Rn.
+11). Zum ursprünglichen Ausgangspunkt der VOB/B-Privilegierung: BGH, Urteil vom
+16.12.1982 - VII ZR 92/82, BGHZ 86, 135. Zum Kündigungsrecht aus wichtigem Grund
+als Rechtsgedanke des § 314 BGB: BGH, Urteil vom 07.04.2016 - VII ZR 56/15, BGHZ
+210, 1.

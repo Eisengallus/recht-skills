@@ -37,10 +37,12 @@ verlangte 25–30 % ohne Bezug zu konkreten Vorleistungen).
 b) **Restzahlungsklausel unwirksam:** Eine Klausel, nach der der Reisende den
 gesamten restlichen Reisepreis **früher als 30 Tage** vor Reiseantritt zu
 entrichten hat, benachteiligt ihn entgegen den Geboten von Treu und Glauben
-unangemessen und ist unwirksam (§ 307 Abs. 1, Abs. 2 Nr. 1 BGB) — dem
-Interesse des Veranstalters, bei ausbleibender Zahlung rechtzeitig vor
-Reisebeginn vom Vertrag zurücktreten und die Reise anderweitig verwerten zu
-können, genügt ein Zeitraum von etwa einem Monat.
+unangemessen und ist unwirksam (§ 307 Abs. 1 Satz 1 BGB, Rn. 12) — die Zahlung
+des vollen Reisepreises eine gewisse Zeit vor Reiseantritt soll dem Veranstalter
+die Möglichkeit geben, bei ausbleibender Zahlung vom Vertrag zurücktreten und
+die Reise anderweitig verwerten zu können; dass ein Zeitraum von 30 Tagen
+hierfür typischerweise nicht ausreichte, zeigt die Revision nicht auf (Gründe
+II. 3. b (2)).
 
 **Geltungszeitraum und Randbedingungen:** Entschieden nach § 307 Abs. 1 und
 Abs. 3 BGB, § 651a Abs. 1, § 651i Abs. 3, § 320 Abs. 1 BGB (Rechtslage vor der
@@ -89,24 +91,21 @@ aller Regel ausgeschlossen ist**, dass die Pauschale die konkret geschuldete
 gesetzliche Entschädigung (§ 651i Abs. 2 BGB a. F.) übersteigt — weil dem
 Reisenden der Einwand, im Einzelfall seien mehr als die gewöhnlich zu
 ersparenden Aufwendungen erspart worden, gerade **nicht** eröffnet ist, würde
-eine zu grobe Pauschalierung sein gesetzliches Rücktrittsrecht aushöhlen. Der
-Reiseveranstalter trägt die Darlegungs- und Beweislast dafür, dass er die
-Pauschale unter Beachtung dieser gesetzlichen Kriterien berechnet hat; bloße
-Kategorienbezeichnungen wie „Last-Minute-Reisen" ohne nähere Angaben zu
-gewöhnlich ersparten Kosten genügen dem nicht.
+eine zu grobe Pauschalierung sein gesetzliches Rücktrittsrecht aushöhlen. Der Reiseveranstalter muss im Streitfall darlegen und beweisen, dass er die Pauschale unter
+Beachtung dieser gesetzlichen Kriterien berechnet hat (Rn. 31); hier hatte die Beklagte
+keine Angaben zu den gewöhnlich entstehenden Kosten gemacht (Rn. 32). Der Satz, die Angabe
+„Last-Minute-Reisen" allein reiche nicht aus, betrifft die Anzahlungsklausel 2.1 (Rn. 23),
+nicht die Rücktrittspauschale.
 
-**Geltungszeitraum und Randbedingungen:** Entschieden nach § 651i Abs. 2 und
-3 BGB a. F. (Rechtslage vor der Reiserechtsreform 2018 — die Norm zur
-Rücktrittsentschädigung ist seit 01.07.2018 als § 651h BGB n. F. mit im Kern
-unveränderter Struktur fortgeführt). Der
-Differenzierungsmaßstab selbst — keine Pauschale ohne Nachweis, dass sie die
-gesetzliche Entschädigung in aller Regel nicht übersteigt — ist eine allgemeine
-AGB-rechtliche Aussage, keine auf die alte Paragraphenzählung beschränkte.
-Unterlassungsklage nach § 1 UKlaG — B2C.
+**Geltungszeitraum und Randbedingungen:** Entschieden nach § 651i Abs. 2 und 3
+BGB a. F. (Rechtslage vor der Reiserechtsreform 2018 — die
+Rücktrittsentschädigung regelt seit 01.07.2018 § 651h BGB n. F.). Den
+Differenzierungsmaßstab leitet der Senat aus § 651i Abs. 3 BGB a. F. her, der
+eine Festsetzung „für jede Reiseart" vorsah (Rn. 28 f.); § 651h Abs. 2 BGB n. F.
+nennt die Reiseart nicht mehr. Ob der Maßstab unter neuem Recht unverändert
+gilt, entscheidet dieses Urteil nicht. Unterlassungsklage nach § 1 UKlaG — B2C.
 
-**Verwandte/abweichende Entscheidungen:** Der Rücktrittspauschale-Maßstab
-dieser Entscheidung wird in der Praxis desselben Senats regelmäßig
-fortgeschrieben (u. a. X ZR 85/12, selber Tag, gleiche Problemstellung mit
-niedrigeren Staffelsätzen — hier nicht als
-eigener Eintrag geführt, weil sie denselben Rechtssatz auf einen anderen
-Klauselwortlaut anwendet, ohne eine neue Aussage zu treffen).
+**Verwandte/abweichende Entscheidungen:** X ZR 85/12 vom selben Tag trägt zur
+Rücktrittspauschale einen wortgleichen Leitsatz (dort d) für eine anders
+gestaffelte Klausel und entscheidet daneben zur Reiseveranstalterstellung beim
+„Dynamic Packaging" (Leitsatz a); hier nicht als eigener Eintrag geführt.

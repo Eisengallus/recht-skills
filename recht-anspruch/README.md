@@ -165,6 +165,8 @@ beim Betreiber des Sprachmodells sind vorher zu klären.
 Jede Fassung wird an frei erfundenen Prüffällen gemessen: an fehlerhaften Texten, in denen der Skill den Fehler
 finden soll, und an fehlerfreien, an denen er nichts beanstanden darf. Eine Änderung wird nur übernommen, wenn sie
 auf keiner der beiden Seiten schlechter abschneidet.
+Berichtigungen sachlicher Fehler sind davon ausgenommen: Sie werden sofort ausgeliefert und im nächsten
+Prüfzyklus nachgemessen.
 
 ## Rechtlicher Rahmen
 

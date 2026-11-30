@@ -27,8 +27,7 @@ Ruhetage, Betriebsferien) sind nicht zulässig, ausgenommen sind Inventuren
 oder Betriebsversammlungen."
 
 **Fundstelle:** BGH XII. Zivilsenat, Urteil vom 03.03.2010, XII ZR 131/08 —
-nicht in BGHZ, nicht BGHR, amtlicher Orientierungssatz zu BGB § 307 Abs. 1
-Satz 1 Bb
+nicht in BGHZ, nicht BGHR (Normkette BGB § 307 Abs. 1 Satz 1 Bb)
 
 **Tragender Grund:** Betriebs-/Offenhaltungspflicht ist im Regelfall für sich
 genommen unbedenklich; ebenso eine Sortimentsbindung und ein Ausschluss des

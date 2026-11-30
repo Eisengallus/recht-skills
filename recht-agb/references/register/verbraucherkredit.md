@@ -40,15 +40,22 @@ III ZR 219/87) auf, soweit sie in eine andere Richtung gedeutet werden könnte.
 Bei der Anwendung des Eintrags ist zu prüfen, ob die vorgelegte Klausel ein
 gesondertes Entgelt für die **Kontoführung** (nicht für eine davon
 unterscheidbare, dem Kunden auf rechtsgeschäftlicher Grundlage erbrachte
-Zusatzleistung) verlangt — eine echte Sonderleistung mit eigenständigem
-Nutzen für den Kunden bliebe kontrollfrei bzw. könnte der Inhaltskontrolle
-standhalten (Senat lässt diese Abgrenzung offen, Rn. 24).
+Zusatzleistung) verlangt — eine echte Sonderleistung mit eigenständigem Nutzen für den Kunden bleibt kontrollfrei (Rn.
+19: Klauseln, die das Entgelt für eine rechtlich nicht geregelte, zusätzlich angebotene
+Sonderleistung bestimmen, unterliegen nicht der Inhaltskontrolle). Offen lässt der Senat, ob die Erwägung aus der Bauspar-Entscheidung XI ZR 3/10 (Abschlussgebühr als
+zusätzliches Teilentgelt für die Kreditgewährung) auch für den Regelfall eines Darlehens im Sinne von § 488
+BGB gilt (Rn. 24 f.); das betrifft nicht die Kontrollfreiheit von Sonderleistungen (Rn. 19), sondern die
+Frage, ob die Gebühr als Teilentgelt für die Kapitalüberlassung verstanden werden könnte, was der Wortlaut
+„für die Führung des Darlehenskontos“ hier ausschließt (Rn. 25). Weitere Fragen lässt der Senat offen oder
+unterstellt sie: ob die Bank zur Führung eines Darlehenskontos verpflichtet ist (Rn. 27: „mag“ davon
+auszugehen sein, dass sie es weder nach den AGB-Banken noch von Gesetzes wegen ist) und welches Konto § 6 Abs.
+3 Nr. 3 PAngV meint (Rn. 35: „Es kann letztlich dahin stehen“).
 
-**Verwandte/abweichende Entscheidungen:** Fortentwickelt die Senatsurteile
-vom 21.04.2009 (XI ZR 78/08, BGHZ 180, 257) und vom 07.12.2010 (XI ZR 3/10,
-WM 2011, 263) zur Preisnebenabrede-Doktrin. Dieselbe Argumentationslinie
-trägt eine ganze Fallgruppe weiterer Entscheidungen desselben Senats zu Kontoführungs-/Verwahrentgelten
-außerhalb des Darlehensrechts (u. a. XI ZR 500/11 zum Pfändungsschutzkonto,
-XI ZR 260/12), die hier **nicht** als eigene Einträge geführt werden, weil sie
-denselben Rechtssatz auf ein anderes Kontomodell anwenden, ohne eine neue
-Klauselaussage zu treffen.
+**Verwandte/abweichende Entscheidungen:** Fortentwickelt die Senatsurteile vom
+21.04.2009 (XI ZR 78/08, BGHZ 180, 257) und vom 07.12.2010 (XI ZR 3/10, WM 2011,
+263) zur Preisnebenabrede-Doktrin. Außerhalb des Darlehensrechts hat derselbe
+Senat Klauseln zum Pfändungsschutzkonto für unwirksam erklärt: zur
+Kontoführungsgebühr (XI ZR 500/11) sowie zur Führung nur auf Guthabenbasis ohne
+Karten und zur gesonderten Berechnung von Leistungen (XI ZR 260/12), jeweils mit
+den im Leitsatz genannten Einschränkungen. Diese Entscheidungen sind hier
+**nicht** als eigene Einträge geführt.

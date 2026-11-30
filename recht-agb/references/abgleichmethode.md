@@ -166,9 +166,7 @@ Wortgleichheit erübrigt sie sich) oder ob sie den Ausschlag gibt.
 Zwei Eigenschaften eines Registereintrags wirken auf den Abgleich, obwohl sie nicht den
 Klauseltext selbst betreffen:
 
-**Zeitliche Geltung.** BGH VII ZR 210/01 (23.01.2003) hob die zuvor gültige 10-%-Obergrenze
-für Vertragsstrafen auf eine 5-%-Grenze an — mit einer ausdrücklichen
-Vertrauensschutz-Übergangsregel für Altverträge bis zu einer bestimmten Auftragssumme. Eine
+**Zeitliche Geltung.** BGH VII ZR 210/01 (23.01.2003) gab die frühere Rechtsprechung (VII ZR 276/84) auf: Eine Höchstgrenze von über 5 % der Auftragssumme in Auftraggeber-AGB benachteiligt den Auftragnehmer unangemessen; die 10-%-Obergrenze, die der Senat zuvor nicht beanstandet hatte, wurde also auf 5 % gesenkt, nicht angehoben — mit einer ausdrücklichen Vertrauensschutz-Übergangsregel für vor Bekanntwerden der Entscheidung geschlossene Verträge bis zu einer bestimmten Auftragssumme. Eine
 vorgelegte Klausel mit einer Obergrenze zwischen 5 % und 10 % ist deshalb nicht ohne Weiteres
 ein Treffer gegen diese Entscheidung — der Vertragsschluss-Zeitpunkt der vorgelegten Klausel
 gehört zur Prüfung, nicht nur ihr Wortlaut. Wo ein Registereintrag eine solche

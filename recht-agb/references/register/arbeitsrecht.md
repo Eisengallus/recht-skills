@@ -7,8 +7,7 @@ desselben Rechtsgedankens (**vorformulierte Verfallklausel, die den gesetzlichen
 Mindestlohn/das Mindestentgelt nicht ausdrücklich ausnimmt, ist wegen
 Intransparenz [§ 307 Abs. 1 Satz 2 BGB] insgesamt unwirksam**) stehen unten als
 eigene Einträge — `9 AZR 162/18` (Mindestlohngesetz, allgemein) und
-`5 AZR 703/15` (sektorspezifisch, Pflegebranche, älter). `8 AZR 67/15` (unten)
-trägt die Ausschlussfristen-Frage nicht (siehe dort).
+`5 AZR 703/15` (sektorspezifisch, Pflegebranche, älter). `8 AZR 67/15` (unten) trägt keine Unwirksamkeit einer Ausschlussfristenklausel (siehe dort).
 
 **Was diese beiden Einträge NICHT abdecken:** Eine Ausschlussfristenklausel, die
 den gesetzlichen Mindestlohn (bzw. ein branchenspezifisches Mindestentgelt)
@@ -35,7 +34,7 @@ ECLI:DE:BAG:2017:280917.U.8AZR67.15.0
 
 **Tragender Grund:** Die Klausel benachteiligt den Arbeitnehmer unangemessen
 iSv. § 307 Abs. 1 Satz 1 BGB. Sie stellt den gesamten Restbetrag **unabhängig
-vom Beendigungsgrund** fällig — „gleichgültig, aus welchen Gründen" das
+vom Beendigungsgrund** fällig — „gleichgültig aus welchen Gründen" das
 Arbeitsverhältnis endet — und erfasst damit auch Beendigungen, die durch
 Gründe in der Sphäre der Arbeitgeberin veranlasst sind. Eine vorzeitige
 Fälligstellung ohne Kündigung ist zudem keine im Gesetz vorgesehene Regelung
@@ -44,14 +43,14 @@ Voraussetzungen, keine automatische Fälligstellung bei bloßer
 Vertragsbeendigung) — die Klausel weicht damit iSv. § 307 Abs. 3 Satz 1 BGB
 von gesetzlichen Regelungen ab und unterliegt der Inhaltskontrolle.
 
-**Geltungszeitraum und Randbedingungen:** Entschieden nach § 307 Abs. 1
-Satz 1 BGB (aktuelles Recht, kein Alt-/Neu-Fassungsvorbehalt). Die
+**Geltungszeitraum und Randbedingungen:** Entschieden nach § 307 Abs. 1 Satz 1 BGB (Rn. 24, 26) für eine Darlehensvereinbarung vom 08.02.2012 (Rn. 20,
+24). Die
 Darlehensvereinbarung wurde als **gesondertes Formular** neben dem
-eigentlichen Arbeitsvertrag verwendet; der Senat prüft eigens (Rn. 19–20),
-dass es sich trotzdem um eine mit dem Arbeitsverhältnis eng verknüpfte
-Nebenabrede handelt, kein bloß „bei Gelegenheit" geschlossenes Rechtsverhältnis
-— nur deshalb greift die arbeitsvertragliche Ausschlussfrist überhaupt
-(Rn. 43–45). Bei der Anwendung des Eintrags ist deshalb zu prüfen, ob die
+eigentlichen Arbeitsvertrag verwendet; der Senat prüft eigens (Rn. 44 f.), dass es sich trotzdem um eine mit dem Arbeitsverhältnis eng verknüpfte
+Nebenabrede handelt, kein bloß „bei Gelegenheit" geschlossenes Rechtsverhältnis — deshalb fällt der
+Darlehensanspruch unter die Ausschlussfrist des § 13 Abs. 1 des Arbeitsvertrags, weil er mit dem
+Arbeitsverhältnis „in Verbindung“ steht (Rn. 43 bis 45); ob er ein Anspruch „aus dem Arbeitsverhältnis“ ist,
+lässt der Senat offen (Rn. 43). Bei der Anwendung des Eintrags ist deshalb zu prüfen, ob die
 vorgelegte Rückzahlungsklausel ebenfalls in einem mit dem Arbeitsverhältnis
 verknüpften Formular steht, nicht in einem freistehenden, unabhängigen
 Darlehensvertrag ohne Bezug zum Arbeitsverhältnis. Arbeitgeberin ist eine
@@ -66,20 +65,25 @@ Verweis auf BAG 21.01.2010 — 6 AZR 556/07 —, nicht in diesem Register) —
 tragend ist nur, dass er jedenfalls „in Verbindung" damit steht. Zur
 AGB-Eigenschaft vorformulierter, nur einmalig verwendeter Klauseln verweist
 der Senat auf BAG 24.09.2015 — 2 AZR 347/14 — und BAG 12.12.2013 —
-8 AZR 829/12 — (beide nicht in diesem Register). **Zur separat geprüften
-arbeitsvertraglichen Ausschlussfristenklausel (§ 13 Abs. 1) selbst trifft
-diese Entscheidung keine Aussage über deren Wirksamkeit** — der Senat lässt
-das ausdrücklich offen, weil sich die Klägerin als Verwenderin ohnehin nicht
-auf eine etwaige eigene Unwirksamkeit berufen könnte (Rn. 42, unter Verweis
-auf BAG 27.10.2005 — 8 AZR 3/05 —, nicht in diesem Register) und weil der
-Rückzahlungsanspruch auf den Cent genau fristgerecht geltend gemacht wurde.
-Diese Entscheidung ist deshalb **kein** Beleg für die Unwirksamkeit einer
-Ausschlussfristenklausel — nur für die Unwirksamkeit der
+8 AZR 829/12 — (beide nicht in diesem Register). **Zur separat geprüften arbeitsvertraglichen Ausschlussfristenklausel (§ 13 Abs. 1 iVm. § 13
+Abs. 3) entscheidet der Senat in Teil B:** Sie hält unter angemessener Berücksichtigung der
+im Arbeitsrecht geltenden Besonderheiten einer AGB-Kontrolle stand; das Klauselverbot des § 309 Nr. 7 Buchst. b BGB wird nicht beachtet, ist aber wegen der im
+Arbeitsrecht angemessen zu berücksichtigenden Besonderheiten (§ 310 Abs. 4 Satz 2 Halbs. 1 BGB)
+unschädlich (Rn. 55, 56, 66 bis 70); gegen das Transparenzgebot des § 307 Abs. 1 Satz 2 BGB verstößt
+die Klausel nicht (Rn. 72). Auf eine etwaige Unwirksamkeit der Ausschlussfristenregelung kann sich die Klägerin als Verwenderin des
+Arbeitsvertrags nicht berufen (Rn. 42, unter Verweis auf BAG 27.10.2005 — 8 AZR 3/05 — Rn. 16, nicht in diesem
+Register). Rn. 47 betrifft dagegen die Gesamtfälligkeitsklausel des Darlehensvertrags: Dass die Klägerin sich
+als Verwenderin auf deren Unwirksamkeit nicht berufen kann, ist dort ohne Bedeutung, weil sie den Anspruch
+fristgerecht geltend gemacht hat. Diese Entscheidung ist deshalb ein Beleg dafür, dass die geprüfte Ausschlussfrist (mit den Ausnahmen
+in § 13 Abs. 3 des Arbeitsvertrags für Personenschäden und Vorsatz) trotz Nichtbeachtung des § 309
+Nr. 7 Buchst. b BGB einer AGB-Kontrolle standhielt (Rn. 66, 68); sie belegt nicht, dass eine
+Ausschlussfrist ohne diese Ausnahmen wirksam wäre. Sie ist **kein** Beleg für die Unwirksamkeit einer
+Ausschlussfristenklausel — und nur ein Beleg für die Unwirksamkeit der
 Mitarbeiterdarlehen-Fälligstellungsklausel.
 
 ---
 
-## Vertragsstrafe im Formulararbeitsvertrag — eng ausgelegt, im Ergebnis wirksam — 8 AZR 130/13 (Gegenbeispiel)
+## Vertragsstrafe im Formulararbeitsvertrag — eng ausgelegt, Wirksamkeit offen — 8 AZR 130/13 (Gegenbeispiel)
 
 **Klauselwortlaut:** „14.5. Beenden Sie den Vertrag ohne Einhaltung der
 Kündigungsfrist, so verpflichten Sie sich, als Vertragsstrafe für jeden Tag
@@ -98,27 +102,29 @@ Arbeitsverträgen** wegen der Besonderheiten des Arbeitsrechts (§ 310 Abs. 4
 Satz 2 BGB) **grundsätzlich zulässig** — bei strengem Maßstab zum Schutz des
 Arbeitnehmers (Rn. 21, unter Verweis auf BAG 04.03.2004 — 8 AZR 196/03 —,
 BAGE 110, 8, und BAG 14.08.2007 — 8 AZR 973/06 —, nicht in diesem Register).
-Die vorliegende Klausel hält der Inhaltskontrolle stand, **weil** sie eng nach
-dem Bestimmtheitsgebot des § 307 Abs. 1 Satz 2 BGB ausgelegt wird: Das die
-Vertragsstrafe auslösende Fehlverhalten („Beenden … ohne Einhaltung der
-Kündigungsfrist") erfasst nach dieser Auslegung **nicht** die bloße
-tatsächliche Nichtleistung der Arbeit ohne (wirksame) Kündigung — eine
-erweiternde Auslegung, die sich vom Wortlaut löst, würde dem
-Transparenzgebot gerade zuwiderlaufen. Im entschiedenen Fall hatte der
-Arbeitnehmer wirksam mit gesetzlicher Frist gekündigt (§ 623 BGB), sodass die
-Vertragsstrafe schon aus diesem Grund nicht verwirkt war.
+Die Klausel genügt dem Bestimmtheitsgebot des § 307 Abs. 1 Satz 2 BGB nur, wenn das die
+Vertragsstrafe auslösende Fehlverhalten präzise beschrieben ist (Rn. 25); der Senat legt sie
+deshalb eng nach dem Wortlaut aus: Das auslösende Fehlverhalten („Beenden … ohne Einhaltung
+der Kündigungsfrist") erfasst nach dieser Auslegung **nicht** die bloße tatsächliche
+Nichtleistung der Arbeit ohne (wirksame) Kündigung — eine erweiternde Auslegung, die sich
+vom Wortlaut löst, würde dem Transparenzgebot gerade zuwiderlaufen —, sondern nur eine
+Beendigung des Vertrages durch den Arbeitnehmer (Rn. 25, 29). Was unter der Einhaltung „der"
+Kündigungsfrist zu verstehen ist, lässt der Senat offen und äußert gegen das
+Auslegungsergebnis des Berufungsgerichts wegen des Transparenzgebots Bedenken (Rn. 26–28).
+Im entschiedenen Fall hat der Arbeitgeber das Arbeitsverhältnis außerordentlich fristlos
+gekündigt (Rn. 29); für diesen Fall der arbeitgeberseitigen Beendigung ist die
+Vertragsstrafe nicht vereinbart (Rn. 30), sie war deshalb nicht verwirkt.
 
 **Geltungszeitraum und Randbedingungen:** Entschieden nach § 307 Abs. 1
-Sätze 1 und 2 BGB, § 310 Abs. 4 Satz 2 BGB (aktuelles Recht). **Auflösungsprobe für die Anwendung dieses Eintrags:** Eine vorgelegte
-Vertragsstrafenklausel in einem Formulararbeitsvertrag ist **kein Treffer**
-gegen dieses Register, solange (1) sie der Höhe nach begrenzt ist
-(hier: max. ein Brutto-Monatsgehalt) und (2) das auslösende Fehlverhalten
-präzise, nicht erweiternd auslegungsfähig beschrieben ist. Fehlt eine dieser
-beiden Voraussetzungen — insbesondere eine Klausel, die *jede* Art der
-Vertragsbeendigung ohne Differenzierung nach Kündigungsgrund oder
--berechtigung erfasst —, ist die Auflösung dieses Gegenbeispiels **nicht**
-mehr gegeben; ein Treffer wäre dann eigenständig zu prüfen, nicht aus diesem
-Eintrag abzuleiten. Arbeitgeberin/Arbeitnehmer: Anlagenbau-Unternehmen und
+Sätze 1 und 2 BGB, § 310 Abs. 4 Satz 2 BGB (aktuelles Recht). **Auflösungsprobe für die Anwendung dieses Eintrags:** Der Senat löst den Fall durch
+Auslegung (Beendigung des Vertrages durch den Arbeitgeber, Rn. 28–30) und lässt offen, ob
+die Klausel im Übrigen der Inhaltskontrolle standhält (Rn. 26–28); das Landesarbeitsgericht
+hatte sie als unangemessen angesehen, weil sie auch eine berechtigte außerordentliche
+Kündigung des Arbeitnehmers erfasst (Rn. 15). Als Maßstab nennt der Senat, dass das die
+Vertragsstrafe auslösende Fehlverhalten präzise beschrieben sein muss und eine vom Wortlaut
+gelöste, erweiternde Auslegung dem entgegensteht (Rn. 25). Zur Höhe der Vertragsstrafe (hier
+höchstens ein Brutto-Monatsgrundgehalt) enthält die Entscheidung keine Aussage. Ein Treffer
+wäre daher stets eigenständig zu prüfen, nicht aus diesem Eintrag abzuleiten. Arbeitgeberin/Arbeitnehmer: Anlagenbau-Unternehmen und
 angestellter Verfahrensingenieur.
 
 **Verwandte/abweichende Entscheidungen:** Grundsatzentscheidung zur
@@ -234,18 +240,24 @@ sonstigen Teil zerlegbar ist, fällt sie vollständig weg (§ 306 Abs. 1, 2 BGB)
 
 **Geltungszeitraum und Randbedingungen:** Entschieden nach § 307 Abs. 1 Satz 2
 BGB iVm. § 3 Satz 1 MiLoG, § 1 Abs. 1, Abs. 2 MiLoG (Mindestlohngesetz in Kraft
-seit 16.08.2014, Mindestlohnpflicht ab 01.01.2015). **Ausdrücklich
-zeitlich bedingt:** Für Arbeitsverträge, die vor dem 01.01.2015 geschlossen
-wurden und seither nicht neu abgeschlossen (nicht bloß verlängert) wurden,
-trifft diese Entscheidung keine Aussage — der Senat differenziert im
-entschiedenen Fall selbst zwischen dem befristeten Arbeitsvertrag 2014 und
-dem inhaltsgleichen, unbefristet fortgesetzten Arbeitsvertrag 2015. Bei der Anwendung des Eintrags ist deshalb zu prüfen, (a) ob die vorgelegte Klausel *jeden*
-Anspruch ohne Ausnahme für den gesetzlichen Mindestlohn erfasst, und (b) ob
-der Vertrag nach dem 31.12.2014 geschlossen wurde — beides muss zutreffen.
+seit 16.08.2014, Mindestlohnpflicht ab 01.01.2015). **Ausdrücklich zeitlich bedingt:** Wurde der Arbeitsvertrag vor Inkrafttreten des
+Mindestlohngesetzes (16.08.2014) geschlossen, führt die Gesetzesänderung allein nicht zur
+Gesamtunwirksamkeit, sondern nur zur Teilunwirksamkeit der Ausschlussfrist für den Zeitraum ab dem 01.01.2015 (Rn. 45); offen lässt der Senat, ob dasselbe gilt wie bei einem Vertrag
+nach dem 31.12.2014, wenn die Klausel nach dem 16.08.2014, aber vor dem 01.01.2015
+vereinbart wurde (Rn. 41). Bei der nach dem 31.12.2014 vereinbarten Fortführung eines
+befristeten Arbeitsverhältnisses kommt es nicht darauf an, ob neu abgeschlossen oder bloß
+verlängert wurde, sondern darauf, ob die Ausschlussfrist bei der Fortsetzung erneut
+Gegenstand der rechtsgeschäftlichen Willensbildung der Parteien war (Rn. 53 f.); im
+entschiedenen Fall ging es um den befristeten Arbeitsvertrag 2014 und den fortgesetzten
+Arbeitsvertrag 2015. Bei der Anwendung des Eintrags ist deshalb zu prüfen, (a) ob die
+vorgelegte Klausel *jeden* Anspruch ohne Ausnahme für den gesetzlichen Mindestlohn erfasst,
+und (b) ob der Vertrag oder die erneute Vereinbarung der Klausel nach dem 31.12.2014 liegt.
 
-**Verwandte/abweichende Entscheidungen:** Wendet dieselbe Doktrin an wie BAG
-17.10.2017 — 9 AZR 80/17 — (dort zum selben Themenkomplex, nicht in diesem
-Register). Führt die sektorspezifische Vorentscheidung unten (`5 AZR 703/15`)
+**Verwandte/abweichende Entscheidungen:** Abgrenzung: BAG 17.10.2017 — 9 AZR
+80/17 (nicht in diesem Register) hält eine vor dem Mindestlohngesetz vereinbarte
+Ausschlussfrist für wirksam, weil das Arbeitsverhältnis vor dem 01.01.2015 endete;
+ob ein Verstoß gegen § 3 MiLoG zur Gesamtunwirksamkeit führt, lässt es offen
+(Rn. 19–23). Führt die sektorspezifische Vorentscheidung unten (`5 AZR 703/15`)
 auf den allgemeinen Mindestlohn fort — dort ging es um ein branchenspezifisches
 Mindestentgelt (PflegeArbbV) statt um den gesetzlichen Mindestlohn.
 
@@ -274,16 +286,16 @@ Anspruch auf das branchenspezifische **Mindestentgelt nach § 2 PflegeArbbV**
 verstößt im Anwendungsbereich dieser Verordnung gegen § 9 Satz 3 iVm. § 13
 AEntG und ist insoweit nach § 134 BGB unwirksam. Weil die Klausel nach ihrem
 Wortlaut nicht in einen mindestentgeltbezogenen und einen sonstigen Teil
-zerlegbar ist (§ 22 erfasst einheitlich „alle … Ansprüche"), führt der Verstoß
-zur **Gesamtunwirksamkeit** der Klausel (§ 306 BGB) — zusätzlich und
-unabhängig davon ist die Klausel auch wegen Verstoßes gegen das
-Transparenzgebot (§ 307 Abs. 1 Satz 2 BGB) unwirksam, soweit sie das
-Mindestentgelt nicht ausdrücklich ausnimmt: Der durchschnittliche Arbeitnehmer
-muss sonst annehmen, auch diesen Anspruch fristgerecht geltend machen zu
+zerlegbar ist (§ 22 erfasst einheitlich „alle … Ansprüche"), führt der Verstoß zur **Gesamtunwirksamkeit** der Klausel (§ 306 BGB; Rn. 23, 24). Der
+Aufrechterhaltung der Klausel für die übrigen Ansprüche steht außerdem das Transparenzgebot
+(§ 307 Abs. 1 Satz 2 BGB) entgegen, soweit sie das Mindestentgelt nicht ausdrücklich
+ausnimmt; ob § 9 Satz 3 AEntG eine geltungserhaltende Reduktion ermöglicht,
+lässt der Senat offen. Der durchschnittliche Arbeitnehmer muss sonst annehmen, auch diesen Anspruch fristgerecht geltend machen zu
 müssen, obwohl die Verordnung selbst eine großzügigere Zwölf-Monats-Frist
 vorsieht. Keine geltungserhaltende Reduktion, keine ergänzende
-Vertragsauslegung zugunsten des Verwenders (der es unschwer hätte vermeiden
-können, die Ausnahme zu formulieren).
+Vertragsauslegung zugunsten des Verwenders: Ihm wäre es „unschwer möglich
+gewesen, die Verfallklausel so zu formulieren, dass sie den Anspruch auf das
+Mindestentgelt nach § 2 PflegeArbbV ausnimmt" (Rn. 32).
 
 **Geltungszeitraum und Randbedingungen:** Entschieden nach § 9 Satz 3, § 13
 AEntG iVm. § 2, § 4 PflegeArbbV (Verordnung vom 15.07.2010) sowie § 307

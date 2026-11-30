@@ -37,12 +37,9 @@ BGB-Regeln) unbeachtlich, weil beide Klauseln sich widersprechen und Nr. X
 für den Erwerber ungünstiger ist.
 
 **Geltungszeitraum und Randbedingungen:** Entschieden nach § 5 AGBG
-(Unklarheitenregel; Art. 229 § 5 Satz 1 EGBGB — notarieller Kaufvertrag vom
-Juni 1995, Altvertrag). Materiell in § 305c Abs. 2 BGB fortgeführt; eine Bestätigung unter neuem Recht führt das Register nicht. **Verbraucherbezug:**
-Anders als die übrigen Einträge dieses Registers ist der Käufer hier **kein
-Unternehmer**, sondern ein privater Erwerber einer Eigentumswohnung
-(Souterrainwohnung, zur Vermietung genutzt) — ein Bauträgerkaufvertrag mit
-einem Verbraucher als Klauselgegner.
+(Unklarheitenregel; Art. 229 § 5 Satz 1 EGBGB — notarieller Kaufvertrag vom Juni
+1995, Altvertrag). Materiell in § 305c Abs. 2 BGB fortgeführt; eine Bestätigung
+unter neuem Recht führt das Register nicht.
 
 **Verwandte/abweichende Entscheidungen:** Zur Vorformulierungsschwelle
 („für eine Vielzahl von Verträgen" genügt bereits dreimalige
@@ -79,18 +76,17 @@ Erwerber nur einen Vertragspartner hat. Der Senat gibt damit ausdrücklich
 seine frühere, großzügigere Rechtsprechung zu Subsidiaritätsklauseln auf
 (siehe unten).
 
-**Geltungszeitraum und Randbedingungen:** Entschieden nach § 9 Abs. 2 Nr. 2
-AGBG (Art. 229 § 5 Satz 1 EGBGB — notarieller Kaufvertrag vom Juni 1995,
-Altvertrag). Materiell in § 307 Abs. 2 Nr. 2 BGB fortgeführt; eine Bestätigung unter neuem Recht führt das Register nicht. **Rechtsprechungsänderung
-statt Vertrauensschutzregel:** Der Senat hält an seiner bisherigen Linie
-(Subsidiaritätsklauseln in Bauträgerverträgen können wirksam sein, wenn sie
-nur zumutbare außergerichtliche Bemühungen verlangen, keine gerichtliche
-Verfolgung) **nicht mehr fest** — eine ausdrückliche Abkehr, keine
-zeitlich gestaffelte Übergangsregel wie bei VII ZR 210/01 oder VII ZR
-502/99. Es gibt hier also keine
-Vertrauensschutzfrist, sondern eine Grundsatzänderung ohne Bestandsschutz
-für Altfälle. **Verbraucherbezug:** wie beim ersten Eintrag zu VII ZR
-493/00 — Käufer als Verbraucher, kein Unternehmer.
+**Geltungszeitraum und Randbedingungen:** Entschieden nach § 9 Abs. 2 Nr. 2 AGBG
+(Art. 229 § 5 Satz 1 EGBGB — notarieller Kaufvertrag vom Juni 1995, Altvertrag).
+Materiell in § 307 Abs. 2 Nr. 2 BGB fortgeführt; eine Bestätigung unter neuem
+Recht führt das Register nicht. **Rechtsprechungsänderung statt
+Vertrauensschutzregel:** Der Senat hält an seiner bisherigen Linie
+(Subsidiaritätsklauseln in Bauträgerverträgen können wirksam sein, wenn sie nur
+zumutbare außergerichtliche Bemühungen verlangen, keine gerichtliche Verfolgung)
+**nicht mehr fest** — eine ausdrückliche Abkehr, keine zeitlich gestaffelte
+Übergangsregel wie bei VII ZR 210/01 oder VII ZR 502/99. Es gibt hier also keine
+Vertrauensschutzfrist, sondern eine Grundsatzänderung ohne Bestandsschutz für
+Altfälle.
 
 **Verwandte/abweichende Entscheidungen:** Gibt auf: VII ZR 73/94
 (06.04.1995) und VII ZR 6/97 (04.12.1997) — beide hatten

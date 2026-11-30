@@ -75,14 +75,16 @@ Treffer eindeutiger ausfallen als andere.
 
 Ein baurechtlicher Registereintrag kann eine Klausel der VOB/B betreffen. Die VOB/B ist selbst
 AGB, aber privilegiert (§ 310 Abs. 1 Satz 3 BGB) — solange sie „als Ganzes", ohne inhaltliche
-Abweichung, vereinbart ist. Nach gefestigter Rechtsprechung (grundlegend BGH VII ZR 419/02,
+Abweichung, vereinbart ist, und nur gegenüber Unternehmern, juristischen Personen des
+öffentlichen Rechts und öffentlich-rechtlichen Sondervermögen; gegenüber Verbrauchern gilt die
+Privilegierung nicht (BGH VII ZR 55/07, 24.07.2008, BGHZ 178, 1, Rn. 28). Nach gefestigter Rechtsprechung (grundlegend BGH VII ZR 419/02,
 22.01.2004, BGHZ 157, 346; bestätigt bis BGH VII ZR 34/20, 19.01.2023) nimmt **jede**
 vertragliche Abweichung von der VOB/B ihr die Privilegierung für das gesamte Klauselwerk,
 unabhängig vom Gewicht der Abweichung. Ausführlich:
 `references/register/vob-b-privilegierung.md`.
 
 **Was das für die Einordnung eines Registertreffers heißt, ohne einen neuen Prüfschritt zu
-erzeugen:** Setzt ein Registereintrag voraus, dass die VOB/B ihre Privilegierung behalten hat
+erzeugen:** Setzt ein Registereintrag voraus, dass die VOB/B ihre Privilegierung verloren hat
 (weil die entschiedene Klausel nur unter dieser Voraussetzung überhaupt zur Inhaltskontrolle
 kam), ist das eine Randbedingung des Präzedenzfalls — keine Aufforderung, den vorgelegten
 Vertrag auf sonstige VOB/B-Abweichungen zu durchsuchen.
@@ -105,7 +107,7 @@ benannt und dem Anwender überlassen, nie vom Skill selbst bejaht oder verneint.
 
 ## Was diese Referenz nicht ist
 
-Sie ist kein Prüfschema zum Abarbeiten und kein Ersatz für die vier in der `SKILL.md`
+Sie ist kein Prüfschema zum Abarbeiten und kein Ersatz für die fünf in der `SKILL.md`
 benannten Kompetenzgrenzen. Sie beantwortet eine einzige Frage: Wo im gesetzlichen Aufbau
 steht das, was das Register tatsächlich leistet — und wo beginnen die Fragen, die dieser
 Skill ausdrücklich nicht stellt.
