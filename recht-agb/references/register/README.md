@@ -270,6 +270,7 @@ Klauselvergleich, erschlossen.
 | `vertragsstrafe.md` | Vertragsstrafe wegen Verzugs | VII ZR 46/98, VII ZR 210/01, VII ZR 42/22 |
 | `sicherheitsleistung.md` | Sicherheiten im Bauvertrag | VII ZR 458/97, VII ZR 502/99, VII ZR 314/01, VII ZR 164/12 (zwei Einträge: Nr. 33.1 und Nr. 34.6 ZVB) |
 | `verguetung-nebenkosten.md` | Vergütungsnebenabreden | VII ZR 73/00 (zwei Einträge — siehe unten) |
+| `gewerberaum-nebenkosten.md` | Nebenkosten in der Gewerberaummiete (Wartungskosten an Gemeinschaftsanlagen; XII. Zivilsenat) | XII ZR 90/25 (wirksam), XII ZR 112/10 und XII ZR 56/11 (ein Eintrag, unwirksam) |
 | `bautraegervertrag.md` | Bauträgervertrag | VII ZR 493/00 (zwei Einträge — siehe unten) |
 | `schoenheitsreparaturen-fristenplan.md` | Schönheitsreparaturen (Mietrecht) | VIII ZR 361/03, VIII ZR 351/04, VIII ZR 106/05, VIII ZR 163/05, VIII ZR 316/06, VIII ZR 185/14 |
 | `vob-b-privilegierung.md` | VOB/B-Privilegierung (Randbedingung; abgleichbar sind die auslösenden Abweichungen und die beanstandeten VOB/B-Bestimmungen) | VII ZR 419/02, VII ZR 129/02, VII ZR 226/05, VII ZR 212/07, VII ZR 34/20 |

@@ -186,13 +186,8 @@ Alle Beispiele sind **frei erfunden**. Personen, Firmen und Vorgänge existieren
 Jede Fassung wird an frei erfundenen Prüffällen gemessen: an fehlerhaften Texten, in denen der Skill den Fehler
 finden soll, und an fehlerfreien, an denen er nichts beanstanden darf. Eine Änderung wird nur übernommen, wenn sie
 auf keiner der beiden Seiten schlechter abschneidet.
-
-## Herkunft
-
-`recht-grammatik` geht auf das Paket
-[sky-magenta/pravo-grammatika](https://github.com/sky-magenta/pravo-grammatika) des russischen
-Damascus-Ink-Trivium von Sofya Smirnova zurück. Das Vorbild steht unter der MIT-Lizenz. Der Skill ist für das
-deutsche Recht neu geschrieben und enthält keinen Text des Vorbilds mehr.
+Berichtigungen sachlicher Fehler sind davon ausgenommen: Sie werden sofort ausgeliefert und im nächsten
+Prüfzyklus nachgemessen.
 
 ## Rechtlicher Rahmen
 
@@ -213,6 +208,9 @@ nur Nummer, Titel, Ausgabestand und Abschnitt.
 ## Lizenz
 
 [MIT](LICENSE) · © 2026 Eisengallus
+
+Herkunft: `recht-grammatik` geht auf das MIT-lizenzierte Paket [pravo-grammatika](https://github.com/sky-magenta/pravo-grammatika)
+von Sofya Smirnova zurück. Es ist für das deutsche Recht neu geschrieben und enthält keinen Text des Vorbilds.
 
 Der Name „Eisengallus“, das Signet und die Farbpalette sind Kennzeichen und werden von der Lizenz nicht
 erfasst. „Claude“, „Claude Code“, „Anthropic“, „Cursor“, „Codex“ und „Microsoft 365 Copilot“ sind Kennzeichen
