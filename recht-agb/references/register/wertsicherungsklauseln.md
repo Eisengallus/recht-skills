@@ -35,10 +35,8 @@ die Wirksamkeit der Klausel selbst.
 **Geltungszeitraum und Randbedingungen:** Entschieden nach § 9 Abs. 1 AGBG
 (Alt-Fassung, Art. 229 § 5 Satz 1 EGBGB; Mietvertrag von 1992). Gilt
 ausdrücklich nur für **preisgebundenen** Wohnraum (öffentlich geförderter
-Wohnungsbau, § 8 Abs. 1 WoBindG i. V. m. § 4 Abs. 8 NMV) — eine
-Übertragung auf freie Indexmietvereinbarungen außerhalb der Preisbindung ist
-von dieser Entscheidung nicht gedeckt und methodisch zweifelhaft, weil deren
-gesetzlicher Rahmen (Preisklauselgesetz statt WoBindG/NMV) ein anderer ist.
+Wohnungsbau; für die Mieterhöhung gilt nach § 4 Abs. 8 Satz 1 NMV § 10 Abs. 1
+WoBindG entsprechend, unter II 2 a).
 Wohnraummiete, Verwender: Klägerin (Vermieterin, öffentlich geförderter
 Wohnungsbau).
 

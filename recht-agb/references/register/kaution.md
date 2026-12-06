@@ -177,10 +177,9 @@ Fälligkeitsabrede nach § 551 Abs. 2, Abs. 4 BGB unwirksam, nicht die Kaution
 Mietverhältnisse, weil Art. 229 § 3 EGBGB keine Übergangsvorschrift enthält.
 
 **Geltungszeitraum und Randbedingungen:** Vertrag vom 15.06.2001, Maßstab
-§ 551 BGB. Das ist der einzige Eintrag dieser Gruppe, in dem eine
-Kautionsklausel **vollständig** wirksam ist, und der Grund ist ihre Kargheit:
-Betrag, sonst nichts. Alles, was der Gesetzgeber in § 551 Abs. 2 und 3 BGB
-regelt, regelt der Vertrag nicht — und kann deshalb nicht abweichen.
+§ 551 BGB. Die Abrede nennt nur den Betrag und regelt die Fälligkeit nicht;
+deshalb weicht sie nicht von § 551 Abs. 2 BGB ab, und die Fälligkeit richtet
+sich nach dem Gesetz (unter II 1 a).
 
 **Verwandte/abweichende Entscheidungen:** VIII ZR 344/02, VIII ZR 86/03, VIII
 ZR 166/03 (Fälligkeitsabreden, die fallen), VIII ZR 98/10 (Ratenzahlungsrecht

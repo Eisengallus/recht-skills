@@ -85,19 +85,6 @@ dem Kommando und der Antwort des Skills. Issues sind öffentlich: Verwenden Sie 
 anonymisierte Texte, ohne Mandats-, Geschäfts- oder personenbezogene Daten. Pull Requests nimmt dieses
 Repositorium nicht an. Was aus einem Issue folgt, fließt über eine gemessene neue Fassung ein.
 
-## Herkunft
-
-`recht-grammatik`, `recht-rhetorik` und `recht-logik` gehen auf die drei Pakete des russischen
-Damascus-Ink-Trivium von Sofya Smirnova zurück, `recht-logik` dazu auf `logika` von Pavel Rykov:
-
-- [sky-magenta/pravo-grammatika](https://github.com/sky-magenta/pravo-grammatika)
-- [sky-magenta/pravo-ritorika](https://github.com/sky-magenta/pravo-ritorika)
-- [sky-magenta/pravo-logika](https://github.com/sky-magenta/pravo-logika)
-- [EvilFreelancer/logika](https://github.com/EvilFreelancer/logika)
-
-Die Vorbilder stehen unter der MIT-Lizenz. Die drei Skills sind für das deutsche Recht neu geschrieben und
-enthalten keinen Text der Vorbilder mehr. Die übrigen fünf Skills sind eigene Arbeiten ohne Vorbild.
-
 ## Rechtlicher Rahmen
 
 Die Skills erbringen **keine Rechtsdienstleistung** im Sinne des Rechtsdienstleistungsgesetzes. Sie geben
@@ -120,6 +107,13 @@ ein Register oder eine Referenz eine Entscheidung nennt, ist es eine echte Entsc
 
 Die Lizenz erfasst die Texte dieses Repositoriums. Der Name „Eisengallus“, das Signet und die Farbpalette sind
 Kennzeichen und werden von ihr nicht erfasst.
+
+Herkunft: `recht-grammatik`, `recht-rhetorik` und `recht-logik` gehen auf die MIT-lizenzierten Pakete
+[pravo-grammatika](https://github.com/sky-magenta/pravo-grammatika),
+[pravo-ritorika](https://github.com/sky-magenta/pravo-ritorika) und
+[pravo-logika](https://github.com/sky-magenta/pravo-logika) von Sofya Smirnova zurück, `recht-logik` auch auf
+[logika](https://github.com/EvilFreelancer/logika) von Pavel Rykov. Sie sind für das deutsche Recht neu
+geschrieben und enthalten keinen Text der Vorbilder.
 
 „Claude“, „Claude Code“, „Anthropic“, „Cursor“, „Codex“, „Microsoft 365 Copilot“ und „Copilot Studio“ sind
 Kennzeichen ihrer jeweiligen Inhaber. Sie werden ausschließlich beschreibend zur Angabe der Kompatibilität
