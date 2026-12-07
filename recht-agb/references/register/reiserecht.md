@@ -6,7 +6,7 @@ desselben Klauselwerks betreffen und je eigene tragende Gründe tragen — wie
 bei `verguetung-nebenkosten.md` und `bautraegervertrag.md` (siehe
 `README.md`, Abschnitt „Klauselebene statt Entscheidungsebene").
 
-## Anzahlungs- und Restzahlungsklausel — X ZR 13/14
+## Anzahlungs- und Restzahlungsklausel — X ZR 13/14 (unwirksam; Anzahlung über 20 % ohne Nachweis, Restzahlung früher als 30 Tage vor Reiseantritt)
 
 **Klauselwortlaut:** „2.1 [Innerhalb einer Woche nach Erhalt der
 Reisebestätigung/Rechnung wird die vereinbarte und auf der
@@ -64,7 +64,7 @@ gesetzlichen Insolvenzsicherung (§ 651k BGB a. F.).
 
 ---
 
-## Rücktrittspauschale ohne hinreichende Differenzierung — X ZR 13/14
+## Rücktrittspauschale ohne hinreichende Differenzierung — X ZR 13/14 (unwirksam)
 
 **Klauselwortlaut:** „5.3 In der Regel betragen die Rücktrittspauschalen, die
 wir im Falle Ihres Rücktritts von der Reise je angemeldetem Teilnehmer fordern
@@ -93,7 +93,8 @@ Reisenden der Einwand, im Einzelfall seien mehr als die gewöhnlich zu
 ersparenden Aufwendungen erspart worden, gerade **nicht** eröffnet ist, würde
 eine zu grobe Pauschalierung sein gesetzliches Rücktrittsrecht aushöhlen. Der Reiseveranstalter muss im Streitfall darlegen und beweisen, dass er die Pauschale unter
 Beachtung dieser gesetzlichen Kriterien berechnet hat (Rn. 31); hier hatte die Beklagte
-keine Angaben zu den gewöhnlich entstehenden Kosten gemacht (Rn. 32). Der Satz, die Angabe
+keine Angaben zu den gewöhnlich entstehenden Kosten gemacht (Rn. 32). Der Senat hält die
+Pauschalklausel deshalb für unwirksam (Rn. 12; Gründe II 3 c). Der Satz, die Angabe
 „Last-Minute-Reisen" allein reiche nicht aus, betrifft die Anzahlungsklausel 2.1 (Rn. 23),
 nicht die Rücktrittspauschale.
 

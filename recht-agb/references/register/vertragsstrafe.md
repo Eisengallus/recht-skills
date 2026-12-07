@@ -1,6 +1,6 @@
 # Vertragsstrafe wegen Verzugs
 
-## Vertragsstrafe — Tagessatz 0,5 %, Obergrenze 5 % — VII ZR 46/98
+## Vertragsstrafe — Tagessatz 0,5 %, Obergrenze 5 % — VII ZR 46/98 (unwirksam)
 
 **Klauselwortlaut:** „Hat der Auftragnehmer die Überschreitung vereinbarter
 Ausführungsund Lieferfristen zu vertreten - das gilt auch für
@@ -51,7 +51,7 @@ generellen 5-%-Grenze zustimmend zitiert.
 
 ---
 
-## Vertragsstrafe — Tagessatz 0,15 %, Obergrenze 10 % — VII ZR 210/01
+## Vertragsstrafe — Tagessatz 0,15 %, Obergrenze 10 % — VII ZR 210/01 (unwirksam)
 
 **Klauselwortlaut:** „§ 10 Vertragsstrafe Der Auftragnehmer verpflichtet
 sich, bei Überschreitung der vertraglich vereinbarten Fertigstellungstermine
@@ -101,7 +101,7 @@ nicht mehr um die Höhe der Obergrenze (hier: über 5 %), sondern um deren
 
 ---
 
-## Vertragsstrafe — Bezugsgröße bei Einheitspreisvertrag — VII ZR 42/22
+## Vertragsstrafe — Bezugsgröße bei Einheitspreisvertrag — VII ZR 42/22 (unwirksam)
 
 **Klauselwortlaut:** „2. Vertragsstrafen (§ 11 VOB/B) 2.1 Der
 Auftragnehmer hat bei Überschreitung der unter 1. genannten Einzelfristen

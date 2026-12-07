@@ -1,6 +1,6 @@
 # Verbraucherkreditrecht — Bankentgelte in Darlehensverträgen
 
-## Kontoführungsgebühr im Verbraucherdarlehen — XI ZR 388/10
+## Kontoführungsgebühr im Verbraucherdarlehen — XI ZR 388/10 (unwirksam)
 
 **Klauselwortlaut:** „1 Darlehenskosten, Rückzahlung ……… 1.4 Sonstige Kosten:
 Alle durch den Abschluss und Vollzug dieses Vertrages einschließlich der

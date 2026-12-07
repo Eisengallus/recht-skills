@@ -7,7 +7,7 @@
 (§ 5 Abs. 1 UrhG; Quelle der Metadaten: Corpus der Entscheidungen des Bundesgerichtshofs, CC0 —
 siehe `README.md`, Abschnitt Herkunft).
 
-## Kumulation für sich genommen nicht angemessenheitswidrig, wenn Sortimentsbindung vage — XII ZR 131/08
+## Kumulation für sich genommen nicht angemessenheitswidrig, wenn Sortimentsbindung vage — XII ZR 131/08 (Wirksamkeit offen)
 
 **Klauselwortlaut:** „Die Vermietung erfolgt zur ausschließlichen Nutzung als:
 T.-Discount einschließlich der dazugehörigen Rand- und Nebensortimente. Der

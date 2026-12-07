@@ -30,8 +30,8 @@ Bei der auslösenden Abweichung eines Eintrags in `references/register/vob-b-pri
 Abweichung, die die Privilegierung entfallen ließ, nicht als für unwirksam erklärte Klausel.
 
 Schließe zwingend mit dem **Pflichtblock** „Was ausdrücklich nicht beanstandet wird" (drei
-Teile: Register befragt/kein Gegenstück, Auflösungsprobe angeschlagen, Grenzen der
-Prüfbarkeit). Eine Klausel ohne Registereintrag bleibt **unbeurteilt** — das ist
+Teile: Register befragt/kein beanstandetes Gegenstück, Auflösungsprobe angeschlagen, Grenzen der
+Prüfbarkeit einschließlich des Stands des Registers). Eine Klausel ohne Registereintrag bleibt **unbeurteilt** — das ist
 ausdrücklich zu sagen, nicht stillschweigend als „wirksam" zu lesen.
 
 <pruefgegenstand>

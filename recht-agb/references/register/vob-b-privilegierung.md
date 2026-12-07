@@ -79,7 +79,7 @@ fast 20 Jahre Bestand derselben Kippregel.
 
 ---
 
-## VOB/B-Privilegierung — Bestätigung, Verjährungsklausel — VII ZR 129/02
+## VOB/B-Privilegierung — Bestätigung, Verjährungsklausel — VII ZR 129/02 (unwirksam; isolierte Verjährungsklausel § 13 Nr. 4 VOB/B)
 
 **Klauselwortlaut:** „Jede vertragliche Abweichung von der VOB/B führt dazu, daß diese
 nicht als Ganzes vereinbart ist (BGH, Urteil vom 22. Januar 2004 – VII ZR 419/02)."
@@ -113,7 +113,7 @@ ZR 308/89, BGHZ 111, 388, 392.
 
 ---
 
-## VOB/B-Privilegierung — öffentlicher Auftraggeber, Bürgschaft auf erstes Anfordern — VII ZR 226/05
+## VOB/B-Privilegierung — öffentlicher Auftraggeber, Bürgschaft auf erstes Anfordern — VII ZR 226/05 (unwirksam; § 16 Nr. 3 VOB/B als isolierte Klausel; zur Bürgschaftsklausel keine Entscheidung)
 
 **Klauselwortlaut:** „Jede Abweichung von der VOB/B führt, auch wenn sie sich in einem
 Vertrag mit einem öffentlichen Auftraggeber findet, dazu, dass die VOB/B nicht als

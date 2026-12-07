@@ -1,13 +1,14 @@
 # Bauträgervertrag
 
-## Gewährleistungsabtretung — Haftungsbeschränkung widerspricht Nr. XIII — VII ZR 493/00
+## Gewährleistungsabtretung — Haftungsbeschränkung widerspricht Nr. XIII — VII ZR 493/00 (unwirksam; unbeachtlich nach § 5 AGBG)
 
 > **Zwei Einträge zu diesem Aktenzeichen, wie bei VII ZR 73/00 in
 > `verguetung-nebenkosten.md`** (siehe `README.md`, „Klauselebene statt
 > Entscheidungsebene"): Die Entscheidung entscheidet zwei verschiedene
 > Klauseln desselben Vertrags — Gewährleistungsabtretung (dieser Eintrag)
-> und Subsidiaritätsklausel (unten) — mit zwei unabhängigen
-> Unwirksamkeitsgründen. Ein Eintrag je Klausel trennt die Rechtssätze
+> und Subsidiaritätsklausel (unten) — aus zwei verschiedenen Gründen: Die
+> Abtretungsklausel ist nach § 5 AGBG unbeachtlich, die Subsidiaritätsklausel
+> verstößt gegen § 9 Abs. 2 Nr. 2 AGBG. Ein Eintrag je Klausel trennt die Rechtssätze
 > sauber, statt sie unter einem Aktenzeichen zu vermengen.
 
 **Klauselwortlaut:** „X. Übergabe ... Mit der Übergabe des Kaufobjektes
@@ -34,7 +35,9 @@ abgetretenen Schuldner (Bauunternehmer, Architekten usw.) schulden — sie
 ist nach der vertragsinternen Unklarheitenregel (§ 5 AGBG) gegenüber der
 großzügigeren Klausel Nr. XIII (Haftung nach werkvertraglichen
 BGB-Regeln) unbeachtlich, weil beide Klauseln sich widersprechen und Nr. X
-für den Erwerber ungünstiger ist.
+für den Erwerber ungünstiger ist. Der Senat nennt die Klausel deshalb „unwirksam“;
+ob sie den Erwerber auch unangemessen benachteiligt (§ 9 AGBG), lässt er offen,
+weil es darauf nicht ankommt (Gründe II 2 b).
 
 **Geltungszeitraum und Randbedingungen:** Entschieden nach § 5 AGBG
 (Unklarheitenregel; Art. 229 § 5 Satz 1 EGBGB — notarieller Kaufvertrag vom Juni
@@ -54,7 +57,7 @@ Unwirksamkeitsgrund.
 
 ---
 
-## Subsidiaritätsklausel — außergerichtliche Inanspruchnahme der Baubeteiligten vor Eigenhaftung — VII ZR 493/00
+## Subsidiaritätsklausel — außergerichtliche Inanspruchnahme der Baubeteiligten vor Eigenhaftung — VII ZR 493/00 (unwirksam)
 
 **Klauselwortlaut:** „es dem Käufer nicht gelingt, Gewährleistungsansprüche
 gegen am Bau Beteiligte innerhalb angemessener Frist außergerichtlich

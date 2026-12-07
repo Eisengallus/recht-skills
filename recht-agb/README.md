@@ -203,6 +203,8 @@ vorgelegte Klauseln mit einem Bestand veröffentlichter Entscheidungen und sagt,
 eine Entscheidung auf die vorgelegte Klausel übertragbar ist, bleibt der rechtlichen Prüfung vorbehalten. Jede
 Ausgabe ist von einer rechtskundigen Person zu prüfen.
 
+Die VOB/B (DIN 1961) ist kein amtliches Werk; das Register gibt ihren Wortlaut nur als Zitat aus einem Urteil wieder.
+
 Ob der Einsatz unter die KI-Verordnung (Verordnung (EU) 2024/1689) fällt, ist für das konkrete
 Einsatzszenario zu prüfen. Anwendungen in der Rechtspflege können als Hochrisiko einzustufen sein; das ist
 nicht pauschal zu verneinen.

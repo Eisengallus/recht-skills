@@ -139,7 +139,7 @@ kombinierten Klauseln: VIII ZR 163/05 (unten, ebenfalls 05.04.2006).
 
 ---
 
-## Summierungseffekt — VIII ZR 163/05
+## Summierungseffekt — VIII ZR 163/05 (unwirksam durch Summierungseffekt; die Fristenklausel allein nicht zu beanstanden)
 
 **Klauselwortlaut:** „Der Mieter hat insbesondere die Verpflichtung, auf seine Kosten
 alle Schönheitsreparaturen … auszuführen bzw. ausführen zu lassen… Schönheitsreparaturen
@@ -265,7 +265,7 @@ ist die Endrenovierungsklausel schon für sich allein unwirksam.
 
 ---
 
-## Unrenoviert übergebene Wohnung ohne Ausgleich — VIII ZR 185/14
+## Unrenoviert übergebene Wohnung ohne Ausgleich — VIII ZR 185/14 (unwirksam)
 
 **Klauselwortlaut:** „§ 4 Nr. 6 Der Mieter ist verpflichtet, die während des
 Mietverhältnisses anfallenden Schönheitsreparaturen auf eigene Kosten

@@ -108,7 +108,7 @@ Gewährleistungseinbehalts, nicht um das Anfordern-Privileg als solches).
 
 ---
 
-## Gewährleistungsbürgschaft, Befristung durch den Auftraggeber vorgegeben — VII ZR 314/01
+## Gewährleistungsbürgschaft, Befristung durch den Auftraggeber vorgegeben — VII ZR 314/01 (unwirksam)
 
 **Klauselwortlaut:** „Zahlungen auf Schlußrechnungen werden bis zu 95 % des
 Nettowertes geleistet. Der Rest ist durch eine kostenlose und befristete

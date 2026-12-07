@@ -13,8 +13,17 @@ verifiziert wurde (siehe „Dateien" unten).
   Oberlandesgerichte ist nicht erschlossen, obwohl gerade im Baurecht ein erheblicher Teil
   der praxisrelevanten Klausel-Rechtsprechung dort liegt.
 - **Nur Entscheidungen, deren Volltext einen abgrenzbaren, wörtlichen Klauselwortlaut
-  enthält** (Einzelheiten unten), und nur aus dem Zeitraum der Quellen (Bundesgerichtshof ab 2000,
-  Bundesarbeitsgericht 2010 bis 2020).
+  enthält** (Einzelheiten unten), und überwiegend aus dem Zeitraum der Quellen (Bundesgerichtshof ab 2000,
+  Bundesarbeitsgericht 2010 bis 2020); einzeln nachgetragen ist XII ZR 90/25 (siehe „Stand“).
+
+## Stand
+
+**Rechtsprechung eingearbeitet bis 02.04.2025 (Bundesgerichtshof, Zivilsenate VII, VIII, X, XI und XII) und
+23.06.2020 (Bundesarbeitsgericht, 5., 8. und 9. Senat); einzeln nachgetragen XII ZR 90/25 (11.11.2026).**
+Spätere Entscheidungen, die die Registereinträge zitieren, wurden bis 16.09.2026 (Bundesgerichtshof) bzw.
+30.07.2026 (Bundesarbeitsgericht) auf Bestätigung oder Abweichung durchsucht, aber noch nicht eingearbeitet; ein
+Eintrag kann durch sie geändert oder überholt sein. Nicht gesichtet sind die Oberlandesgerichte, die übrigen Senate
+und Beschlüsse ohne Leitsatz. Zwischen zwei Sichtungen sind Lücken möglich.
 
 ## Was zusätzlich abgedeckt ist
 
@@ -297,16 +306,19 @@ VII ZR 493/00 entscheidet ebenfalls zwei verschiedene Klauseln desselben
 Vertrags (Gewährleistungsabtretung und Subsidiaritätsklausel). Anders als
 bei VII ZR 73/00 sind hier **beide** Klauseln unwirksam — die Trennung in
 zwei Einträge folgt hier nicht aus einer Wirksam/Unwirksam-Unterscheidung,
-sondern daraus, dass die beiden Klauseln zwei unabhängige
-Unwirksamkeitsgründe tragen (Haftungsbeschränkung durch Abtretung
-einerseits, unzulässige Subsidiarität andererseits) und deshalb eigene
-Rechtssätze sind, auch wenn dieselbe Entscheidung sie trägt.
+sondern daraus, dass verschiedene Gründe die beiden Klauseln tragen: Die
+Abtretungsklausel ist nach § 5 AGBG unbeachtlich, weil sie einer anderen
+Klausel desselben Vertrags widerspricht (ob sie unangemessen benachteiligt,
+lässt der Senat offen); die Subsidiaritätsklausel benachteiligt nach § 9
+Abs. 2 Nr. 2 AGBG unangemessen. Es sind deshalb eigene Rechtssätze, auch
+wenn dieselbe Entscheidung sie trägt.
 
 ## Herkunft
 
 Alle Klauselwortlaute stammen ausschließlich aus amtlichen Volltexten
-(§ 5 Abs. 1 UrhG) zweier offener Entscheidungssammlungen unter CC0 1.0
+(§ 5 Abs. 1 UrhG), fast alle aus zwei offenen Entscheidungssammlungen unter CC0 1.0
 Universal: dem Corpus der Entscheidungen des Bundesgerichtshofs (für die Bau-, Miet-,
 Gewerberaummiet-, Verbraucherkredit- und Reiserecht-Dateien) und dem Corpus der
-Entscheidungen des Bundesarbeitsgerichts (für `arbeitsrecht.md`).
+Entscheidungen des Bundesarbeitsgerichts (für `arbeitsrecht.md`); der Eintrag XII ZR 90/25 stammt aus dem
+amtlichen Volltext dieser Entscheidung.
 Keine Formulierung aus Handbüchern oder Kommentaren ist in dieses Register übernommen.

@@ -18,7 +18,7 @@ lässt sich aus keinem der beiden Einträge ableiten.
 
 ---
 
-## Mitarbeiterdarlehen — sofortige Gesamtfälligkeit bei Beendigung — 8 AZR 67/15
+## Mitarbeiterdarlehen — sofortige Gesamtfälligkeit bei Beendigung — 8 AZR 67/15 (unwirksam)
 
 **Klauselwortlaut:** „Wenn das Arbeitsverhältnis zwischen den
 Darlehensvertragsparteien vor vollständiger Tilgung der Darlehensschuld -
@@ -136,7 +136,7 @@ gegen ihren Volltext verifiziert werden.
 
 ---
 
-## Ausbildungskosten-Rückzahlung, kombiniert mit Gehaltsstaffelung — 9 AZR 434/15
+## Ausbildungskosten-Rückzahlung, kombiniert mit Gehaltsstaffelung — 9 AZR 434/15 (unwirksam; nur in Kombination mit der Gehaltsstaffelung)
 
 **Klauselwortlaut:** „1.4 RÜCKZAHLUNG DER AUSBILDUNGSKOSTEN Sämtliche Kosten
 der Ausbildung mit den Nebenkosten und die Ausbildungsunterstützung (im
@@ -263,7 +263,7 @@ Mindestentgelt (PflegeArbbV) statt um den gesetzlichen Mindestlohn.
 
 ---
 
-## Ausschlussfristenklausel ohne Mindestentgelt-Ausnahme (Pflegebranche) — 5 AZR 703/15
+## Ausschlussfristenklausel ohne Mindestentgelt-Ausnahme (Pflegebranche) — 5 AZR 703/15 (unwirksam)
 
 **Klauselwortlaut:** „§ 22 Ausschlussfrist bei Geltendmachung von Ansprüchen
 (1) Alle beiderseitigen Ansprüche aus dem Arbeitsverhältnis und solche, die
