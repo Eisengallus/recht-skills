@@ -64,13 +64,19 @@ einen einzelnen oder alle acht installieren.
 
 Für **Microsoft 365 Copilot** gibt es keinen Skill-Ordner. Dort wird der Skill in Microsoft Copilot Studio
 einem Agenten als ZIP-Datei mit `SKILL.md`, `references/` und `commands/` hinzugefügt. Slash-Befehle gibt es
-dort nicht, den Modus nennen Sie in der Anfrage.
+dort nicht, den Modus nennen Sie in der Anfrage. Die Einrichtung Schritt für Schritt steht unter
+[`copilot-studio/`](copilot-studio/); die ZIP-Dateien liegen beim
+[aktuellen Release](https://github.com/Eisengallus/recht-skills/releases/latest).
 
 ## Was dieses Repositorium enthält
 
 Enthalten sind die acht Skills: je Ordner die Anweisung (`SKILL.md`), die Referenztexte (`references/`), die
 Kommandos (`commands/`), die Manifeste, eine `README.md` und eine Kopie der `LICENSE`, damit der Lizenzvermerk
 mitgeht, wenn nur ein einzelner Ordner kopiert wird.
+
+Dazu kommt der Ordner [`copilot-studio/`](copilot-studio/) mit der Anleitung für Microsoft Copilot Studio und
+der Agentenanweisung (`agent-anweisung.md`). Die ZIP-Dateien für Copilot Studio liegen nicht im Repositorium,
+sie hängen am [Release](https://github.com/Eisengallus/recht-skills/releases/latest).
 
 ## Wie die Skills geprüft werden
 
