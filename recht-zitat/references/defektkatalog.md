@@ -22,7 +22,7 @@ eine Regel, die aus dem Zweck folgt (auffinden können), aber nirgends vorgeschr
 ### F.gericht_fehlt — Aktenzeichen oder Datum ohne Gericht
 
 **Erscheinungsbild.** Der Nachweis nennt ein Aktenzeichen, ein Datum oder beides, aber kein
-Gericht: „(Urteil vom 2. März 2021 – 21 U 1098/20)", „vgl. Beschluss 20 W 2/26".
+Gericht: „(Urteil vom 2. März 2021 – 21 U 1098/20)", „vgl. Urteil 20 W 2/26".
 
 **Warum nicht auffindbar.** Dieselbe Zahlenfolge führen viele Gerichte: Ein Aktenzeichen
 `21 U 1098/20` kann es an jedem Oberlandesgericht mit einem 21. Zivilsenat geben. Erst das

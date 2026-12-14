@@ -52,7 +52,7 @@ der laufenden Nummer und dem Jahrgang. Beobachtete Formen, alle aus amtlichen Qu
 | Bundesarbeitsgericht | Senat, Registerzeichen, Nummer/Jahr | `8 AZR 775/13` |
 | Bundesfinanzhof | römischer Senat, Registerzeichen, Nummer/Jahr | `XI R 21/16`, `IV B 77/22` |
 | Bundessozialgericht | `B`, Senat, Registerzeichen, Nummer/Jahr, Revisionszeichen | `B 12 R 9/18 R` |
-| Oberlandesgericht, Kammergericht | Senat, Registerzeichen, Nummer/Jahr, teils mit Präfix | `21 U 1098/20`, `VII-Verg 59/17`, `I-20 W 2/26` |
+| Oberlandesgericht, Kammergericht | Senat, Registerzeichen, Nummer/Jahr, teils mit Präfix | `21 U 1098/20`, `VII-Verg 59/17`, `I-30 U 7/24` |
 | Landesarbeitsgericht | Kammer, Registerzeichen, Nummer/Jahr | `6 Sa 152/22` |
 | Verwaltungsgerichtshof | Senat, Registerzeichen, Nummer/Jahr | `12 S 470/26` |
 

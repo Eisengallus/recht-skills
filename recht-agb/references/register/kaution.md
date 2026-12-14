@@ -9,9 +9,9 @@ Kautionsklauseln des Wohnraummietrechts fallen nicht an § 307 BGB, sondern
 am **zwingenden Mietrecht**: § 550b BGB a.F. (Verträge vor dem 01.09.2001)
 bzw. § 551 BGB, dessen Abs. 4 jede zum Nachteil des Mieters abweichende
 Vereinbarung für unwirksam erklärt — gleich, ob sie formularmäßig oder
-individuell getroffen ist. Der BGH lässt in vier der acht Einträge
+individuell getroffen ist. Der BGH lässt in drei der acht Einträge
 **ausdrücklich offen**, ob die Klausel eine Allgemeine Geschäftsbedingung ist
-(VIII ZR 86/03, VIII ZR 166/03, VIII ZR 243/03 zweimal), weil das Ergebnis
+(VIII ZR 86/03, VIII ZR 166/03, VIII ZR 243/03 zu § 28), weil das Ergebnis
 auf beiden Wegen dasselbe ist. Der AGB-rechtliche Kern dieser Gruppe liegt
 woanders: in der **Teilbarkeit**. Eine unwirksame Fälligkeits- oder
 Höhenregelung reißt die Kautionsabrede nicht mit, wenn diese „sprachlich und
@@ -28,6 +28,8 @@ VIII ZR 76/16 (notarielle Unterwerfung ist keine Sicherheit im Sinne des
 § 551 BGB, siehe den Eintrag zu VIII ZR 243/03), VIII ZR 143/12 (Haftung des
 Altvermieters nach § 566a Satz 2 BGB) und VIII ZR 184/23 (Auslegung der
 Barkautionsabrede: Aufrechnung mit verjährtem Schadensersatz).
+
+**Die Kaution kann nach dem Gesetz als Bankbürgschaft vereinbart sein; dann gilt der Kündigungstatbestand des § 569 Abs. 2a BGB nicht.** „Ist ein Mieter mit der Leistung einer als Mietsicherheit (§ 551 BGB) vereinbarten Bankbürgschaft im Verzug, kann der Vermieter das Mietverhältnis nicht nach § 569 Abs. 2a BGB fristlos kündigen, weil eine Bankbürgschaft nicht in den Anwendungsbereich dieses Kündigungstatbestands fällt“ (VIII ZR 256/23, Leitsatz; Urteil vom 14.05.2025, BGHZ: ja). Das ist **keine Entscheidung über die Wirksamkeit** der Kautionsklausel; sie schließt aber für den Abgleich einen Schluss aus, den eine Kautionsklausel nahelegen könnte: dass der Verzug mit einer nicht in Geld zu erbringenden Sicherheit dieselbe fristlose Kündigung trägt wie der Verzug mit der Barkaution. Die Kündigungswege nach § 543 Abs. 1 und § 573 Abs. 2 Nr. 1 BGB bleiben offen (nach VIII ZR 256/23).
 
 ## Fälligkeit der Sicherheit bei Vertragsschluss — VIII ZR 344/02 (unwirksam)
 
@@ -214,7 +216,7 @@ Schönheitsreparaturen ab: Dort werden dem Mieter Pflichten auferlegt, die das
 Gesetz dem Vermieter zuweist; hier ist eine Sicherheit bis zu drei
 Monatsmieten „nach der gesetzlichen Regelung ausdrücklich vorgesehen" — sie
 „ist lediglich insoweit unwirksam, als sie überhöht ist" (unter II 2 c). Ob § 28
-eine Allgemeine Geschäftsbedingung ist, bleibt offen; als
+eine Allgemeine Geschäftsbedingung ist, bleibt offen (unter II 2 c); als
 Individualvereinbarung führt § 139 BGB zum selben Ergebnis (unter II 2 d).
 
 **Geltungszeitraum und Randbedingungen:** Maßstab § 551 Abs. 1, 4 BGB. Nicht
@@ -234,7 +236,7 @@ für die Höhe), VIII ZR 86/03 (Betrag über drei Monatsmieten: nur der
 
 ---
 
-## Barkaution bei Einzug mit ausdrücklichem Ratenzahlungsrecht — VIII ZR 98/10 (Kautionsabrede wirksam)
+## Barkaution bei Einzug mit ausdrücklichem Ratenzahlungsrecht — VIII ZR 98/10 (wirksam)
 
 **Klauselwortlaut:** „Der Mieter leistet bei Beginn des Mietverhältnisses dem
 Vermieter für die Erfüllung seiner Verpflichtungen eine Barkaution in Höhe von

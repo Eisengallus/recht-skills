@@ -4,8 +4,7 @@
 (§ 5 Abs. 1 UrhG; Quelle der Metadaten: Corpus der Entscheidungen des Bundesgerichtshofs, CC0 —
 siehe `README.md`, Abschnitt Herkunft).
 
-**Was die neun Einträge gemeinsam tragen — und warum diese Gruppe fünf
-unwirksamen Klauseln vier wirksame gegenüberstellt.** Ein befristeter Ausschluss
+**Was die elf Einträge gemeinsam tragen — und warum diese Gruppe fünf unwirksamen Klauseln fünf wirksame gegenüberstellt, dazu einen Eintrag mit offener Wirksamkeit (VIII ZR 200/17).** Ein befristeter Ausschluss
 des ordentlichen Kündigungsrechts ist im Wohnraummietvertrag **nicht** schon als
 solcher unwirksam: Weder § 573c Abs. 4 BGB noch § 575 Abs. 4 BGB verbieten ihn,
 weil § 573c BGB nur die Kündigungs*frist* regelt und ein bestehendes
@@ -46,14 +45,17 @@ selbst ist der unzulässige Teil. VIII ZR 3/05 Rn. 22 spricht beides in einem Sa
 aus und nennt dieselben Belegstellen (BGHZ 145, 203, 212; 136, 314, 322).
 
 **Und die Klausel ist nicht deshalb Individualvereinbarung, weil eine Zahl
-handschriftlich eingesetzt ist.** In vier der neun Fälle war die AGB-Eigenschaft
+handschriftlich eingesetzt ist.** In vier der elf Fälle war die AGB-Eigenschaft
 selbst streitig (VIII ZR 27/04, VIII ZR 154/04, VIII ZR 230/09, VIII ZR 23/16),
-bei VIII ZR 86/10 hat das Berufungsgericht sie offengelassen, weshalb der Senat
-zurückverweisen musste. Die Schriftart ist nach § 305 Abs. 1 Satz 2 BGB ohne
+bei VIII ZR 86/10 hat das Berufungsgericht sie offengelassen, weshalb der Senat zurückverweisen musste; bei VIII ZR 200/17 und XII ZR 125/18 hat der Senat sie ebenfalls offengelassen. Die Schriftart ist nach § 305 Abs. 1 Satz 2 BGB ohne
 Bedeutung, und einen Vertrag durchzusprechen ist noch kein Aushandeln (VIII ZR
 27/04 unter II 2 b). Umgekehrt gilt: Ist der Verzicht wirklich ausgehandelt, ist
 § 307 BGB unanwendbar, und auch mehr als vier Jahre sind möglich (VIII ZR 81/03;
 VIII ZR 86/10 Rn. 17).
+
+**Die Vier-Jahres-Grenze gilt nur für Wohnraum.** Sie stützt sich auf § 557a Abs. 3 BGB und das Mobilitätsinteresse des Wohnraummieters. Die Entscheidungen, auf denen sie beruht (VIII ZR 247/14, VIII ZR 163/10, VIII ZR 86/10), „bezogen sich jedoch auf den Bereich der Wohnungsmiete“ (XII ZR 125/18, Rn. 19). Die Höchstgrenze von vier Jahren „gilt ausschließlich für Wohnraummietverhältnisse“ (ebenda, Rn. 25). Wird eine Klausel mit längerem Ausschluss gegen einen **Gewerbemietvertrag**, eine Pacht oder einen Nutzungsvertrag abgeglichen, ist der Treffer deshalb **keine Unwirksamkeitsaussage nach dem Muster der fünf unwirksamen Einträge dieser Datei**; der Eintrag XII ZR 125/18 (unten) zeigt den Gegenfall (60 Monate wirksam). Die Datei sagt das als Randbedingung, damit ein Abgleich gegen einen Nicht-Wohnraumvertrag keinen Fehlalarm meldet.
+
+**Außerhalb des Wohnraums ist ein Ausschluss von langer Dauer** nach der Senatsrechtsprechung für sich genommen keine unangemessene Benachteiligung: „Mietverträge sind als typische Dauerschuldverhältnisse regelmäßig auf eine längere Laufzeit angelegt; gesetzliche Bestimmungen, welche die Länge der Vertragsdauer beschränken, gibt es dabei nicht“ (XII ZR 125/18, Rn. 25). **Individualvertraglich** ist auch im Wohnraum ein dauerhafter Ausschluss möglich; die Grenze setzt § 138 BGB (VIII ZR 200/17, Rn. 16; unten).
 
 ## Beiderseitiger Kündigungsverzicht für zwei Jahre — VIII ZR 379/03 (wirksam)
 
@@ -223,7 +225,7 @@ Vorteil, fällt derselbe einseitige Verzicht — und zwar schon nach einem Jahr
 zum Ablauf dieses Zeitraums" hält die Vierjahresfrist ein, ein *nach Ablauf*
 hätte sie um die gesetzliche Kündigungsfrist überschritten (VIII ZR 86/10,
 VIII ZR 23/16). Keine Aussage zur Gewerberaummiete; der Senat verweist dafür auf
-XII ZR 175/02.
+XII ZR 175/02. Ein Formular, das der Mieter auf Wunsch der Vermieterseite besorgt und zu den Vertragsverhandlungen mitbringt, ist nicht schon deshalb von ihm gestellt (VIII ZR 200/17, Rn. 11; unten).
 
 **Verwandte/abweichende Entscheidungen:** VIII ZR 30/08 (unten — einseitiger
 Verzicht **ohne** Staffelmiete, unwirksam); VIII ZR 3/05 (unten — Staffelmiete
@@ -257,7 +259,7 @@ er den Zeitraum von vier Jahren übersteigt" — das lässt sich auf § 557 a BG
 „nicht übertragen", weil dessen verändertem Wortlaut kein Anhaltspunkt dafür zu
 entnehmen ist, „dass diese gesetzliche Ausnahme vom Verbot der
 geltungserhaltenden Reduktion von Formularklauseln auch weiterhin gelten soll"
-(Rn. 18 ff.). Bei einer Formularklausel ergibt sich die volle Unwirksamkeit
+(Rn. 24; zur früheren Teilunwirksamkeit nach § 10 Abs. 2 Satz 6 MHG Rn. 23). Bei einer Formularklausel ergibt sich die volle Unwirksamkeit
 ohnehin aus § 307 Abs. 1 Satz 1 BGB (Rn. 20). Eine Aufteilung in einen wirksamen
 Teil von vier Jahren und einen unwirksamen Rest scheidet aus; sie „würde dem
 Klauselverwender die Möglichkeit eröffnen, bei der Aufstellung seiner Konditionen
@@ -331,7 +333,7 @@ sie als alleinigen Prüfmaßstab anlegt, hält diese Klausel für unbedenklich. 
 Senat verallgemeinert vorsichtig auf einen einseitigen Verzicht „außerhalb einer
 wirksamen Staffelmietvereinbarung oder eines wirksamen Zeitmietvertrages"
 (Rn. 16) und stützt sich dafür auf Instanzrechtsprechung und Schrifttum, deren
-Inhalte hier nach den Rechtsquellen-Regeln des Skills nicht wiedergegeben werden.
+Inhalte hier nach den Rechtsquellen-Regeln nicht wiedergegeben werden.
 
 **Verwandte/abweichende Entscheidungen:** VIII ZR 154/04 (oben — die Entscheidung,
 gegen die abgegrenzt wird); VIII ZR 81/03 (Individualvereinbarung); VIII ZR
@@ -447,7 +449,7 @@ unbedenklich abzuleiten: Es kommt auf die Übergangsvorschrift und die
 Vertragskonstruktion an. Getragen wird das Ergebnis auch davon, dass § 2 Ziffer
 5 desselben Vertrags die gesetzlichen Kündigungsschutzbestimmungen für anwendbar
 erklärte (Rn. 19). Ob der Senat eine Fünfjahresverlängerung auch in einem
-Neuvertrag hielte, sagt das Urteil nicht.
+Neuvertrag hielte, sagt das Urteil nicht. Ein Formular, das der Mieter auf Wunsch der Vermieterseite besorgt und zu den Vertragsverhandlungen mitbringt, ist nicht schon deshalb von ihm gestellt (VIII ZR 200/17, Rn. 11; unten).
 
 **Verwandte/abweichende Entscheidungen:** VIII ZR 27/04 und VIII ZR 307/08 (oben
 — die Rechtsprechung, deren Übertragung abgelehnt wird); VIII ZR 155/04
@@ -570,3 +572,31 @@ Vierjahreszeitraums nicht abwarten); VIII ZR 154/04 (oben — dieselbe Fassung m
 *frühestens zum Ablauf*);
 VIII ZR 67/09 (17.02.2010 — Allgemeine Geschäftsbedingung auch bei beabsichtigter
 einmaliger Verwendung); VIII ZR 137/15 (10.02.2016 — Auslegungsmaßstab).
+
+---
+
+## Dauerhafter Kündigungsausschluss, Formular vom Mieter mitgebracht — VIII ZR 200/17 (Wirksamkeit offen)
+
+**Klauselwortlaut:** „□ Kündigungsverzicht (maximal vier Jahre) Das obige Mietverhältnis wurde auf unbestimmte Zeit geschlossen. Beide Mietparteien verzichten wechselseitig bis zu ______________ (maximal vier Jahre ab Vertragsschluss) auf ihr Recht zur ordentlichen Kündigung des Mietvertrags. Zum Ablauf des Verzichtszeitraums kann das Mietverhältnis erstmalig wieder von beiden Mietvertragsparteien mit den gesetzlichen Kündigungsfristen gekündigt werden. Das Recht zur außerordentlichen Kündigung wird von dieser Regelung nicht berührt.“ (§ 2 Nr. 1.a) des Formulars der Haus & Grund GmbH; „maximal vier Jahre“ und „maximal vier Jahre ab Vertragsschluss“ wurden gestrichen, die Verzichtsdauer nicht genannt, Rn. 2 f.)
+
+**Fundstelle:** BGH VIII. Zivilsenat, Beschluss vom 08.05.2018, VIII ZR 200/17 (Nichtzulassungsbeschwerde, Urteil aufgehoben, Zurückverweisung) — nicht in BGHZ, BGHR ja, NJW-RR 2018, 843 (so zitiert in XII ZR 125/18 Rn. 17)
+
+**Tragender Grund:** Das Merkmal des „Stellens“ im Sinn des § 305 Abs. 1 Satz 1 BGB ist erfüllt, „wenn die Formularbestimmungen auf Initiative einer Partei […] in die Verhandlungen eingebracht und ihre Verwendung zum Vertragsschluss verlangt wird“ (Rn. 10). Ein Formular ist nicht schon deshalb von den Mietern gestellt, weil der Mieter „dem von der Gegenseite geäußerten Wunsch entsprochen hat, das genannte Formular zu besorgen und zu den Vertragsverhandlungen mitzubringen“; denn es hat „auf Initiative der Vermieterseite (und nicht der Beklagten)“ Eingang in den Vertrag gefunden (Rn. 11). Das Berufungsgericht hatte das Formular den Beklagten zugerechnet, den Kündigungsverzicht deshalb der AGB-rechtlichen Inhaltskontrolle unterworfen und ihn als Zeitraum über vier Jahre für unwirksam gehalten (Rn. 6); der Senat hebt das Urteil auf und verweist zurück, weil das Berufungsgericht den Vortrag der Beklagten zum Stellen des Formulars und zum Aushandeln gehörswidrig unberücksichtigt gelassen hat (Rn. 7, 12 bis 14). **Individualvertraglich** können die Parteien „die ordentliche Kündigung eines Wohnraummietverhältnisses […] auch für sehr lange Zeiträume ausschließen“; die Grenze setzt § 138 BGB (Rn. 16).
+
+**Geltungszeitraum und Randbedingungen:** Wohnraummiete, Vertrag vom 19.08.2013 über eine Wohnung in einem Zweifamilienhaus (Rn. 1). **Ausgang:** Die Klausel ist nicht schon deshalb eine vom Mieter gestellte Allgemeine Geschäftsbedingung, weil dieser das Formular auf Wunsch der Vermieterseite mitbrachte (Rn. 11); ob sie ausgehandelt, also eine Individualvereinbarung ist, hat der Senat nicht entschieden, sondern wegen unberücksichtigten Vortrags zurückverwiesen (Rn. 13 f.). Nach dem zu unterstellenden Vortrag kam das Formular auf Initiative der Vermieterseite in den Vertrag (Rn. 11). Selbst wenn der Ausschluss eine von der Vermieterin gestellte unwirksame AGB wäre, dürfte dem Kläger die ordentliche Kündigung verwehrt sein (Hinweis, Rn. 18). **Kein Klauselvergleich:** Eine Entscheidung über die Wirksamkeit der Klausel nach § 307 BGB fällt hier nicht; der Beschluss ergänzt die Randbedingungen der Eintragsgruppe (Vorfrage: Allgemeine Geschäftsbedingung oder Individualvereinbarung). Schon nach „30 Jahren“ kann eine außerordentliche Kündigung mit gesetzlicher Frist in entsprechender Anwendung von § 544 BGB möglich sein, das ließ der Senat offen („mag allerdings“, Rn. 16). Der Beschluss (§ 544 Abs. 7 ZPO) hebt das Berufungsurteil auf und verweist zurück (Rn. 17); über § 307 BGB entscheidet er nicht.
+
+**Verwandte/abweichende Entscheidungen:** Der Beschluss belegt den individuell vereinbarten dauerhaften Ausschluss mit drei Senatsurteilen (Rn. 16): BGH, Urteil vom 22.12.2003 - VIII ZR 81/03 (NJW 2004, 1448 unter II 1; individuell vereinbarter Ausschluss; nicht als eigener Eintrag geführt); BGH, Urteil vom 13.10.2010 - VIII ZR 98/10 (NJW 2011, 59 Rn. 25; dasselbe Urteil steht in `kaution.md` wegen der Kautionsabrede, hier nur wegen der Aussage zum Individualausschluss genannt); BGH, Urteil vom 10.07.2013 - VIII ZR 388/12 (NJW 2013, 2820 Rn. 17; nach XII ZR 125/18 Rn. 17 ein bis zu 13-jähriger Ausschluss, Rn. 15 ff.; nicht als eigener Eintrag geführt). Zum „Stellen“: BGH, Urteil vom 17.02.2010 - VIII ZR 67/09 (BGHZ 184, 259 Rn. 11 f., 18), in Rn. 10 f. des Beschlusses zitiert: Das Merkmal ist erfüllt, wenn die Bestimmungen auf Initiative einer Partei in die Verhandlungen eingebracht werden und ihre Verwendung zum Vertragsschluss verlangt wird; nicht als eigener Eintrag geführt. XII ZR 125/18 (unten) zitiert den Beschluss für den dauerhaften Ausschluss in den Grenzen des § 138 BGB (Rn. 17).
+
+---
+
+## Kündigungsausschluss von 60 Monaten im Nutzungsvertrag einer Gemeinde (kein Wohnraum) — XII ZR 125/18 (wirksam)
+
+**Klauselwortlaut:** „Abweichend von § 3 wird das Recht beider Mietvertragsparteien zur ordentlichen Kündigung des Mietverhältnisses für die Dauer von 60 Monaten ab Abschluss des Vertrages ausgeschlossen. Der darin liegende Kündigungsverzicht kann höchstens für die Dauer von 47 Monaten seit Abschluss des Vertrages und mit der Möglichkeit zum Ablauf dieses Zeitraums vereinbart werden. Das Recht der Parteien zur außerordentlichen Kündigung bleibt davon unberührt. Für die Fristen der ordentlichen Kündigung nach Wegfall des Kündigungsausschlusses gelten die gesetzlichen Regelungen.“ (§ 4 des Formularvertrags „Mietvertrag über Wohnräume“)
+
+**Fundstelle:** BGH XII. Zivilsenat, Urteil vom 23.10.2019, XII ZR 125/18 — BGHZ 223, 290 (so zitiert in I ZR 214/20 Rn. 26)
+
+**Tragender Grund:** „Ein Mietvertrag, den eine Gemeinde abgeschlossen hat, um in dem Mietobjekt ihr zugewiesene Flüchtlinge unterbringen zu können, ist unbeschadet seiner Bezeichnung kein Wohnraummietvertrag iSv § 549 Abs. 1 BGB“ (Leitsatz a); der Zweck der Anmietung war nicht, die Räume selbst zu Wohnzwecken zu nutzen, „zumal eine juristische Person keinen eigenen Wohnbedarf haben kann“ (Rn. 23). Weil die Vier-Jahres-Grenze nur für Wohnraum gilt, wird die Gemeinde durch einen Ausschluss auf 60 Monate nicht unangemessen benachteiligt: „Anders als beim Mieter von Wohnraum besteht bei der Beklagten auch kein Mobilitätsinteresse, das eine Beschränkung der Dauer des Kündigungsausschlusses auf vier Jahre rechtfertigen könnte“ (Rn. 25). Die Klausel ist auch **transparent**: Satz 2 („höchstens für die Dauer von 47 Monaten“) ändert nichts daran, dass Satz 1 klar und unmissverständlich 60 Monate festlegt (Rn. 28). Als Formularklausel wie als Individualvereinbarung ist § 4 nicht zu beanstanden (Rn. 29).
+
+**Geltungszeitraum und Randbedingungen:** Entschieden nach § 307 Abs. 1 BGB, Mietvertrag vom 26.01.2016 über ein Wohnhaus, in dem die Beklagte (Gemeinde) bis zu 14 zugewiesene Flüchtlinge unterbringen wollte (Rn. 2). **Randbedingungen:** (1) Der Vertrag war „unbeschadet seiner Bezeichnung“ kein Wohnraummietvertrag; die Überschrift entscheidet nicht (Rn. 21 ff.). Für Verträge, die eine juristische Person des öffentlichen Rechts als Hauptmieter schließt, um Wohnraum an Dritte zu überlassen, bestehen in § 549 Abs. 2 Nr. 3 BGB und bei Verträgen nach dem 31.12.2018 in § 578 Abs. 3 BGB Sonderregeln (Rn. 24). (2) Der Senat hat offengelassen, ob § 4 eine Allgemeine Geschäftsbedingung oder eine Individualvereinbarung ist: Als Individualvereinbarung steht die Wirksamkeit „außer Frage“ (Rn. 17), als Allgemeine Geschäftsbedingung hält die Klausel „der Inhaltskontrolle nach § 307 Abs. 1 BGB“ stand (Rn. 18). (3) **Für den Abgleich:** Eine gleichlautende Klausel gegen einen echten Wohnraummietvertrag ist nach den fünf Einträgen oberhalb zu beurteilen, nicht nach diesem Eintrag.
+
+**Verwandte/abweichende Entscheidungen:** Gegenstück im Wohnraum: VIII ZR 86/10 (08.12.2010, NJW 2011, 597 Rn. 15; oben); BGH, Urteil vom 02.03.2011 - VIII ZR 163/10 (ZMR 2012, 182 Rn. 10 f.): formularmäßiger Kündigungsausschluss über vier Jahre im Wohnraum unwirksam, wiedergegeben in XII ZR 125/18 Rn. 19; nicht als eigener Eintrag geführt. BGH, Urteil vom 07.10.2015 - VIII ZR 247/14 (NJW 2015, 3780 Rn. 19): ebenso, wiedergegeben in XII ZR 125/18 Rn. 19; nicht als eigener Eintrag geführt. Fortführung außerhalb des Wohnraums: XII ZR 76/24 (12.03.2025).

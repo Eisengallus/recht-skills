@@ -33,7 +33,7 @@ Bundesgerichtshofs, CC0 — siehe `README.md`, Abschnitt Herkunft).
 
 ---
 
-## VOB/B-Privilegierung — Grundsatzentscheidung — VII ZR 419/02
+## VOB/B-Privilegierung — Grundsatzentscheidung — VII ZR 419/02 (Wirksamkeit offen)
 
 **Klauselwortlaut:** „Jede vertragliche Abweichung von der VOB/B führt dazu, daß diese
 nicht als Ganzes vereinbart ist. Es kommt nicht darauf an, welches Gewicht der Eingriff
@@ -109,7 +109,7 @@ Unternehmerverhältnis vorliegt, sagt das Urteil nicht.
 **Verwandte/abweichende Entscheidungen:** Wendet an: VII ZR 419/02 (siehe oben,
 wörtlich zitiert). Zur isolierten Unwirksamkeit der kurzen VOB/B-Verjährung: BGH,
 Urteil vom 10.10.1985 - VII ZR 325/84, BGHZ 96, 129; BGH, Urteil vom 21.06.1990 - VII
-ZR 308/89, BGHZ 111, 388, 392.
+ZR 308/89, BGHZ 111, 388, 392. Gegenstück zur Verjährungsverkürzung: Die **Verlängerung** der Verjährung (fünf Jahre plus § 13 Nr. 5 Abs. 1 Satz 2 VOB/B) hält der Inhaltskontrolle stand: VII ZR 45/17 (27.09.2018; unten).
 
 ---
 
@@ -159,7 +159,21 @@ Entscheidung ausdrücklich zitiert (BauR 2007, 1404, 1406).
 
 ---
 
-## VOB/B-Privilegierung — Vertragsstrafe unwirksam, § 16 Nr. 5 Abs. 3 VOB/B unwirksam — VII ZR 212/07
+## VOB/B-Privilegierung — Verbraucher als Vertragspartner — VII ZR 55/07 (Wirksamkeit offen)
+
+**Klauselwortlaut:** „Der Deutsche Vergabe- und Vertragsausschuss empfiehlt die VOB Teil B im Sinne von § 1 UKlaG. Die Empfehlung enthält keine Einschränkung hinsichtlich der Verwendung gegenüber Verbrauchern.“ (amtlicher Leitsatz zu UKlaG §§ 1, 3) — sowie: „a) Wird die VOB Teil B gegenüber Verbrauchern verwendet, unterliegen ihre einzelnen Klauseln auch dann einer Inhaltskontrolle, wenn sie als Ganzes vereinbart ist. b) Klauseln, die gemäß § 308 Nr. 5 und § 309 Nr. 8 b) ff) BGB den zwingenden Klauselverboten entzogen sind, können gemäß § 307 BGB unwirksam sein.“ (amtlicher Leitsatz zu BGB §§ 307 Bf, 308 Nr. 5, 309 Nr. 8 b) ff)). Eine einzelne VOB/B-Bestimmung wird in diesem Urteil nicht für unwirksam erklärt; der Eintrag trägt die Prüfstufe, nicht eine Klausel.
+
+**Fundstelle:** BGH VII. Zivilsenat, Urteil vom 24.07.2008, VII ZR 55/07 — BGHZ ja, BGHR ja, BGHZ 178, 1 (so zitiert in VII ZR 34/20 Rn. 18)
+
+**Tragender Grund:** Der Bundesverband der Verbraucherzentralen verlangt vom Deutschen Vergabe- und Vertragsausschuss, mehrere Klauseln der VOB Teil B nicht mehr zur Verwendung gegenüber Verbrauchern zu empfehlen (Rn. 1 bis 3). Die Rechtsprechung zur Privilegierung der VOB Teil B „mag - was der Senat nicht entscheiden muss - auch weiterhin gerechtfertigt sein, solange gewährleistet ist, dass die Vertragspartner, denen gegenüber die VOB Teil B verwendet wird, durch ihre Interessenvertretungen im Vergabe- und Vertragsausschuss vertreten sind“ (Rn. 27). „Jedenfalls ist die Privilegierung der VOB Teil B dann nicht zu rechtfertigen, wenn sie gegenüber Vertragspartnern verwendet wird, die weder unmittelbar noch mittelbar ihre besonderen Interessen bei der Gestaltung des Vertragswerks einbringen können“ (Rn. 28). Verbraucher sind in aller Regel geschäftlich unerfahren; „[d]ie Mitwirkung der öffentlichen Hand auf Auftraggeberseite an der Erarbeitung der VOB Teil B bietet keine Gewähr für eine ausreichende Vertretung der Verbraucherinteressen“ (Rn. 28). Die Sache wird zurückverwiesen, damit das Berufungsgericht die einzelnen angegriffenen Klauseln prüft.
+
+**Geltungszeitraum und Randbedingungen:** Entschieden vor Einführung des § 310 Abs. 1 Satz 3 BGB (01.01.2009); die heutige gesetzliche Fassung nimmt die Verbraucher ausdrücklich aus der Privilegierung aus (§ 310 Abs. 1 Satz 3 BGB gilt nur „[i]n den Fällen des Satzes 1“, also gegenüber Unternehmern, juristischen Personen des öffentlichen Rechts und öffentlich-rechtlichen Sondervermögen). Verbandsklage nach dem UKlaG gegen eine **Empfehlung**, nicht Streit über einen konkreten Vertrag. **Für den Abgleich:** Der Eintrag begründet nur, dass bei einem **Verbraucher** die Inhaltskontrolle jeder VOB/B-Bestimmung eröffnet ist, auch wenn die VOB/B als Ganzes vereinbart ist; er sagt zu einer einzelnen Bestimmung nichts. **Verwender:** Die Kontrolle schützt den Vertragspartner des Verwenders. Beim Verbraucher verwendet der Unternehmer die VOB/B; eine Bestimmung, die den Auftraggeber (Verbraucher) begünstigt und den Auftragnehmer belastet, benachteiligt den Verwender selbst (siehe VII ZR 34/20 und VII ZR 212/07: „bei Verwendung durch den Auftraggeber“).
+
+**Verwandte/abweichende Entscheidungen:** Die Privilegierung unter Unternehmern: VII ZR 419/02, VII ZR 129/02, VII ZR 226/05, VII ZR 212/07, VII ZR 34/20 (oben und unten). Zum Gegenstück „jede neue Fassung der VOB Teil B“ muss von den Gerichten auf Ausgewogenheit geprüft werden (Rn. 27 dieses Urteils).
+
+---
+
+## VOB/B-Privilegierung — Verzinsungsregel § 16 Nr. 5 Abs. 3 VOB/B — VII ZR 212/07 (unwirksam)
 
 **Klauselwortlaut:** „Ist die VOB/B nicht als Ganzes vereinbart, so dass die
 Möglichkeit der Inhaltskontrolle nach den Vorschriften über Allgemeine
@@ -210,7 +224,35 @@ Vertragspartners stützt sich das Urteil in Rn. 18 auf VIII ZR 339/03 und VII ZR
 
 ---
 
-## VOB/B-Privilegierung — Kündigungsregelung § 4 Nr. 7/§ 8 Nr. 3 VOB/B unwirksam — VII ZR 34/20
+## VOB/B-Privilegierung — Kündigung bei Eigeninsolvenzantrag, § 8 Abs. 2 Nr. 1 Fall 2 i. V. m. Nr. 2 VOB/B (2009) — VII ZR 56/15 (wirksam)
+
+**Klauselwortlaut:** „b) Die von einem Auftraggeber in einem Bauvertrag gestellten Regelungen des § 8 Abs. 2 Nr. 1 Fall 2 i.V.m. § 8 Abs. 2 Nr. 2 VOB/B (2009) sind nicht gemäß § 307 Abs. 1, 2 BGB wegen unangemessener Benachteiligung des Auftragnehmers unwirksam.“ (amtlicher Leitsatz zu VOB/B (2009) § 8 Abs. 2; InsO §§ 103, 119; BGB § 307 Abs. 1, 2 Bf, § 632a Abs. 3 Satz 1)
+
+**Fundstelle:** BGH VII. Zivilsenat, Urteil vom 07.04.2016, VII ZR 56/15 — BGHZ ja, BGHR ja, BGHZ 210, 1 (so zitiert in VII ZR 1/19 Rn. 31)
+
+**Tragender Grund:** (1) § 8 Abs. 2 Nr. 1 Fall 2 i. V. m. Nr. 2 VOB/B (2009) ist „nicht gemäß § 134 BGB wegen Verstoßes gegen §§ 103, 119 InsO unwirksam“ (Leitsatz a). (2) „Es kann offen bleiben, ob die VOB/B (2009) als Ganzes zwischen den Parteien vereinbart worden und deshalb eine Prüfung anhand der Vorschriften der §§ 305 ff. BGB nicht eröffnet ist“, denn die Regelungen sind weder mit Grundgedanken gesetzlicher Regelungen unvereinbar (§ 307 Abs. 2 Nr. 1 BGB) noch benachteiligen sie den Auftragnehmer sonst unangemessen (Rn. 46). (3) Nach der Würdigung des Senats „weicht § 8 Abs. 2 Nr. 2 Satz 1 VOB/B (2009) nicht vom gesetzlichen Leitbild des § 649 BGB ab“: Die Klausel regelt „nicht die Rechtsfolgen eines freien Kündigungsrechts des Auftraggebers, sondern eines solchen aus wichtigem Grund“, denn „aufgrund des Eigeninsolvenzantrages des Auftragnehmers ist der Auftraggeber regelmäßig berechtigt, den Bauvertrag aus wichtigem Grund zu kündigen“ (Rn. 53); durch den Antrag bringe der Auftragnehmer zum Ausdruck, „eine Gewähr für die ordnungsgemäße Vertragserfüllung nicht mehr geben zu können“ (Rn. 53). Das Kündigungsrecht nach Nr. 1 Fall 2 ist von den übrigen Kündigungsgründen in § 8 Abs. 2 Nr. 1 VOB/B (2009) trennbar und aus sich heraus verständlich (Rn. 47).
+
+**Geltungszeitraum und Randbedingungen:** VOB/B (2009), Bauvertrag aus dem Jahr 2011 über ein Geschäftshaus (Pauschalvergütung 1.660.000 €); die Vertragsbedingungen sind „von der Klägerin gestellt“, also vom Auftraggeber als Verwender (Rn. 2). B2B. **Für den Abgleich:** Das ist ein Gegenpaar zu VII ZR 34/20: Dort fällt die Kündigung nach § 4 Nr. 7 Satz 3 / § 8 Nr. 3 VOB/B, hier besteht die Kündigung nach § 8 Abs. 2 VOB/B (2009). Die Entscheidung trägt, dass die Regel für den **Eigeninsolvenzantrag** (Fall 2) wirksam ist; die anderen Kündigungsgründe des § 8 Abs. 2 Nr. 1 VOB/B (2009) prüft sie nicht (Rn. 47: „Dahinstehen kann ferner, ob die Vereinbarung anderer in § 8 Abs. 2 Nr. 1 VOB/B (2009) genannter Kündigungsgründe nach § 307 BGB unwirksam ist“).
+
+**Verwandte/abweichende Entscheidungen:** Gegenpaar: VII ZR 34/20 (unten, unwirksam). Dieselbe Entscheidung steht für die Vertragserfüllungsbürgschaft von zehn Prozent in `sicherheitsleistung.md`. Zur Trennbarkeit: BGH, Urteil vom 22.01.2015 - VII ZR 120/14 (BauR 2015, 832 Rn. 19), im Volltext von VII ZR 56/15 Rn. 47 zitiert; dazu `sicherheitsleistung.md`.
+
+---
+
+## VOB/B-Privilegierung — Verjährungsverlängerung, fünf Jahre plus § 13 Nr. 5 Abs. 1 Satz 2 VOB/B (2000) — VII ZR 45/17 (wirksam)
+
+**Klauselwortlaut:** „In den Besonderen Vertragsbedingungen ist eine Verjährungsfrist für die Gewährleistung von fünf Jahren vorgesehen.“ (Rn. 5; zusammen mit § 13 Nr. 5 Abs. 1 Satz 2 VOB/B (2000) aus der einbezogenen VOB/B (2000)) — und: „Sehen die Allgemeinen Geschäftsbedingungen des Auftraggebers in einem Vertrag über Bauleistungen die Geltung von § 13 Nr. 5 Abs. 1 Satz 2 VOB/B (2000) und zusätzlich eine Verjährungsfrist für die Gewährleistung von fünf Jahren vor, hält dies einer Inhaltskontrolle nach § 307 BGB stand“ (amtlicher Leitsatz zu BGB § 307 Bf; VOB/B (2000) § 13 Nr. 4 Abs. 1 Fall 1 und Nr. 5 Abs. 1 Satz 2).
+
+**Fundstelle:** BGH VII. Zivilsenat, Urteil vom 27.09.2018, VII ZR 45/17 — nicht in BGHZ, BGHR ja, BauR 2019, 246, NZBau 2019, 235
+
+**Tragender Grund:** „Die formularmäßige Vereinbarung einer fünfjährigen Verjährungsfrist für die Mängelhaftung bei einem Bauwerk weicht - für sich genommen - nicht von der gesetzlichen Regelung in § 634a Abs. 1 Nr. 2 BGB ab, weshalb insoweit eine Inhaltskontrolle nicht eröffnet ist (§ 307 Abs. 3 BGB)“ (Rn. 39). Auch aus dem Zusammenwirken mit § 13 Nr. 5 Abs. 1 Satz 2 und Nr. 4 Abs. 1 Fall 1 VOB/B (2000) ergibt sich keine Unwirksamkeit (Rn. 40): Die Regeln bewirken, dass der Mängelbeseitigungsanspruch zwei Jahre nach Zugang des schriftlichen Verlangens verjährt, jedoch nicht vor Ablauf der vereinbarten Frist, sodass die Frist „aufgrund einer einseitigen, vom Auftragnehmer nicht zu beeinflussenden Maßnahme des Auftraggebers knapp sieben Jahre betragen“ kann (Rn. 41). Der Senat hält an seiner Rechtsprechung zum AGB-Gesetz (BGHZ 107, 75) „auch für das auf ab dem 1. Januar 2002 geschlossene Verträge anzuwendende Recht“ fest (Rn. 43); die Möglichkeit der Verlängerung sei mit wesentlichen Grundgedanken der gesetzlichen Verjährungsregeln zu vereinbaren, weil der Auftraggeber auch ohne VOB/B eine entsprechend lange Gewährleistung erreichen könne und § 638 Abs. 2 BGB a. F. die Verlängerung vorsehe (Rn. 42).
+
+**Geltungszeitraum und Randbedingungen:** Bauvertrag vom 19.02.2002 über Straßenbauarbeiten, VOB/B (2000) (Rn. 5); also nach dem 01.01.2002 und nach neuem Recht beurteilt. Auftraggeberin ist eine Ortsgemeinde als Verwenderin, Auftragnehmerin ein Bauunternehmen (B2B, öffentlicher Auftraggeber). **Für den Abgleich:** Der Eintrag zeigt die **Verlängerung** der Verjährung als wirksam; die **Verkürzung** auf zwei Jahre (§ 13 Nr. 4 VOB/B) bleibt unwirksam, wenn die VOB/B nicht als Ganzes vereinbart ist (VII ZR 129/02, oben). Der Senat prüft hier die Klausel als Allgemeine Geschäftsbedingung des Auftraggebers; ob die VOB/B als Ganzes vereinbart war, ist nicht Gegenstand (die Klausel weicht in der Fünfjahresfrist von § 13 Nr. 4 VOB/B ab).
+
+**Verwandte/abweichende Entscheidungen:** Bestätigt wird BGH, Urteil vom 23.02.1989 - VII ZR 89/87 (BGHZ 107, 75), mit der Klausel „für die Gewährleistung gilt VOB/B § 13, jedoch beträgt die Verjährungsfrist in Abänderung von Satz 4 generell fünf Jahre“; die Entscheidung stellt fest, dass die Möglichkeit der Verlängerung durch schriftliche Aufforderung zur Mängelbeseitigung mit wesentlichen Grundgedanken der gesetzlichen Verjährungsregeln zu vereinbaren ist (Rn. 42 des Urteils 45/17); nicht als eigener Eintrag geführt. A. A. nach der Zitierung in Rn. 43: Palandt/Ellenberger, § 202 Rn. 14 (Literatur, keine Entscheidung).
+
+---
+
+## VOB/B-Privilegierung — Kündigungsregelung § 4 Nr. 7 und § 8 Nr. 3 VOB/B — VII ZR 34/20 (unwirksam)
 
 **Klauselwortlaut:** „Ist die VOB/B nicht als Ganzes vereinbart worden, hält § 4 Nr. 7
 Satz 3 VOB/B (2002) ebenso wie die hierauf rückbezogene Bestimmung in § 8 Nr. 3 Abs. 1
@@ -233,8 +275,7 @@ mangelhaften oder vertragswidrigen Leistung, nach fruchtloser Fristsetzung mit
 Kündigungsandrohung, den Auftrag entziehen kann. Entspricht inhaltlich dem heutigen
 § 4 Abs. 7 Satz 3, § 8 Abs. 3 Nr. 1 Satz 1 Var. 1 VOB/B (2016).
 
-**Fundstelle:** BGH VII. Zivilsenat, Urteil vom 19.01.2023, VII ZR 34/20 — BGHZ,
-ECLI:DE:BGH:2023:190123UVIIZR34.20.0
+**Fundstelle:** BGH VII. Zivilsenat, Urteil vom 19.01.2023, VII ZR 34/20 — BGHZ 236, 96, ECLI:DE:BGH:2023:190123UVIIZR34.20.0 Beleg: VII ZR 107/25 (07.05.2026) zitiert die Entscheidung in Rn. 29 und 40 als „BGHZ 236, 96“ (Volltext, amtliches PDF, abgerufen 2026-11-24).
 
 **Tragender Grund:** (1) Für die Eröffnung der Inhaltskontrolle genügt jede
 inhaltliche Abweichung — der Senat weist ausdrücklich die Auffassung des
@@ -269,3 +310,4 @@ substanzielle Abweichung mehr erforderlich): VII ZR 419/02 (BGHZ 157, 346, Rn.
 16.12.1982 - VII ZR 92/82, BGHZ 86, 135. Zum Kündigungsrecht aus wichtigem Grund
 als Rechtsgedanke des § 314 BGB: BGH, Urteil vom 07.04.2016 - VII ZR 56/15, BGHZ
 210, 1.
+ Gegenpaar mit wirksamer Kündigungsklausel: VII ZR 56/15 (07.04.2016; oben).

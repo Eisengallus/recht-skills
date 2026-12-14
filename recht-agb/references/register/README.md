@@ -13,24 +13,33 @@ verifiziert wurde (siehe „Dateien" unten).
   Oberlandesgerichte ist nicht erschlossen, obwohl gerade im Baurecht ein erheblicher Teil
   der praxisrelevanten Klausel-Rechtsprechung dort liegt.
 - **Nur Entscheidungen, deren Volltext einen abgrenzbaren, wörtlichen Klauselwortlaut
-  enthält** (Einzelheiten unten), und überwiegend aus dem Zeitraum der Quellen (Bundesgerichtshof ab 2000,
-  Bundesarbeitsgericht 2010 bis 2020); einzeln nachgetragen ist XII ZR 90/25 (siehe „Stand“).
+  enthält** (Einzelheiten unten), und überwiegend aus dem Zeitraum der Quellen (Bundesgerichtshof 2000 bis 2026,
+  Bundesarbeitsgericht 2010 bis 2026; Näheres unter „Stand“).
 
 ## Stand
 
-**Rechtsprechung eingearbeitet bis 02.04.2025 (Bundesgerichtshof, Zivilsenate VII, VIII, X, XI und XII) und
-23.06.2020 (Bundesarbeitsgericht, 5., 8. und 9. Senat); einzeln nachgetragen XII ZR 90/25 (11.11.2026).**
-Spätere Entscheidungen, die die Registereinträge zitieren, wurden bis 16.09.2026 (Bundesgerichtshof) bzw.
-30.07.2026 (Bundesarbeitsgericht) auf Bestätigung oder Abweichung durchsucht, aber noch nicht eingearbeitet; ein
+**Rechtsprechung eingearbeitet bis 11.11.2026 (Bundesgerichtshof, Zivilsenate III, VII, VIII, X, XI und XII) und
+25.03.2026 (Bundesarbeitsgericht, 1., 2., 4., 5., 6., 8., 9. und 10. Senat).**
+Entscheidungen nach diesen Daten sind nicht eingearbeitet; ein
 Eintrag kann durch sie geändert oder überholt sein. Nicht gesichtet sind die Oberlandesgerichte, die übrigen Senate
 und Beschlüsse ohne Leitsatz. Zwischen zwei Sichtungen sind Lücken möglich.
+
+## So findest du die einschlägige Datei
+
+Die Tabelle „Dateien“ unten führt zu jeder Registerdatei **Stichwörter** (Wörter, die in einer vorgelegten Klausel oder in der Frage stehen)
+und eine **Grenze**: die Nachbardatei, mit der sie verwechselt wird, und was beide trennt. So gehst du vor:
+
+1. Vergleiche die Klausel (oder die Frage) mit der Spalte „Stichwörter“. Lies jede Datei, deren Stichwörter in der Klausel vorkommen — **auch mehrere**.
+2. Nennt die Spalte „Grenze zu“ der gefundenen Datei eine Nachbardatei, lies die Nachbardatei mit, wenn die Klausel das trennende Merkmal (zum Beispiel Wohnraum oder Gewerbe, Verbraucher oder Unternehmer, Entgelt oder Änderungsrecht) nicht klar erkennen lässt.
+3. Kommt kein Stichwort der Tabelle in der Klausel vor, wähle die Datei nach Sachgruppe und „Grenze zu“. Ein fehlendes Stichwort allein heißt nicht, dass das Register kein Gegenstück hat. Eine Datei, die in der Tabelle nicht steht, gibt es nicht.
+4. Die Stichwörter sind Suchhilfen, kein Maßstab: Entscheidend bleibt, ob die **Regelung** übereinstimmt.
 
 ## Was zusätzlich abgedeckt ist
 
 Gegen den BGH-Volltext verifiziert (§ 5 Abs. 1 UrhG):
 
 - **Schönheitsreparaturen-Fristenplan** (`schoenheitsreparaturen-
-  fristenplan.md`, sechs Einträge): das Nahepaar VIII ZR 351/04 (wirksam)
+  fristenplan.md`, siebzehn Einträge): das Nahepaar VIII ZR 351/04 (wirksam)
   gegen VIII ZR 106/05 (unwirksam) — der Unterschied liegt im vorangestellten
   Zusatz „in der Regel", der die nachfolgenden Fristen zu einer widerlegbaren
   Regelvermutung relativiert; fehlt er, ist der Fristenplan starr und
@@ -41,7 +50,7 @@ Gegen den BGH-Volltext verifiziert (§ 5 Abs. 1 UrhG):
   — eine unbedingte Endrenovierungspflicht ist bereits für sich
   genommen unwirksam, unabhängig von einem Summierungseffekt) und die
   unrenoviert übergebene Wohnung ohne Ausgleich (VIII ZR 185/14).
-- **VOB/B-Privilegierung** (`vob-b-privilegierung.md`, fünf Einträge): eine
+- **VOB/B-Privilegierung** (`vob-b-privilegierung.md`, acht Einträge): eine
   Randbedingung — jede Abweichung von der VOB/B öffnet die volle
   Inhaltskontrolle (Grundsatzentscheidung VII ZR 419/02, BGHZ 157, 346,
   fortgeführt bis VII ZR 34/20, 2023). **Anders als die übrigen Dateien
@@ -65,9 +74,9 @@ das steht in jeder der beiden Dateien selbst, nicht nur hier:
   Vorentscheidung XII ZR 131/08, die die Frage noch offenließ. Das sind alle drei dem
   Register bekannten Entscheidungen zu diesem Thema, keine Auswahl; ob es weitere gibt, sagt das
   Register nicht.
-- **Wertsicherungs-/Preisgleitklauseln** (`wertsicherungsklauseln.md`, drei
+- **Wertsicherungs-/Preisgleitklauseln** (`wertsicherungsklauseln.md`, vier
   Einträge): VIII ZR 10/03, VIII ZR 99/03 und VIII ZR 151/03, preisgebundener
-  Wohnraum (bei VIII ZR 99/03 „ursprünglich" preisgebunden). **Nur diese drei Entscheidungen sind einzeln verifiziert** — die
+  Wohnraum (bei VIII ZR 99/03 „ursprünglich" preisgebunden). **Nur diese drei Wohnraum-Entscheidungen und XII ZR 51/25 (Gewerberaum) sind einzeln verifiziert** — die
   Datei sagt das selbst und macht keine Aussage über weitere Entscheidungen.
   VIII ZR 151/03 zeigt zugleich einen Klauselebene-Fall wie VII ZR 73/00:
   Derselbe Klauselwortlaut ist im Mieterhöhungs-Teil wirksam, im
@@ -82,8 +91,9 @@ Grundlage sind Entscheidungen des Bundesarbeitsgerichts statt des Bundesgerichts
 
 - **Mitarbeiterdarlehen** (BAG 8 AZR 67/15): sofortige Gesamtfälligkeit bei
   Beendigung des Arbeitsverhältnisses, unwirksam nach § 307 Abs. 1 S. 1 BGB.
-- **Vertragsstrafe im Formulararbeitsvertrag** (BAG 8 AZR 130/13):
-  **Gegenbeispiel** — die Vertragsstrafe war nicht verwirkt, weil der Arbeitgeber
+- **Vertragsstrafe im Formulararbeitsvertrag** (sechs Einträge: BAG 8 AZR 645/09
+  wirksam; 8 AZR 897/08, 8 AZR 665/14, 8 AZR 378/16 und 8 AZR 332/21 unwirksam;
+  8 AZR 130/13 mit offener Wirksamkeit): Zu 8 AZR 130/13 gilt: Die Vertragsstrafe war nicht verwirkt, weil der Arbeitgeber
   fristlos kündigte; ob die Klausel der Inhaltskontrolle standhält, lässt der Senat
   offen und äußert Bedenken aus dem Transparenzgebot (§ 307 Abs. 1 Satz 2 BGB).
 - **Ausbildungskosten-Rückzahlung** (BAG 9 AZR 434/15): unwirksam nach
@@ -104,27 +114,33 @@ nicht gesagt.
 
 Aufgenommen sind:
 
-- **Verbraucherkreditrecht** (`verbraucherkredit.md`, ein Eintrag): Die
+- **Verbraucherkreditrecht** (`verbraucherkredit.md`, zehn Einträge, davon acht
+  unwirksam und zwei wirksam; Leitfall XI ZR 388/10): Die
   Kontoführungsgebühr im Verbraucherdarlehensvertrag ist als kontrollfähige
   Preisnebenabrede unwirksam (XI ZR 388/10) — die Bank darf für eine
   Tätigkeit, die sie ausschließlich im eigenen Interesse ausübt, kein
   gesondertes Entgelt verlangen.
-- **Reiserecht** (`reiserecht.md`, zwei Einträge aus derselben Entscheidung,
-  X ZR 13/14): Eine Anzahlung bis 20 % des Reisepreises ist ein
+- **Reiserecht** (`reiserecht.md`, sieben Einträge aus fünf Entscheidungen;
+  Leitfall X ZR 13/14): Eine Anzahlung bis 20 % des Reisepreises ist ein
   **Gegenbeispiel** (wirksam), eine höhere Anzahlung ohne Nachweis
   entsprechender Vorleistungen sowie eine Restzahlungsfrist unter 30 Tagen
   vor Reiseantritt sind unwirksam; eine Rücktrittspauschale ohne
   hinreichende Differenzierung nach Reiseart ist ebenfalls unwirksam.
-- **Ausschlussfristenklauseln** (`arbeitsrecht.md`, zwei Einträge):
-  Eine vorformulierte Verfallklausel, die den gesetzlichen Mindestlohn
-  (9 AZR 162/18) bzw. ein branchenspezifisches Mindestentgelt (5 AZR 703/15,
-  Pflegebranche) nicht ausdrücklich ausnimmt, ist wegen Intransparenz
-  insgesamt unwirksam — ohne geltungserhaltende Reduktion.
+- **Ausschlussfristenklauseln** (`arbeitsrecht.md`, dreizehn Einträge; die beiden Leitfälle):
+  In den beiden Leitfällen ist eine vorformulierte Verfallklausel, die den
+  gesetzlichen Mindestlohn (9 AZR 162/18) bzw. ein branchenspezifisches
+  Mindestentgelt (5 AZR 703/15, Pflegebranche) nicht ausdrücklich ausnimmt,
+  wegen Intransparenz insgesamt unwirksam — ohne geltungserhaltende Reduktion.
+  Das gilt nicht für jede Verfallklausel ohne ausdrückliche Mindestlohn-Ausnahme:
+  Verträge aus der Zeit vor dem Mindestlohngesetz (9 AZR 80/17, 9 AZR 273/18) und
+  eine Klausel, die „unabdingbare gesetzliche Ansprüche“ ausnimmt (5 AZR 43/18),
+  hielten stand. Die übrigen Einträge mit wirksamen und unwirksamen Klauseln stehen
+  in `arbeitsrecht.md`.
 
 **Die OLG-Ebene ist nicht erschlossen.** Ein Registereintrag setzt einen gegen den
 Volltext geprüften Klauselwortlaut voraus; dem Register liegt keine
 Entscheidungssammlung der Oberlandesgerichte zugrunde. Klauselwortlaute aus kommerziellen
-Datenbanken bleiben nach den Rechtsquellen-Regeln (`SKILL.md`, Abschnitt Rechtsquellen) gesperrt. Das gilt
+Datenbanken bleiben nach den Rechtsquellen-Regeln gesperrt. Das gilt
 insbesondere für das Baurecht, wo ein erheblicher Teil der praxisrelevanten
 Klausel-Rechtsprechung bei den Oberlandesgerichten liegt (`sicherheitsleistung.md`,
 `vertragsstrafe.md` u. a. decken deshalb nur den BGH-Anteil ab) — das bleibt eine Aussage
@@ -200,8 +216,8 @@ Der Inhalt stammt ausschließlich aus den Volltexten.
 ## Kündigungsverzicht und Mindestlaufzeit
 
 - **Kündigungsverzicht und Mindestlaufzeit im Wohnraummietvertrag**
-  (`kuendigungsverzicht.md`, **neun Einträge aus neun Entscheidungen, davon
-  vier wirksam**): der beiderseitige Verzicht über zwei Jahre (`VIII ZR
+  (`kuendigungsverzicht.md`, **elf Einträge aus elf Entscheidungen, davon
+  fünf wirksam, fünf unwirksam und einer mit offener Wirksamkeit**): der beiderseitige Verzicht über zwei Jahre (`VIII ZR
   379/03`, wirksam) gegen denselben Formularsatz über fünf Jahre (`VIII ZR
   27/04`, unwirksam — hier zieht der Senat die Vier-Jahres-Grenze aus § 557a
   Abs. 3 BGB); der einseitige Verzicht des Mieters über vier Jahre neben
@@ -274,23 +290,30 @@ Klauselvergleich, erschlossen.
 
 ## Dateien
 
-| Datei | Sachgruppe | Entscheidungen |
-|---|---|---|
-| `vertragsstrafe.md` | Vertragsstrafe wegen Verzugs | VII ZR 46/98, VII ZR 210/01, VII ZR 42/22 |
-| `sicherheitsleistung.md` | Sicherheiten im Bauvertrag | VII ZR 458/97, VII ZR 502/99, VII ZR 314/01, VII ZR 164/12 (zwei Einträge: Nr. 33.1 und Nr. 34.6 ZVB) |
-| `verguetung-nebenkosten.md` | Vergütungsnebenabreden | VII ZR 73/00 (zwei Einträge — siehe unten) |
-| `gewerberaum-nebenkosten.md` | Nebenkosten in der Gewerberaummiete (Wartungskosten an Gemeinschaftsanlagen; XII. Zivilsenat) | XII ZR 90/25 (wirksam), XII ZR 112/10 und XII ZR 56/11 (ein Eintrag, unwirksam) |
-| `bautraegervertrag.md` | Bauträgervertrag | VII ZR 493/00 (zwei Einträge — siehe unten) |
-| `schoenheitsreparaturen-fristenplan.md` | Schönheitsreparaturen (Mietrecht) | VIII ZR 361/03, VIII ZR 351/04, VIII ZR 106/05, VIII ZR 163/05, VIII ZR 316/06, VIII ZR 185/14 |
-| `vob-b-privilegierung.md` | VOB/B-Privilegierung (Randbedingung; abgleichbar sind die auslösenden Abweichungen und die beanstandeten VOB/B-Bestimmungen) | VII ZR 419/02, VII ZR 129/02, VII ZR 226/05, VII ZR 212/07, VII ZR 34/20 |
-| `konkurrenzschutz-einkaufszentrum.md` | Konkurrenzschutz im Einkaufszentrum (Gewerberaummiete) | XII ZR 131/08, XII ZR 51/19, XII ZR 11/20 |
-| `wertsicherungsklauseln.md` | Wertsicherungs-/Preisgleitklauseln (preisgebundener Wohnraum; bei VIII ZR 99/03 „ursprünglich" preisgebunden) | VIII ZR 10/03, VIII ZR 99/03, VIII ZR 151/03 |
-| `arbeitsrecht.md` | Arbeitsrecht (Formulararbeitsverträge; Entscheidungen des Bundesarbeitsgerichts) | BAG 8 AZR 67/15, BAG 8 AZR 130/13 (Gegenbeispiel, Wirksamkeit offen), BAG 9 AZR 434/15, BAG 9 AZR 162/18, BAG 5 AZR 703/15 |
-| `verbraucherkredit.md` | Verbraucherkreditrecht (Bankentgelte) | XI ZR 388/10 |
-| `reiserecht.md` | Reiserecht (Pauschalreiseverträge) | X ZR 13/14 (zwei Einträge) |
-| `tierhaltung.md` | Tierhaltung (Wohnraummietrecht) | VIII ZR 340/06, VIII ZR 329/11, VIII ZR 168/12 |
-| `kaution.md` | Kaution (Wohnraummietrecht; Maßstab § 551 Abs. 4 BGB, nicht § 307 BGB) | VIII ZR 344/02, VIII ZR 86/03, VIII ZR 166/03, VIII ZR 243/03 (zwei Einträge), VIII ZR 98/10, VIII ZR 234/13, VIII ZR 92/17 |
-| `kuendigungsverzicht.md` | Kündigungsverzicht und Mindestlaufzeit (Wohnraummietrecht) | VIII ZR 379/03 (wirksam), VIII ZR 27/04, VIII ZR 154/04 (wirksam), VIII ZR 3/05, VIII ZR 30/08, VIII ZR 307/08, VIII ZR 230/09 (wirksam), VIII ZR 86/10, VIII ZR 23/16 (wirksam) |
+| Datei | Sachgruppe | Stichwörter | Grenze zu | Entscheidungen |
+|---|---|---|---|---|
+| `vertragsstrafe.md` | Vertragsstrafe wegen Verzugs | Vertragsstrafe; Verzug; Tagessatz; Einheitspreisvertrag; Obergrenze; Bezugsgröße; Abrechnungssumme; Werktag; witterungsbedingt. | `arbeitsrecht.md`: Vertragsstrafe im Formulararbeitsvertrag; `bauvertrag-kuendigung.md`: Pauschale nach Kündigung | VII ZR 46/98, VII ZR 210/01, VII ZR 42/22; neu aufgenommen: VII ZR 24/03, VII ZR 28/07, VII ZR 176/20 |
+| `sicherheitsleistung.md` | Sicherheiten im Bauvertrag | Bürgschaft; Bürgschaft auf erstes Anfordern; Sicherheitseinbehalt; Gewährleistungseinbehalt; Vertragserfüllungsbürgschaft; Gewährleistungsbürgschaft; Ablösung des Einbehalts; Rückgabe der Bürgschaft; Bauherrensicherheit; Gewährleistungssicherheit; Rückgabe der Sicherheit. | `vob-b-privilegierung.md`: Einzelbestimmungen der VOB/B; `bautraegervertrag.md`: Zahlungsplan mit Fertigstellungsrate im Bauträgervertrag (VII ZR 169/25), die Zahlungspläne im Bauvertrag stehen hier (VII ZR 29/13) | VII ZR 458/97, VII ZR 502/99, VII ZR 314/01, VII ZR 164/12 (zwei Einträge: Nr. 33.1 und Nr. 34.6 ZVB); neu aufgenommen: VII ZR 57/02, VII ZR 247/02, VII ZR 453/02, VII ZR 265/03, VII ZR 51/07, VII ZR 165/09, VII ZR 120/14, VII ZR 92/14, VII ZR 56/15, VII ZR 29/13, VII ZR 159/19, VII ZR 107/25 |
+| `verguetung-nebenkosten.md` | Vergütungsnebenabreden | Bauwesenversicherung; Baureinigung; Abschlagszahlungen; Architekten; Ingenieure; Festpreise; Einheitspreisvertrag; Abfall. | `bauvertrag-kuendigung.md`: Vergütung nach Kündigung; `vertragsstrafe.md` | VII ZR 73/00 (zwei Einträge — siehe unten); neu aufgenommen: VII ZB 84/05, VII ZR 259/16 |
+| `gewerberaum-nebenkosten.md` | Nebenkosten in der Gewerberaummiete (Betriebskosten, Erhaltung, Wartungskosten an Gemeinschaftsanlagen; XII. Zivilsenat) | Einkaufscenter; Erhaltungslast; Center-Management; Centermanager; „sämtliche Nebenkosten“; Wartungskosten; Obergrenze; Instandhaltung; Instandsetzung; Center-Manager; Hausverwaltung; Verwaltung; Versicherungen; Betriebskostenkatalog; technischen Einrichtungen; Höhengrenze; Gewerberaum. | `wohnraum-betriebskosten.md`: Wohnraum; `konkurrenzschutz-einkaufszentrum.md`: Betriebspflicht; `schoenheitsreparaturen-fristenplan.md`: Mieträume selbst | XII ZR 90/25 (wirksam), XII ZR 112/10 und XII ZR 56/11 (ein Eintrag, unwirksam); neu aufgenommen: XII ZR 205/09 (2 Einträge), XII ZR 109/08, XII ZR 158/01 (3 Einträge) |
+| `bautraegervertrag.md` | Bauträgervertrag | Bauträgervertrag; Abnahme des Gemeinschaftseigentums; Verwalter; Verwaltungsbeirat; Gewährleistungsabtretung; Subsidiaritätsklausel; Nachzügler; Vollmacht; Mitte der Erwerber; vereidigten Sachverständigen; Ratenzahlungsplan; Fertigstellungsrate. | `sicherheitsleistung.md`: Zahlungspläne im Bauvertrag (VII ZR 29/13); `vertragsstrafe.md` | VII ZR 493/00 (zwei Einträge — siehe unten); neu aufgenommen: VII ZR 308/12, VII ZR 49/15, VII ZR 188/13, VII ZR 241/22, VII ZR 68/24, VII ZR 108/24, VII ZR 169/25 |
+| `schoenheitsreparaturen-fristenplan.md` | Schönheitsreparaturen (Mietrecht) | Schönheitsreparaturen; Fristenplan; starre Fristen; Endrenovierung; Summierungseffekt; Quotenabgeltung; Abgeltungsklausel; Farbvorgabe; Farbwahlklausel; Tapeten; in der Regel; Jahresangaben; unrenoviert; Vornahmeklausel; bezugsfertig. | `kuendigungsverzicht.md`, `wohnraum-betriebskosten.md`: andere Wohnraumklauseln; Gewerberaum-Fälle sind in der Datei selbst mitgeführt | VIII ZR 361/03, VIII ZR 351/04, VIII ZR 106/05, VIII ZR 163/05, VIII ZR 316/06, VIII ZR 185/14; neu aufgenommen: XII ZR 308/02, VIII ZR 109/05, VIII ZR 224/07, XII ZR 84/06, VIII ZR 344/08, VIII ZR 50/09, VIII ZR 285/12, XII ZR 108/13, VIII ZR 242/13, VIII ZR 21/13, VIII ZR 79/22 |
+| `vob-b-privilegierung.md` | VOB/B-Privilegierung (Randbedingung; abgleichbar sind die auslösenden Abweichungen und die beanstandeten VOB/B-Bestimmungen) | VOB/B; VOB/B-Privilegierung; Abweichung von der VOB/B; § 8 Nr. 3 VOB/B; Verzinsungsregel; Verjährungsverlängerung; Eigeninsolvenzantrag; Kündigungsregelung; Verbraucher; Bürgschaft auf erstes Anfordern; Verjährungsklausel. | `bauvertrag-kuendigung.md`: Kündigung ohne VOB/B; `sicherheitsleistung.md`, `vertragsstrafe.md`: Einzelklauseln | VII ZR 419/02, VII ZR 129/02, VII ZR 226/05, VII ZR 212/07, VII ZR 34/20; neu aufgenommen: VII ZR 55/07, VII ZR 56/15, VII ZR 45/17 |
+| `konkurrenzschutz-einkaufszentrum.md` | Konkurrenzschutz im Einkaufszentrum (Gewerberaummiete) | Konkurrenzschutz; Einkaufszentrum; Betriebspflicht; Sortimentsbindung; Konkurrenzausschluss; Gewerberaummiete. | `gewerberaum-nebenkosten.md`: Nebenkosten im Einkaufszentrum; `gewerbemiete-schriftform.md` | XII ZR 131/08, XII ZR 51/19, XII ZR 11/20 |
+| `wertsicherungsklauseln.md` | Wertsicherungs-/Preisgleitklauseln (preisgebundener Wohnraum; bei VIII ZR 99/03 „ursprünglich" preisgebunden; dazu die Indexklausel im Gewerberaummietvertrag, XII ZR 51/25) | Gleitklausel; preisgebundener Wohnraum; gesetzlich zulässige Miete; Preisgebundene Miete; Erhöhungsvorbehalt; Teilinklusivmiete; Indexklausel; VPI; Gewerberaummietvertrag. | `wohnraum-betriebskosten.md`: Betriebskosten; `kuendigungsverzicht.md`: Staffelmiete | VIII ZR 10/03, VIII ZR 99/03, VIII ZR 151/03; neu aufgenommen: XII ZR 51/25 |
+| `arbeitsrecht.md` | Arbeitsrecht (Formulararbeitsverträge; Entscheidungen des Bundesarbeitsgerichts) | Formulararbeitsvertrag; Ausschlussfrist; Verfallklausel; Mindestlohn; Ausbildung; Sonderzahlung; Stichtag; Freiwilligkeitsvorbehalt; Dienstwagen; Freistellung; Überstunden; Provision; Mitarbeiterdarlehen; Kündigungsfrist; Type-Rating; Darlehen; Vertragsstrafe; Probezeit; Rückzahlung; Fortbildungskosten; Förderbudget; Schulungskosten; Sonderzuwendungen; virtuelle Optionen; ESOP; Rechtswahl; deutsches Recht; virtueller Optionen. | `vertragsstrafe.md`: Vertragsstrafe im Bauvertrag; `aenderungsklauseln.md`: Änderungsvorbehalt in Dauerschuldverhältnissen | BAG 8 AZR 67/15, BAG 8 AZR 130/13 (Wirksamkeit offen), BAG 9 AZR 434/15, BAG 9 AZR 162/18, BAG 5 AZR 703/15; neu aufgenommen: 9 AZR 144/21, 8 AZR 645/09, 8 AZR 897/08, 8 AZR 665/14, 8 AZR 378/16, 8 AZR 332/21, 9 AZR 383/18, 9 AZR 260/21, 9 AZR 187/22, 9 AZR 115/23, 9 AZR 227/23, 9 AZR 266/24, 10 AZR 526/10, 10 AZR 848/12, 10 AZR 109/22, 10 AZR 345/22, 10 AZR 121/24, 5 AZR 171/24, 5 AZR 108/25, 5 AZR 517/09, 5 AZR 331/11, 6 AZR 158/16, 1 AZR 265/22, 10 AZR 67/24, 2 AZR 53/25, 9 AZR 80/17, 5 AZR 43/18, 9 AZR 273/18, 4 AZR 66/18, 9 AZR 532/18, 8 AZR 58/20, 9 AZR 323/20, 8 AZR 226/20, 9 AZR 461/21, 9 AZR 341/21, 9 AZR 181/23 |
+| `verbraucherkredit.md` | Verbraucherkreditrecht (Bankentgelte) | Verbraucherdarlehen; Jahresentgelt; Riester-Bausparvertrag; Darlehensgebühr; Preisnebenabrede; Bearbeitungsentgelt; Privatkredit; Förderdarlehen; Risikoprämie; Kontogebühr; Unternehmerdarlehen; Treuhandaufträge; Ablösung; Nichtabnahmeentschädigung; Vertragsentgelt. | `bankentgelte.md`: Konto- und Kartenentgelte; `zinsanpassung.md`: Sparverträge | XI ZR 388/10; neu aufgenommen: XI ZR 405/12, XI ZR 454/14, XI ZR 552/15, XI ZR 308/15, XI ZR 562/15, XI ZR 7/19, XI ZR 356/20, XI ZR 551/21, XI ZR 83/25 |
+| `reiserecht.md` | Reiserecht (Pauschalreiseverträge) | Pauschalreise; Reiseveranstalter; Rücktrittspauschale; Stornopauschale; Reisebüro; Insolvenzsicherung; Reisepreis; Abtretungsausschluss; Flugzeiten; Anzahlungsklausel; Restzahlung; Top-Angebote; Reisemarken; Anzahlung. | `personenbefoerderung.md`: Flug und Bahn; `aenderungsklauseln.md`: Änderungsvorbehalt | X ZR 13/14 (zwei Einträge); neu aufgenommen: X ZR 76/11, X ZR 24/13, X ZR 147/13, X ZR 71/16 |
+| `tierhaltung.md` | Tierhaltung (Wohnraummietrecht) | Tierhaltung; Haustier; Hunde- und Katzenhaltung; Kleintiere; Erlaubnisvorbehalt; Ziervögel; Kleintier; Versagungsgründe; Katzenhaltung. | `kuendigungsverzicht.md`, `kaution.md`: andere Wohnraumklauseln | VIII ZR 340/06, VIII ZR 329/11, VIII ZR 168/12 |
+| `kaution.md` | Kaution (Wohnraummietrecht; Maßstab § 551 Abs. 4 BGB, nicht § 307 BGB) | Mietkaution; Barkaution; Fälligkeit der Kaution; Verzinsung der Kaution; Befriedigung aus der Kaution; § 551 BGB; Fälligkeit; drei Monatsmieten; Übergabe der Wohnung; Bürgschaft; Kautionsverzinsung; Kautionsabrede; Ratenzahlungsrecht. | `sicherheitsleistung.md`: Bauvertrag; `kuendigungsverzicht.md`: Mindestlaufzeit | VIII ZR 344/02, VIII ZR 86/03, VIII ZR 166/03, VIII ZR 243/03 (zwei Einträge), VIII ZR 98/10, VIII ZR 234/13, VIII ZR 92/17 |
+| `kuendigungsverzicht.md` | Kündigungsverzicht und Mindestlaufzeit (Wohnraummietrecht; dazu der Kündigungsausschluss außerhalb des Wohnraums, XII ZR 125/18) | Kündigungsverzicht; Kündigungsausschluss; Mindestlaufzeit; Vier-Jahres-Grenze; Staffelmiete; Verlängerungsklausel; Studentenzimmer; Wohnraummietvertrag; nach Ablauf; zum Ablauf. | `gewerbemiete-schriftform.md`: Heilungsklauseln im Gewerberaum, der Kündigungsausschluss außerhalb des Wohnraums steht hier (XII ZR 125/18); `kaution.md`; `schoenheitsreparaturen-fristenplan.md` | VIII ZR 379/03 (wirksam), VIII ZR 27/04, VIII ZR 154/04 (wirksam), VIII ZR 3/05, VIII ZR 30/08, VIII ZR 307/08, VIII ZR 230/09 (wirksam), VIII ZR 86/10, VIII ZR 23/16 (wirksam); neu aufgenommen: VIII ZR 200/17, XII ZR 125/18 |
+| `aenderungsklauseln.md` | Änderungsklauseln und Zustimmungsfiktion in Dauerschuldverhältnissen | Zustimmungsfiktion; „Zustimmung gilt als erteilt“; Änderungsvorbehalt; Preisanpassungsklausel; § 675g BGB; Zahlungsdiensterahmenvertrag; BahnCard-Bedingungen; Nr. 12 Abs. 5 AGB-Banken; BahnCard; Abonnement; Mitgliedsgebühr; Teilnahmebedingungen; Kündigungsrecht; Zwei-Monats-Frist; Zahlungsdienste; Konto- und Depotführung; billigem Ermessen; § 315 BGB. | `bankentgelte.md`: dort das Entgelt selbst, hier der Mechanismus seiner Änderung; `zinsanpassung.md`: Zinsänderung bei Sparverträgen; `reiserecht.md`, `personenbefoerderung.md`: Branchenklauseln, die zugleich Änderungsvorbehalt sind | XI ZR 26/20 (2 Einträge), X ZR 39/25, III ZR 205/25 |
+| `bankentgelte.md` | Bankentgelte: Kontoführung, Verwahrentgelt, Überziehung, Ersatzkarte | Verwahrentgelt; Guthabenentgelt; Preis- und Leistungsverzeichnis; Preisaushang; Ersatzkarte; Ersatz-PIN; geduldete Überziehung; Mindestentgelt; Preishauptabrede; „Neuanlage/Neuvereinbarung“; Neuanlage; Freibetrag; Verzinsung; Girokonto; Tagesgeld; Spareinlagen; Genossenschaftsbank; Volksbank; Sparkasse; Rechnungsabschluss; Bestandskunden. | `verbraucherkredit.md`: Darlehens- und Bausparentgelte; `aenderungsklauseln.md`: Zustimmungsfiktion; `zinsanpassung.md`: Zins, nicht Entgelt | XI ZR 65/23, XI ZR 61/23, XI ZR 161/23 (3 Einträge), XI ZR 183/23, XI ZR 166/14, XI ZR 9/15 |
+| `zinsanpassung.md` | Zinsanpassung bei Sparverträgen (Prämiensparen) | Zinsänderungsklausel; „durch Aushang bekanntgegebenen Zins“; Aushang im Kassenraum; Prämiensparen; S-Prämiensparen flexibel; Prämiensparvertrag; Combispar; Referenzzins (nur als Hinweis auf die Rechtsfolgenseite); variabel, z.Zt.; Aushang; Anfangszins; Sparprämien. | `bankentgelte.md`: Entgelt, nicht Zins; `aenderungsklauseln.md`: Zustimmungsfiktion | XI ZR 140/03, XI ZR 234/20 (2 Einträge) |
+| `personenbefoerderung.md` | Personenbeförderung (Flug, Bahn) | Beförderungsbedingungen; Luftbeförderungsvertrag; Flugschein; Flight Coupons; Couponreihenfolge; Nachkalkulation des Flugpreises; nicht erstattbar; Premium Economy; Flex-Tarif; Umbuchung; Fluggast; Allgemeine Beförderungsbedingungen (ABB); Flugpreis; Vorauszahlung; Buchungsmaske; Nachkalkulation; Buchungsklasse; Stornierung. | `reiserecht.md`: Pauschalreise (Rücktrittspauschale, Anzahlung); `aenderungsklauseln.md`: Änderungsvorbehalt | X ZR 97/14, X ZR 110/24, Xa ZR 5/09, X ZR 25/17 |
+| `gewerbemiete-schriftform.md` | Schriftform im Gewerberaummietvertrag | Schriftformheilungsklausel; Heilungsklausel; „Schriftformerfordernis Genüge zu tun“; doppelte Schriftformklausel (nur Verwandte-Zeile); „Änderungen und Ergänzungen dieses Vertrages bedürfen der Schriftform“ (nur Verwandte-Zeile); § 550 BGB; Schriftformmangel; Nachtrag; Kündigungsverzicht; Grundstückserwerber; Ursprungsvertrag. | `kuendigungsverzicht.md`: Mindestlaufzeit und Kündigungsausschluss, auch außerhalb des Wohnraums (XII ZR 125/18) | XII ZR 114/16, XII ZR 68/10 |
+| `wohnraum-betriebskosten.md` | Betriebskosten im Wohnraummietvertrag | „Der Mieter trägt die Betriebskosten“; Betriebskostenverordnung (BetrKV); Verwaltungskostenpauschale; Aufzugskosten; Betriebskostenpauschale; § 556 Abs. 4 BGB; Betriebskostenkatalog; Nettomiete. | `gewerberaum-nebenkosten.md`: Gewerbe; `wertsicherungsklauseln.md`: Erhöhungsvorbehalt bei Teilinklusivmiete (VIII ZR 99/03) | VIII ZR 137/15, VIII ZR 254/17, VIII ZR 128/08 |
+| `bauvertrag-kuendigung.md` | Kündigung und Vergütungspauschale im Bauvertrag | weitergehende Ansprüche ausgeschlossen; Hausvertrag Ausbauhaus; Abwicklungsklausel; freie Kündigung; Herausnahme; Pauschalfestpreis; Pauschalierung; Hausvertrag; Nachweisvorbehalt; wesentlich niedriger; erbrachte Leistungen; Gesamtpreisanteil; Vertragspreisen; 15 %. | `vob-b-privilegierung.md`: Kündigung nach VOB/B; `vertragsstrafe.md`, `verguetung-nebenkosten.md` | VII ZR 154/06, VII ZR 161/10 (2 Einträge), VII ZR 181/10 |
 
 ## Klauselebene statt Entscheidungsebene
 
