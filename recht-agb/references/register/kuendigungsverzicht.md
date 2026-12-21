@@ -68,7 +68,7 @@ gesetzlicher Frist unberührt." (§ 2 Nr. 3 des Formularmietvertrags, überschri
 *Mietdauer*)
 
 **Fundstelle:** BGH VIII. Zivilsenat, Urteil vom 30.06.2004, VIII ZR 379/03 —
-NJW 2004, 3117; WuM 2004, 542 (Fundstellen laut Zitat in VIII ZR 27/04, VIII ZR
+NJW 2004, 3117 (Fundstelle laut Zitat in VIII ZR 27/04, VIII ZR
 3/05, VIII ZR 30/08 und VIII ZR 230/09; nicht in BGHZ, Nachschlagewerk ja).
 Vorinstanzen AG Nordhorn, LG Osnabrück.
 
@@ -474,7 +474,7 @@ Nachmieter zu stellen." (§ 2 des Mietvertrags vom 27.06.2005; Gegenstand der
 Inhaltskontrolle ist Nr. 2)
 
 **Fundstelle:** BGH VIII. Zivilsenat, Urteil vom 08.12.2010, VIII ZR 86/10 —
-NJW 2011, 597; WuM 2011, 35 (Fundstellen laut Zitat in VIII ZR 23/16; nicht in
+NJW 2011, 597 (Fundstelle laut Zitat in VIII ZR 23/16; nicht in
 BGHZ, BGHR ja). Vorinstanzen AG Nettetal, LG Krefeld.
 
 **Tragender Grund:** „Ein formularmäßiger Kündigungsausschluss ist wegen

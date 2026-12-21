@@ -153,7 +153,7 @@ Typischer Fehler: Die Stufung wird auf einer anderen Achse gebildet als der maß
 | Bereich | Grundlage | Reichweite |
 |---|---|---|
 | **Strafrecht** | Art. 103 Abs. 2 GG, *nulla poena sine lege* | Verbot der **strafbegründenden und strafschärfenden** Analogie; die Wortlautgrenze ist hier zugleich Verfassungsgrenze. Analogie **zugunsten** des Täters bleibt möglich |
-| **Eingriffs- und Steuerrecht** | Vorbehalt des Gesetzes | belastende Analogie regelmäßig unzulässig; entlastende bleibt möglich |
+| **Eingriffs- und Steuerrecht** | Vorbehalt des Gesetzes | kein allgemeines Verbot der belastenden Analogie, ihre Voraussetzungen gelten auch hier; Grenzen: eine ganze grundrechtsrelevante Materie, die der Gesetzgeber nicht geregelt hat (BVerfG 2 BvR 1673/04, Rn. 45 bis 48), Freiheitsentziehung (Art. 104 Abs. 1 Satz 1 GG; BVerfG 2 BvR 2106/05), Ordnungswidrigkeit (Art. 103 Abs. 2 GG; BVerwG 7 C 6.10, Rn. 28) |
 | **abschließende Regelungen** | Wille des Gesetzgebers | wo das Gesetz eine Materie erkennbar abschließend ordnet, fehlt es bereits an der Lücke |
 | **Ausnahmevorschriften** | — | kein striktes Verbot, aber erhöhte Begründungslast |
 
@@ -210,7 +210,7 @@ Entlastung.
 | **Unterschiede übergangen** | nur Gemeinsamkeiten aufgezählt | Gegenprobe: Was spricht gegen die Vergleichbarkeit? |
 | **Analogie statt Umkehrschluss** | beredtes Schweigen als Lücke gedeutet | Materialien und Parallelnormen auswerten |
 | **Umkehrschluss statt Analogie** | jede Nichtregelung als bewusst gedeutet | Planwidrigkeit ernsthaft prüfen |
-| **Analogieverbot übergangen** | belastende Analogie im Straf- oder Eingriffsrecht | Verbot prüfen; ggf. Ergebnis aufgeben |
+| **Analogieverbot übergangen** | belastende Analogie bei Strafe, Ordnungswidrigkeit, Freiheitsentziehung oder in einer ungeregelten Materie | Verbot prüfen; ggf. Ergebnis aufgeben |
 | **Erst-recht ohne Stufung** | „erst recht" als Verstärkungsfloskel | Stufenverhältnis auf der maßgeblichen Achse zeigen |
 | **Reduktion als Billigkeit** | Norm zurückgeschnitten, weil das Ergebnis unbillig scheint | Zweckwiderspruch darlegen |
 | **Rechtsanalogie aus einer Norm** | „allgemeiner Rechtsgedanke" aus einer einzigen Vorschrift | entweder Gesetzesanalogie nennen oder weitere Normen tragfähig heranziehen |

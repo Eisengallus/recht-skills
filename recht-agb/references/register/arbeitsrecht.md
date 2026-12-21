@@ -105,8 +105,8 @@ Mitarbeiterdarlehen-Fälligstellungsklausel. **Darlehen als Anspruch „aus dem 
 Kündigungsfrist, so verpflichten Sie sich, als Vertragsstrafe für jeden Tag
 der vorzeitigen Beendigung einen Betrag in Höhe des durchschnittlichen
 Tagesverdienstes der letzten drei Monate, höchstens jedoch bis zu einem
-BruttoMonatsgrundgehalt, zu zahlen." (Ziffer 14.5 des Formulararbeitsvertrags
-vom 20.05.2009 — *BruttoMonatsgrundgehalt* — Schreibweise des Originals)
+Brutto-Monatsgrundgehalt, zu zahlen." (Ziffer 14.5 des Formulararbeitsvertrags
+vom 20.05.2009 — *Brutto-Monatsgrundgehalt* — Schreibweise des Originals)
 
 **Fundstelle:** BAG 8. Senat, Urteil vom 23.01.2014, 8 AZR 130/13 — nicht in
 BAGE, AP/EzA-Fundstelle im Volltext nicht mitgeteilt
@@ -141,7 +141,7 @@ Vertragsstrafe auslösende Fehlverhalten präzise beschrieben sein muss und eine
 gelöste, erweiternde Auslegung dem entgegensteht (Rn. 25). Zur Höhe der Vertragsstrafe (hier
 höchstens ein Brutto-Monatsgrundgehalt) enthält die Entscheidung keine Aussage. Ein Treffer
 wäre daher stets eigenständig zu prüfen, nicht aus diesem Eintrag abzuleiten. Arbeitgeberin/Arbeitnehmer: Anlagenbau-Unternehmen und
-angestellter Verfahrensingenieur. Die Höhenfrage ist in späteren Entscheidungen behandelt: Eine Vertragsstrafe von einem Bruttomonatsentgelt oder mehr, die auch bei Lösung in der Probezeit mit kurzer Kündigungsfrist anfällt, ist **übersichert und unwirksam** (BAG 8 AZR 665/14, 8 AZR 897/08, 8 AZR 378/16, 8 AZR 332/21; Einträge unten); eine Monatsvergütung ist bei einem Nichtantritt mit Probezeitkündigungsfrist von einem Monat **nicht überhöht** (8 AZR 645/09, Gegenbeispiel; unten). Einen Rechtssatz, dass mehr als ein Monatsgehalt stets unangemessen sei, gibt es nicht (8 AZR 332/21, Rn. 43 bis 45).
+angestellter Verfahrensingenieur. Die Höhenfrage ist in anderen Entscheidungen behandelt, teils früher (8 AZR 645/09 vom 19.08.2010, 8 AZR 897/08 vom 23.09.2010), teils später (8 AZR 665/14, 8 AZR 378/16, 8 AZR 332/21): Eine Vertragsstrafe von einem Bruttomonatsentgelt oder mehr, die auch bei Lösung in der Probezeit mit kurzer Kündigungsfrist anfällt, ist **übersichert und unwirksam** (BAG 8 AZR 665/14, 8 AZR 897/08, 8 AZR 378/16; Einträge unten); nach 8 AZR 332/21 liegt die Übersicherung bei drei Bruttomonatsvergütungen schon unmittelbar nach der Probezeit (Rn. 47, 53); eine Monatsvergütung ist bei einem Nichtantritt mit Probezeitkündigungsfrist von einem Monat **nicht überhöht** (8 AZR 645/09, Gegenbeispiel; unten). Einen Rechtssatz, dass mehr als ein Monatsgehalt stets unangemessen sei, gibt es nicht (8 AZR 332/21, Rn. 43 bis 45).
 
 **Verwandte/abweichende Entscheidungen:** Grundsatzentscheidung zur
 Zulässigkeit dem Grunde nach: BAG 04.03.2004 — 8 AZR 196/03 — (BAGE 110, 8),
@@ -216,7 +216,7 @@ gegen ihren Volltext verifiziert werden.
 
 **Tragender Grund:** Die Vertragsstrafenregelung „benachteiligt die Klägerin jedoch entgegen den Geboten von Treu und Glauben unangemessen iSv. § 307 Abs. 1 Satz 1 BGB und ist deshalb unwirksam“ (Rn. 41): Die Klausel führt zu einer Übersicherung, weil drei Bruttomonatsverdienste schon bei einer Kündigung unmittelbar nach der fünfmonatigen Probezeit fällig wären (Rn. 47, 53). Einen Rechtssatz, dass eine Vertragsstrafe über einem Bruttomonatsverdienst stets unangemessen wäre, gibt es nicht; es ist „in jedem Einzelfall zu prüfen“ (Rn. 43, 45). Die Klausel ist nicht nach § 309 Nr. 6 BGB unwirksam (Rn. 33) und nicht intransparent (Rn. 34).
 
-**Geltungszeitraum und Randbedingungen:** Arbeitsvertrag von 2016 mit einer ärztlichen Mitarbeiterin zur Weiterbildung zur Fachärztin (Gemeinschaftspraxis), B2C. **Für den Abgleich:** Jüngste Leitentscheidung zur Höhe; sie füllt die offene Höhenfrage aus 8 AZR 130/13. Maßgeblich ist die Einzelfallprüfung der Übersicherung, nicht die Zahl der Monatsgehälter.
+**Geltungszeitraum und Randbedingungen:** Arbeitsvertrag von 2016 mit einer ärztlichen Mitarbeiterin zur Weiterbildung zur Fachärztin (Gemeinschaftspraxis), B2C. **Für den Abgleich:** Jüngste der hier erfassten Entscheidungen zur Höhe; sie zitiert 8 AZR 130/13, das die Höhe nicht behandelt, nur zur Transparenz (Rn. 36). Maßgeblich ist die Einzelfallprüfung der Übersicherung, nicht die Zahl der Monatsgehälter.
 
 **Verwandte/abweichende Entscheidungen:** 8 AZR 130/13 (oben), 8 AZR 378/16, 8 AZR 665/14, 8 AZR 897/08 (oben); Gegenbeispiel 8 AZR 645/09 (oben).
 

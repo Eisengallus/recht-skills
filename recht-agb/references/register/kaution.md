@@ -231,8 +231,9 @@ Leitsatz und Rn. 19 f.).
 
 **Verwandte/abweichende Entscheidungen:** VIII ZR 76/16 (Unterwerfung keine
 Sicherheit), VIII ZR 344/02 (Teilbarkeit bei Fälligkeit — dieselbe Wertung
-für die Höhe), VIII ZR 86/03 (Betrag über drei Monatsmieten: nur der
-übersteigende Teil nichtig).
+für die Höhe), VIII ZR 86/03 (vom Urteil nur für die
+Teilbarkeit einer unwirksamen Fälligkeitsregelung herangezogen; zur überhöhten Sicherheit entscheidet das
+Urteil selbst: nur der übersteigende Teil ist unwirksam).
 
 ---
 

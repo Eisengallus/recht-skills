@@ -109,8 +109,7 @@ Randnummern zählen nicht alle Veröffentlichungen gleich; wer nach einer Datenb
 nennt sie gelegentlich (`Rn. 24, nach juris`). Das Fehlen dieses Zusatzes ist kein Befund.
 
 **Beleg.** Seite des belegten Satzes neben der Anfangsseite; nur wer eine Quelle insgesamt in
-Bezug nimmt, nennt allein die Anfangsseite (Universität zu Köln, Kreß II.1; Schulze II.5;
-Coelln 4 c). Randnummer am Ende der Fundstelle, sonst Seite in spitzen Klammern: BVerwG,
+Bezug nimmt, nennt allein die Anfangsseite (Universität zu Köln, Kreß II.1). Randnummer am Ende der Fundstelle, sonst Seite in spitzen Klammern: BVerwG,
 Zitierrichtlinie II.1 c. Dass „nach juris" entbehrlich ist: Praxis.
 
 ### 1.5 Kurzzitate, „a. a. O.", „ebd."
@@ -122,9 +121,9 @@ ist „BGH, a. a. O." nicht mehr eindeutig; steht das Vollzitat außerhalb des v
 Ausschnitts, ist es eine Grenze der Prüfbarkeit.
 
 **Beleg.** „a. a. O." ist zulässig, wenn der Bezugspunkt eindeutig ist (Universität Hamburg,
-SPB 4: Fundstelle in der vorangehenden Fußnote; BVerwG, Zitierrichtlinie III.6: wenn die
-Lesbarkeit es erfordert); ohne konkreten Bezugspunkt ist es ein Mangel (Universität zu Köln,
-Coelln 4 c, Kreß II.1, Schulze V.6). Für „ebd." gibt es keine Regel: Praxis, wie „a. a. O.".
+SPB 4: Fundstelle in der vorangehenden Fußnote); ohne konkreten Bezugspunkt ist es ein Mangel
+(Universität zu Köln: Kreß II.1 und Schulze V.6 verlangen den konkreten Bezugspunkt, Coelln 4 c
+lässt „aaO" nicht zu). Für „ebd." gibt es keine Regel: Praxis, wie „a. a. O.".
 
 ## 2 Europäische Gerichte
 

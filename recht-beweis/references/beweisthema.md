@@ -75,6 +75,40 @@ Zu jedem Thema gehört ein **taugliches Mittel**. Formal prüfbar ist:
 - Passt es zum Thema — kann ein Zeuge zu einer inneren Tatsache eines Dritten aussagen?
 - Ist erkennbar, welches Mittel welches Thema belegen soll, wenn mehrere genannt sind?
 
+**Ein Zeuge bekundet eigene Wahrnehmungen.** Zur inneren Tatsache einer anderen Person —
+Wissen, Absicht — kann er nur äußere Umstände bekunden; die bloße Benennung genügt nicht
+(BGH, Beschluss vom 12.09.2013 – V ZR 291/12, Rn. 17). Das Angebot muss die äußeren
+Umstände nennen, aus denen auf die innere Tatsache geschlossen werden soll, oder die
+Umstände, aus denen der Zeuge davon weiß. Wird er für die innere Tatsache selbst benannt
+und ist sie nicht in seiner Person eingetreten, ist das im Allgemeinen nur erheblich, wenn
+dargelegt wird, aufgrund welcher Umstände er davon weiß (BGH, Urteil vom 03.03.2011 –
+III ZR 330/09, Rn. 15; BGH, Beschluss vom 23.10.2018 – II ZR 189/17, Rn. 15). Als
+Kenntnisquelle zählt nur, was erklärt, wie er gerade von dieser inneren Tatsache erfahren
+hat; die bloße Anwesenheit erklärt das für sich noch nicht. Die genannten Entscheidungen
+sind zum Zivilprozess ergangen; für die anderen Ordnungen siehe § 6. Dass der Text keine
+Ordnung nennt, hebt den Befund nicht auf.
+
+**Eine Frage, die nur mit Fachwissen zu beantworten ist,** ist nicht Sache des Zeugen, auch
+nicht des sachverständigen Zeugen (BGH, Urteil vom 20.03.2007 – VI ZR 254/05, Rn. 21),
+sondern des Sachverständigen. Die rechtliche Einordnung eines Vorgangs ist keine solche
+Frage.
+
+Genügt die bloße Benennung nicht oder verlangt die Frage Fachwissen, ist das Mittel
+**untauglich für das Thema** — so ordnet dieser Skill ein; zur inneren Tatsache spricht der
+BGH von Erheblichkeit.
+
+**Kein Defekt** ist es dagegen,
+
+- wenn das Beweisthema selbst ein Ablauf, eine Äußerung oder ein äußerlich sichtbarer
+  Zustand ist, den der Zeuge wahrgenommen hat — dass er etwas beobachtet hat, macht ein
+  anderes Thema nicht zu seiner Wahrnehmung;
+- wenn es um seine eigene Kenntnis oder eine andere innere Tatsache in seiner Person geht:
+  Eine Kenntnisquelle ist dann nicht anzugeben — anders nur bei inneren Vorgängen einer
+  anderen Person (BGH, Beschluss vom 01.08.2007 – III ZR 35/07, Rn. 6–7);
+- wenn ein sachkundiger Zeuge bekunden soll, was er selbst wahrgenommen und dank Sachkunde
+  festgestellt hat (sachverständiger Zeuge, § 414 ZPO; BGH, Versäumnisurteil vom 15.01.2004 –
+    I ZR 196/01; BGH, Beschluss vom 11.07.2024 – V ZR 212/23).
+
 Die **Zulässigkeit** eines Mittels ist eine Rechtsfrage — `[prüfen: Norm]`. Der Skill
 prüft die Zuordnung, nicht die Zulässigkeit.
 

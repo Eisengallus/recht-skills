@@ -3,7 +3,7 @@
 Gegenstand: Ausdrücke, die über mehr als ein Satzglied wirken können — Bedingung, Ausnahme,
 Verneinung, Einschränkung, Erweiterung, Zeitangabe, Attribut und Junktor —, dazu Quantoren und
 Fristen. Grundlagen: Handbuch der Rechtsförmlichkeit (HdR) Rn. 147–153, 292–299, 308;
-BGB §§ 130, 186–188, 193 im amtlichen Wortlaut. Typen und Abhilfen: `defektkatalog.md`, RW und FR.
+BGB §§ 130, 186–188, 193 (sinngemäß wiedergegeben). Typen und Abhilfen: `defektkatalog.md`, RW und FR.
 
 ## Der Gliedtest
 
@@ -107,11 +107,11 @@ Für Frist- und Terminsbestimmungen in Gesetzen, gerichtlichen Verfügungen und 
 gelten die Auslegungsvorschriften der §§ 187 bis 193 BGB (§ 186 BGB). Danach wird der Tag, in den
 ein fristauslösendes Ereignis fällt, nicht mitgerechnet; beginnt die Frist mit dem Beginn eines
 Tages, zählt dieser Tag mit (§ 187 Abs. 1 und 2 BGB). Eine nach Tagen bestimmte Frist endet mit
-Ablauf des letzten Tages (§ 188 Abs. 1 BGB). Fällt der letzte Tag einer Frist, in der eine
-Erklärung abzugeben oder eine Leistung zu bewirken ist, auf einen Sonntag, einen staatlich
-anerkannten allgemeinen Feiertag am Erklärungs- oder Leistungsort oder einen Sonnabend, tritt der
-nächste Werktag an seine Stelle (§ 193 BGB). Eine Erklärung unter Abwesenden wird in dem
-Zeitpunkt wirksam, in dem sie zugeht (§ 130 Abs. 1 Satz 1 BGB).
+Ablauf des letzten Tages (§ 188 Abs. 1 BGB). Fällt der für eine Willenserklärung oder Leistung
+bestimmte Tag oder der letzte Tag einer Frist dafür auf einen Sonntag, einen am Erklärungs- oder
+Leistungsort staatlich anerkannten allgemeinen Feiertag oder einen Sonnabend, tritt der nächste
+Werktag an seine Stelle (§ 193 BGB). Eine Willenserklärung, die einem anderen gegenüber abzugeben ist,
+wird, wenn sie in dessen Abwesenheit abgegeben wird, in dem Zeitpunkt wirksam, in dem sie ihm zugeht (§ 130 Abs. 1 Satz 1 BGB).
 
 Daraus folgt für die Prüfung: Nennt der Text Anfangsereignis und Dauer, ist die Berechnung keine
 Lesartfrage. Ein Befund liegt nur dort, wo der Wortlaut offenlässt, was diese Vorschriften

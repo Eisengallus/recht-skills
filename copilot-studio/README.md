@@ -34,6 +34,14 @@ installieren noch ausführen.
 Die Skills bestehen aus Text und laufen unter jedem Modell, das Copilot Studio anbietet. Welche Modelle zur
 Wahl stehen, legt die Administration Ihres Mandanten fest.
 
+Wählen Sie im Reiter **Build** (Erstellen) in der Liste **Model** ein bestimmtes Modell statt **Auto**. Bei
+**Auto** wählt Copilot Studio das Modell selbst und kann es später wechseln; Ergebnisse sind dann schlechter
+vergleichbar.
+
+Claude-Modelle sind für Mandanten in der EU, der EFTA und dem Vereinigten Königreich ab Werk ausgeschaltet. Klären
+Sie vor der Freigabe mit Ihrer Administration, wo die Daten verarbeitet werden
+([Microsoft Learn](https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor)).
+
 ## Einrichten
 
 Copilot Studio zeigt die Oberfläche je nach Spracheinstellung englisch oder deutsch. Die Schritte nennen die
@@ -45,10 +53,24 @@ englische Bezeichnung und in Klammern die deutsche; „Skills“ heißen in der 
 Legen Sie in [Copilot Studio](https://copilotstudio.microsoft.com) einen neuen Agenten an und wählen Sie den
 **Microsoft Copilot harness**, nicht den Standard-Harness. Ein späterer Wechsel ist nicht vorgesehen.
 
+Erledigen Sie zwei Dinge, **bevor Sie zum ersten Mal speichern**:
+
+- **Name:** Tragen Sie ihn oben anstelle von „Unbenannter Agent“ ein. Aus ihm entsteht ein interner Name, der danach
+  feststeht.
+- **Hauptsprache:** **…** oben rechts → **Settings** (Einstellungen) → **Agent details** (Agentdetails) → **Primary
+  language** auf Deutsch stellen. Nach dem ersten Speichern lässt sie sich nicht mehr ändern
+  ([Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/settings-overview#agent-details)).
+
+Geben Sie dem Agenten auch eine **Beschreibung**. Ohne Name, Beschreibung und Anweisungen lässt er sich nicht
+veröffentlichen.
+
 ### 2. Anweisung hochladen
 
-Reiter **Build** (Erstellen) → **Instructions** (Anweisungen) → **Upload instructions** →
-[`agent-anweisung.md`](agent-anweisung.md).
+Reiter **Build** (Erstellen) → **Instructions** (Anweisungen) → **Upload** →
+[`agent-anweisung.md`](agent-anweisung.md) → **Add instructions** → **Save** (Speichern).
+
+Die Anweisung regelt auch die Darstellung: Befunde stehen untereinander statt in breiten Tabellen, damit sie im
+Chatfenster und auf dem Telefon lesbar bleiben.
 
 > **Achtung: Das Hochladen überschreibt die vorhandene Agentenanweisung vollständig.** Eigene Ergänzungen
 > gehören in eine eigene Kopie der Datei, die Sie dann hochladen. Was Sie nur im Studio ergänzen, geht beim
@@ -58,27 +80,73 @@ Fehlt die Schaltfläche, kopieren Sie den Text der Datei in das Feld **Instructi
 
 ### 3. Die acht Skills hochladen
 
-Je ZIP-Datei einmal, ohne sie zu entpacken: Reiter **Build** (Erstellen) → **Skills** → **Add skill** →
-**Upload a skill**. Prüfen Sie danach, ob alle acht Skills in der Liste stehen.
+Je ZIP-Datei einmal, ohne sie zu entpacken: Reiter **Build** (Erstellen) → **+** neben **Skills** (Qualifikationen) →
+**Upload a skill** (Skill hochladen). Prüfen Sie danach, ob alle acht Skills in der Liste stehen.
+
+> **Nicht unter „Wissen“ hochladen.** Auch der Bereich **Knowledge** (Wissen) hat ein Hochladefeld. Dort behandelt
+> Copilot Studio die Dateien nur als Nachschlagematerial und kann Anweisungen darin kürzen oder blockieren.
 
 ### 4. Memory ausschalten
 
-Lassen Sie **Memory** ausgeschaltet. Eingeschaltet speichert der Agent je Nutzer Inhalte aus früheren
+Schalten Sie **Memory** (Speicher) aus, falls es eingeschaltet ist. Eingeschaltet speichert der Agent je Nutzer Inhalte aus früheren
 Gesprächen in einem von Microsoft verwalteten Speicher. Ausschalten löscht Gespeichertes nicht sofort;
 gelöscht wird es nach 28 Tagen ohne Nutzung
 ([Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-manage-privacy)).
 Jeder Text soll für sich geprüft werden.
 
-### Sonst nichts hinzufügen
+### 5. Work IQ und Websuche entfernen
 
-Lassen Sie **Knowledge** und **Tools** leer und schalten Sie Websuche und allgemeines Wissen ab, soweit die
-Oberfläche das anbietet. Der geprüfte Text kann Sätze enthalten, die sich an den Agenten richten. Jede
-zusätzliche Quelle gibt ihm einen Weg, solchen Sätzen zu folgen oder Inhalte nach außen zu geben.
+Beides ist bei neuen Agenten ab Werk eingeschaltet. Sie finden es im Reiter **Build** (Erstellen) in der rechten Leiste.
 
-### 5. Veröffentlichen
+- **Work IQ** gibt dem Agenten Zugriff auf Daten aus Microsoft 365, etwa Outlook, Teams und SharePoint, auch
+  schreibend. Klicken Sie unter **Tools** (Werkzeuge) auf das **×** neben **Work IQ** und bestätigen Sie mit **Remove**
+  ([Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/tools-manage#remove-a-tool-from-your-agent)).
+- **Websuche:** Klicken Sie unter **Knowledge** (Wissen) auf das **×** neben **Search all websites** (Alle Websites
+  durchsuchen)
+  ([Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/knowledge-edit-source#turn-web-search-on-or-off)).
 
-Testen Sie den Agenten im Bereich **Preview** (Vorschau) und wählen Sie dann oben rechts **Publish**
-(Veröffentlichen). Erst damit steht der Agent den Nutzern zur Verfügung.
+Fügen Sie auch sonst nichts hinzu. Leer oder ausgeschaltet bleiben:
+
+- **Knowledge** (Wissen) und **Tools** (Werkzeuge),
+- **Connected agents** (Verbundene Agents),
+- **Computer use**,
+- **Triggers** (Auslöser) wie Outlook, SharePoint oder ein Zeitplan. Mit ihnen startet der Agent von selbst, liest
+  ungefragt fremde Texte und verbraucht Credits.
+
+Der geprüfte Text kann Sätze enthalten, die sich an den Agenten richten. Jede zusätzliche Quelle gibt ihm einen Weg,
+solchen Sätzen zu folgen oder Inhalte nach außen zu geben.
+
+### 6. Begrüßung und Beispielfragen einrichten (freiwillig)
+
+**…** oben rechts → **Settings** (Einstellungen) → **Greeting & prompts** (Begrüßung und Prompts). Ohne eigenen Text
+zeigt Copilot Studio eine allgemeine Begrüßung. Vorschlag für die Grußnachricht:
+
+```text
+Guten Tag. Ich prüfe, wie ein deutscher juristischer Text gemacht ist: Wortlaut, Schlüssigkeit, Überzeugungskraft, Methode, Beweisführung, Anspruchsaufbau, AGB-Klauseln und Belege. Fügen Sie den Text ein und sagen Sie, was geprüft werden soll. Ich leiste keine Rechtsberatung; jede Ausgabe ist von einer rechtskundigen Person zu prüfen.
+```
+
+Vorschläge für **Suggested prompts** (Vorgeschlagene Prompts):
+
+| Titel | Nachricht |
+|---|---|
+| Klausel auf Eindeutigkeit prüfen | Prüfe, ob der Wortlaut dieser Klausel mehrere Lesarten zulässt. Hier ist der Text: |
+| Schlüssigkeit prüfen | Prüfe, ob das Ergebnis in diesem Text aus seinen Gründen folgt. Hier ist der Text: |
+| Schriftsatz einem Stresstest unterziehen | Prüfe, ob dieser Schriftsatz überzeugt und der stärksten Gegenposition standhält. Hier ist der Text: |
+| Auslegung prüfen | Prüfe, ob die Auslegung in diesem Text methodisch trägt. Hier ist der Text: |
+| Beweisführung prüfen | Prüfe die Beweisführung und die Beweislast in diesem Text. Hier ist der Text: |
+| Gutachten auf Vollständigkeit prüfen | Prüfe, ob in diesem Gutachten Anspruchsgrundlagen fehlen und die Reihenfolge stimmt. Hier ist der Text: |
+| AGB-Klauseln abgleichen | Gleiche diese AGB-Klauseln mit den bereits entschiedenen Klauseln ab. Hier ist der Text: |
+| Belege prüfen | Prüfe, ob die Nachweise in diesem Text vollständig angegeben sind. Hier ist der Text: |
+
+### 7. Testen und veröffentlichen
+
+1. Prüfen Sie in den Einstellungen unter **Safety & access** (Sicherheit und Zugriff), dass sich Nutzer mit ihrem
+   Microsoft-Konto anmelden müssen. Mit **No authentication** kann jeder den Agenten ohne Anmeldung nutzen.
+2. Testen Sie den Agenten im Reiter **Preview** (Vorschau).
+3. Wählen Sie oben rechts **Review** (Überprüfen). Dort steht, was das Veröffentlichen verhindert oder beachtet
+   werden sollte.
+4. Wählen Sie **Publish** (Veröffentlichen) und legen Sie im Dialog fest, wo der Agent erscheint, etwa in Microsoft
+   Copilot oder Teams. Erst mit dem Veröffentlichen steht er den Nutzern zur Verfügung.
 
 ## Benutzen
 
@@ -91,6 +159,12 @@ Bedarf den Modus, etwa „Prüfe die Beweisführung, Modus Last“. Testen Sie z
   greift. Ergebnisse können deshalb von denen in Claude Code, Cursor oder Codex abweichen.
 - **Skill fehlt nach dem Hochladen:** Erscheint ein Skill nicht in der Liste, melden Sie das bitte als
   [Issue](https://github.com/Eisengallus/recht-skills/issues).
+- **Darstellung:** Läuft ein Bericht trotzdem weit nach rechts, schreiben Sie in die Anfrage „Gib den Bericht ohne
+  Tabelle und ohne Codeblock aus“.
+- **Gespeicherte Dateien:** Copilot Studio speichert angehängte und vom Agenten erzeugte Dateien mit dem Gespräch und
+  löscht sie 28 Tage nach der letzten Aktivität darin
+  ([Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/attachments-overview)).
+  Klären Sie das, bevor Sie Mandatsdaten eingeben.
 - **Lange Anhänge:** Prüfen Sie, ob der Agent einen langen Schriftsatz ganz gelesen hat, etwa mit einer Frage
   nach dem letzten Abschnitt.
 

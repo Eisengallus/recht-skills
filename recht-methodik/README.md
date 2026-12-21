@@ -49,7 +49,7 @@ Tatbestandsmerkmale, Konkurrenzen) gibt der Skill an `recht-anspruch` ab.
 | Modus | Kommando | Gegenstand |
 | --- | --- | --- |
 | Auslegung | `/recht-methodik:auslegung` | Wortlaut, Systematik, Historie und Telos, Kanon für Kanon; Wortlautgrenze, Kollisionsregeln, Gewichtung bei Widerstreit; Maßstabsbildung bei normativen Tatbestandsmerkmalen |
-| Analogie | `/recht-methodik:analogie` | Lücke, Planwidrigkeit, vergleichbare Interessenlage, Analogieverbote (Art. 103 Abs. 2 GG, belastende Analogie im Eingriffsrecht); Umkehrschluss, Erst-recht-Schluss, teleologische Reduktion und Extension |
+| Analogie | `/recht-methodik:analogie` | Lücke, Planwidrigkeit, vergleichbare Interessenlage, Analogieverbote und -grenzen (Art. 103 Abs. 2 GG, Art. 104 Abs. 1 Satz 1 GG, Gesetzesvorbehalt); Umkehrschluss, Erst-recht-Schluss, teleologische Reduktion und Extension |
 | Relation | `/recht-methodik:relation` | Kläger-, Beklagten- und Beweisstation; Zulässigkeit vor Begründetheit; Stellung der Anspruchsprüfung im Relationsaufbau (der Aufbau des Anspruchs selbst gehört zu `recht-anspruch`), Hilfsgutachten |
 | Stil | `/recht-methodik:stil` | Gutachten- und Urteilsstil: Obersatz, Definition, Subsumtion, Ergebnis; Stilwahl nach Problemtiefe; Umstellung in den Zielstil |
 
@@ -177,6 +177,8 @@ Alle Beispiele sind **frei erfunden**. Personen, Firmen und Vorgänge existieren
 Jede Fassung wird an frei erfundenen Prüffällen gemessen: an fehlerhaften Texten, in denen der Skill den Fehler
 finden soll, und an fehlerfreien, an denen er nichts beanstanden darf. Eine Änderung wird nur übernommen, wenn sie
 auf keiner der beiden Seiten schlechter abschneidet.
+Berichtigungen sachlicher Fehler sind davon ausgenommen: Sie werden sofort ausgeliefert und im nächsten
+Prüfzyklus nachgemessen.
 
 ## Rechtlicher Rahmen
 

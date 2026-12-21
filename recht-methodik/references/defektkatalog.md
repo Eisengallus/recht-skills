@@ -14,7 +14,7 @@ Alle Beispiele sind fiktiv.
 | **W.wortsinn_nicht_bestimmt** | teleologisch argumentiert, ohne den möglichen Wortsinn zu bestimmen | die Weiche Auslegung/Rechtsfortbildung bleibt ungestellt | Wortsinn zuerst bestimmen |
 | **W.masstab_fehlt** | unter ein normatives Merkmal wird subsumiert, ohne den Maßstab zu nennen | der Wertungsakt bleibt unbegründet | den Maßstab aussprechen — `tatbestandsmerkmale.md` |
 | **W.masstab_nur_behauptet** | Maßstab genannt, aber keine Tatsache dazwischen | die Formel trägt das Ergebnis nicht | eine Tatsache des Falls unter den Maßstab stellen |
-| **W.legaldefinition_uebergangen** | Begriff frei ausgelegt, obwohl das Gesetz ihn definiert | jede abweichende Lesart ist bereits Rechtsfortbildung | Legaldefinition voranstellen |
+| **W.legaldefinition_uebergangen** | Begriff frei ausgelegt, obwohl das Gesetz ihn definiert | eine abweichende Lesart bedarf der Begründung, warum die Definition hier nicht gemeint ist | Legaldefinition voranstellen |
 | **W.fachsinn_verfehlt** | Terminus umgangssprachlich gelesen | der Tatbestand verschiebt sich | Fachsprachgebrauch prüfen |
 | **W.eindeutigkeit_behauptet** | „der Wortlaut ist eindeutig" ohne Prüfung | Behauptung statt Argument | zugelassene Lesarten durchgehen |
 | **W.wortlautgrenze_nicht_benannt** | das Ergebnis liegt erkennbar am Rand des Wortsinns, die Grenze wird nicht angesprochen | Auslegung und Fortbildung bleiben ununterscheidbar | Wortlautgrenze benennen, ggf. Weiche → A |
@@ -83,7 +83,7 @@ Alle Beispiele sind fiktiv.
 | **A.unterschiede_uebergangen** | nur Gemeinsamkeiten aufgezählt | Gegenprobe fehlt | Unterschiede als unerheblich ausweisen |
 | **A.statt_umkehrschluss** | beredtes Schweigen als Lücke gedeutet | Ergebnis kehrt sich um | Materialien und Parallelnormen auswerten |
 | **A.umkehrschluss_vorschnell** | jede Nichtregelung als bewusst gedeutet | Analogie zu Unrecht verworfen | Planwidrigkeit ernsthaft prüfen |
-| **A.verbot_uebergangen** | belastende Analogie im Straf- oder Eingriffsrecht | unzulässig, im Strafrecht verfassungswidrig | Verbot prüfen |
+| **A.verbot_uebergangen** | belastende Analogie bei Strafe, Ordnungswidrigkeit, Freiheitsentziehung oder in einer ungeregelten Materie | unzulässig; bei Strafe verfassungswidrig | Verbot prüfen |
 | **A.erst_recht_ohne_stufung** | „erst recht" als Verstärkungsfloskel | kein Argument | Stufenverhältnis auf der maßgeblichen Achse zeigen |
 | **A.rechtsanalogie_aus_einer_norm** | „allgemeiner Rechtsgedanke" aus einer Vorschrift | trägt nicht | weitere Normen heranziehen oder Gesetzesanalogie nennen |
 

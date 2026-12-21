@@ -6,10 +6,10 @@ Lies die `SKILL.md` des Skills `recht-beweis` sowie die Referenz `references/ver
 
 Bearbeite die Anfrage des Benutzers im Modus „Vermutung und Anschein“:
 
-1. Bestimme die **Gestalt** der Regel, bevor du irgendeinen Maßstab anlegst: gesetzliche Vermutung, tatsächliche Vermutung, Fiktion oder Anscheinsbeweis. Jede hat einen eigenen Gegenmaßstab; wer den Maßstab vor der Gestalt bestimmt, hat geraten.
+1. Bestimme die **Gestalt** der Regel, bevor du irgendeinen Maßstab anlegst: gesetzliche Vermutung (widerleglich oder unwiderleglich), tatsächliche Vermutung, Fiktion oder Anscheinsbeweis. Von ihr hängt der Gegenmaßstab ab; wer den Maßstab vor der Gestalt bestimmt, hat geraten.
 2. Prüfe bei der **gesetzlichen Vermutung**, ob die Vermutungsbasis festgestellt oder ihrerseits nur vermutet wird, und ob als Gegenmaßstab der **Beweis des Gegenteils** (§ 292 ZPO) verlangt wird — nicht der bloße Gegenbeweis.
 3. Prüfe bei der **tatsächlichen Vermutung**, ob umgekehrt der Gegenbeweis genügt. Sie ist eine Beweiswürdigungsregel und kehrt die Last nicht um.
-4. Prüfe bei der **Fiktion**, ob der Text sie widerleglich behandelt. Eine Fiktion ist dem Gegenbeweis nicht zugänglich; das unterscheidet sie von der Vermutung.
+4. Prüfe bei der **Fiktion**, ob der Text sie widerleglich behandelt. Eine Fiktion ist dem Gegenbeweis nicht zugänglich; das unterscheidet sie von der widerleglichen Vermutung.
 5. Prüfe beim **Anscheinsbeweis**, ob der **Erfahrungssatz benannt** ist. „Typisch" mit „geschieht in aller Regel so" zu begründen, ist ein Zirkel — der Satz muss ausformuliert werden.
 6. Prüfe die **Erschütterung**: Sie verlangt die ernsthafte Möglichkeit eines atypischen Verlaufs, deren tragende Tatsachen unstreitig oder bewiesen sein müssen. Bloßer Vortrag genügt nicht. Und Erschütterung ist **nicht** Widerlegung — wer beides gleichsetzt, verlangt zu viel oder zu wenig.
 

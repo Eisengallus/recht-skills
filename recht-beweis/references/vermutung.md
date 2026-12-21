@@ -89,8 +89,8 @@ Anscheinsbeweis (`anschein.md` §2.4).
 Ein zweiter, davon zu unterscheidender Defekt: Die widerlegliche gesetzliche Vermutung
 kehrt die Beweislast um — sie macht die vermutete Tatsache nicht **unwiderleglich fest**.
 Der Beweis des Gegenteils bleibt möglich, solange die Vorschrift die Vermutung nicht
-ausdrücklich für unwiderleglich erklärt (dann liegt keine Vermutung im hier behandelten
-Sinne mehr vor, sondern eine Fiktion, § 1).
+ausdrücklich für unwiderleglich erklärt (dann liegt eine unwiderlegliche Vermutung
+vor, § 1).
 
 **Wie er aussieht:** „Es besteht eine Vermutung für die Richtigkeit der Urkunde; der
 Inhalt steht damit fest." Oder, in der Variante über die Zeit: „Da die Vermutung nicht

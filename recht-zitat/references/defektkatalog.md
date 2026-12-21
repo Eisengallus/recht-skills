@@ -50,8 +50,9 @@ Verfahren; Gericht und Datum bestimmen eine Menge von Entscheidungen, nicht eine
 dabeistehen, oder wenn dieselbe Entscheidung vorher im Text vollständig zitiert ist und der
 Nachweis erkennbar auf sie zurückführt.
 
-**Beleg.** Aktenzeichen oder amtliche Sammlung als Bestandteil: BVerwG, Zitierrichtlinie II.2.
-Studienhinweise nennen Datum und Aktenzeichen neben einer Sammlungsfundstelle „(noch) nicht
+**Beleg.** Aktenzeichen oder amtliche Sammlung als Bestandteil: Universität zu Köln, Coelln
+(Gericht, Datum und Aktenzeichen nur, wenn weder Sammlung noch Zeitschrift dabeistehen); das
+BVerwG verlangt sie zusammen (Zitierrichtlinie II.2 a). Studienhinweise nennen Datum und Aktenzeichen neben einer Sammlungsfundstelle „(noch) nicht
 zwingend" (Universität zu Köln, Kreß) — deshalb genügt die Fundstelle mit Seite.
 
 ### F.datum_fehlt — Aktenzeichen, das mehrere Entscheidungen trägt, ohne Datum
@@ -117,7 +118,7 @@ Ein Leitsatz, der als Leitsatz zitiert wird („Leitsatz b"), ist mit dieser Ang
 
 **Beleg.** Bezieht man sich auf einen bestimmten Satz, ist neben der Anfangsseite die Seite
 des Satzes anzugeben; nur wer eine Quelle insgesamt in Bezug nimmt, nennt allein die
-Anfangsseite (Universität zu Köln, Kreß II.1; ebenso Schulze II.5, Coelln 4 c; BVerwG,
+Anfangsseite (Universität zu Köln, Kreß II.1; BVerwG,
 Zitierrichtlinie II.1 c: Randnummer am Ende der Fundstelle). Dass der Leitsatz mit seiner
 Bezeichnung genügt: Praxis.
 

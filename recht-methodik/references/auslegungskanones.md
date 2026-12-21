@@ -65,7 +65,9 @@ Rechtsfortbildung.
 
 Reihenfolge der Bestimmung:
 
-1. **Legaldefinition** — definiert das Gesetz den Begriff selbst, geht das allem vor.
+1. **Legaldefinition** — definiert das Gesetz den Begriff selbst, ist das der Ausgangspunkt für den Begriff
+   im selben Gesetz, solange nichts auf einen abweichenden Sinn hindeutet; einen Vorrang vor Systematik,
+   Materialien und Zweck hat sie nicht (BGH III ZR 195/17 Rn. 38; VIII ZR 91/20 Rn. 35 bis 37).
 2. **Juristischer Fachsprachgebrauch** — verwendet das Gesetz den Begriff als Terminus, gilt der
    Fachsinn, nicht der Alltagssinn.
 3. **Allgemeiner Sprachgebrauch** — sonst.
@@ -78,8 +80,8 @@ Reihenfolge der Bestimmung:
   noch vom Wortlaut getragen wird. → Zuerst den möglichen Wortsinn bestimmen.
 - **Alltagssinn statt Fachsinn.** Ein Terminus wird umgangssprachlich gelesen, obwohl das Gesetz ihn
   fachsprachlich verwendet.
-- **Legaldefinition übergangen.** Definiert das Gesetz den Begriff, ist jede abweichende
-  „Auslegung nach dem Zweck" bereits Rechtsfortbildung.
+- **Legaldefinition übergangen.** Definiert das Gesetz den Begriff, bedarf eine abweichende
+  „Auslegung nach dem Zweck" der Begründung, warum die Definition hier nicht gemeint ist.
 - **Wortlaut für eindeutig erklärt, ohne ihn zu prüfen.** „Der Wortlaut ist eindeutig" ist eine
   Behauptung, kein Argument, solange die zugelassenen Lesarten nicht durchgegangen sind.
 

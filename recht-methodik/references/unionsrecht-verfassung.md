@@ -89,7 +89,10 @@ Ergibt der Ausschnitt keines von beidem, gilt die Ausschnittsprobe: kein Befund.
 - **Anwendungsbereich nicht geprüft** — richtlinienkonform ausgelegt, ohne zu zeigen, dass die
   Vorschrift unionsrechtlich determiniert ist.
 - **Richtlinie als Norm behandelt** — unmittelbare Anwendung zwischen Privaten unterstellt.
-- ***contra legem*** — der eindeutige nationale Wortlaut wird überschrieben.
+- ***contra legem*** — die richtlinienkonforme Auslegung geht über das hinaus, was nach nationalen Methoden
+  zulässig ist; der Wortlaut allein zieht die Grenze nicht: Ist das Gesetz planwidrig unvollständig, wird es
+  richtlinienkonform fortgebildet, etwa durch teleologische Reduktion (BGH VIII ZR 200/05 Rn. 21, 22;
+  VIII ZR 70/08 Rn. 30, 31).
 - **Vorlagefrage übergangen** — bei letztinstanzlicher Entscheidung nicht angesprochen.
 
 ---

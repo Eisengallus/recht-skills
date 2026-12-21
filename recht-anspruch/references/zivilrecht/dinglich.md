@@ -31,7 +31,7 @@ Die §§ 987 ff. BGB regeln Nutzungen, Schäden und Verwendungen in der Vindikat
 | Schadensersatz | grundsätzlich keiner (§ 993 Abs. 1 Halbsatz 2 BGB) | §§ 989, 990 BGB | § 992 BGB — Deliktsrecht eröffnet |
 | Verwendungen | notwendige: § 994 BGB; nützliche: § 996 BGB | eingeschränkt (§ 994 Abs. 2 BGB) | eingeschränkt |
 
-Zum **Verwendungsbegriff**: Der Bundesgerichtshof hat den engen Begriff aufgegeben —
+Zum **Verwendungsbegriff**: Der Bundesgerichtshof hat den engen Begriff teilweise aufgegeben —
 Verwendungen sind auch Vermögensaufwendungen, die die Sache grundlegend verändern; Maßstab
 ist die objektive Verkehrswerterhöhung, begrenzt auf die tatsächlichen Aufwendungen
 (BGH, Urteil vom 14.03.2025 – V ZR 153/23; zuvor anders BGHZ 41, 157).
@@ -76,7 +76,8 @@ verschuldensunabhängiger Ausgleich für eine Einwirkung, die der Betroffene **d
 und deshalb nicht nach § 1004 BGB abwehren kann. Genau darin liegt seine Funktion: Wo die
 Duldungspflicht den Abwehranspruch nimmt, tritt der Geldausgleich an seine Stelle.
 
-**Voraussetzungen:** eine von einem anderen Grundstück ausgehende Einwirkung; eine
+**Voraussetzungen:** eine von einem anderen Grundstück ausgehende Einwirkung, für die der
+Anspruchsgegner als Störer verantwortlich ist (wie bei § 1004 Abs. 1 BGB; BGH V ZR 26/05); eine
 Duldungspflicht des Betroffenen (faktisch oder rechtlich — die Rechtsprechung wendet die
 Vorschrift analog auch dort an, wo die Abwehr aus tatsächlichen Gründen unmöglich war);
 eine **wesentliche** Beeinträchtigung der ortsüblichen Benutzung; ein daraus folgender
