@@ -68,28 +68,38 @@ der Erbschaft stammt.
 Die Haftung des Erbschaftsbesitzers folgt den §§ 2021 ff. BGB, die auf das EBV verweisen; die
 Abstufung nach Gut- und Bösgläubigkeit gilt entsprechend.
 
-## 6 Der nachbarrechtliche Ausgleichsanspruch (§ 906 Abs. 2 Satz 2 BGB analog)
+## 6 Der nachbarrechtliche Ausgleichsanspruch (§ 906 Abs. 2 Satz 2 BGB, unmittelbar und entsprechend)
 
 Er steht **quer zu den fünf Anspruchsgruppen** und wird deshalb regelmäßig übersehen: kein
 vertraglicher, kein deliktischer und kein bereicherungsrechtlicher Anspruch, sondern ein
 verschuldensunabhängiger Ausgleich für eine Einwirkung, die der Betroffene **dulden muss**
-und deshalb nicht nach § 1004 BGB abwehren kann. Genau darin liegt seine Funktion: Wo die
+und deshalb nicht nach § 1004 BGB abwehren kann (oder aus faktischen Gründen nicht abwehren konnte). Genau darin liegt seine Funktion: Wo die
 Duldungspflicht den Abwehranspruch nimmt, tritt der Geldausgleich an seine Stelle.
 
-**Voraussetzungen:** eine von einem anderen Grundstück ausgehende Einwirkung, für die der
-Anspruchsgegner als Störer verantwortlich ist (wie bei § 1004 Abs. 1 BGB; BGH V ZR 26/05); eine
-Duldungspflicht des Betroffenen (faktisch oder rechtlich — die Rechtsprechung wendet die
-Vorschrift analog auch dort an, wo die Abwehr aus tatsächlichen Gründen unmöglich war);
-eine **wesentliche** Beeinträchtigung der ortsüblichen Benutzung; ein daraus folgender
-Nachteil, der das zumutbare Maß übersteigt.
+**Zwei Formen, ein Anspruch.** *Unmittelbar* nach § 906 Abs. 2 Satz 2 BGB, wenn der Betroffene
+die Einwirkung nach Satz 1 dulden muss: Eine wesentliche Beeinträchtigung wird durch eine
+ortsübliche Benutzung des anderen Grundstücks herbeigeführt und kann nicht durch Maßnahmen
+verhindert werden, die Benutzern dieser Art wirtschaftlich zumutbar sind. *Entsprechend*, wenn
+ein an sich gegebener Unterlassungsanspruch aus besonderen, meist faktischen Gründen nicht
+geltend gemacht werden konnte (BGH V ZR 26/05 Rn. 4); diese Form setzt keine Duldungspflicht
+nach Satz 1 voraus.
 
-**Rechtsfolge:** angemessener Ausgleich in Geld, nicht Schadensersatz — die Höhe folgt den
-Grundsätzen der Enteignungsentschädigung, nicht § 249 BGB. Ein Mitverschulden ist nach
-§ 254 BGB entsprechend zu berücksichtigen.
+**Voraussetzungen (beide Formen):** eine von einem anderen Grundstück ausgehende Einwirkung,
+für die der Anspruchsgegner als Benutzer dieses Grundstücks verantwortlich ist — bei der
+entsprechenden Form als Störer wie bei § 1004 Abs. 1 BGB (BGH V ZR 26/05); eine Beeinträchtigung
+der ortsüblichen Benutzung des Grundstücks oder seines Ertrags, die das zumutbare Maß übersteigt.
+
+**Rechtsfolge:** angemessener Ausgleich in Geld, kein Schadensersatzanspruch — die Höhe folgt den
+Grundsätzen der Enteignungsentschädigung, nicht § 249 BGB. Bei einer Substanzschädigung kann der
+Ausgleich der Höhe nach den vollen Schadensersatz erreichen (BGH V ZR 55/15 Rn. 24) und auch Folgen
+der gestörten Nutzung umfassen, etwa eine Ertragseinbuße; er kann aber auch dahinter zurückbleiben
+(BGH V ZR 37/02, unter III.2). § 254 BGB gilt entsprechend, auch bei bloßer Mitverursachung ohne
+Verschulden (BGH V ZR 291/00, unter II.1).
 
 **Abgrenzung:** Gegen den Störer, dessen Einwirkung nicht zu dulden ist, greift § 1004 BGB;
 gegen den schuldhaft handelnden Störer § 823 BGB. Der Ausgleichsanspruch ist gerade der
-Fall dazwischen — er setzt voraus, dass die Abwehr ausscheidet.
+Fall dazwischen — er setzt voraus, dass die Abwehr rechtlich ausscheidet oder faktisch nicht
+möglich war.
 
 `[prüfen: Rechtsprechung]` Die analoge Anwendung auf Fälle faktischer Duldung ist
 Richterrecht; Reichweite und Grenzen sind der aktuellen Rechtsprechung zu entnehmen.
@@ -116,4 +126,4 @@ solange es besteht.
 2. Vertragslage als Vorfrage des § 986 BGB behandelt?
 3. EBV-Folgen nach Besitzerkategorie getrennt?
 4. Sperrwirkung und ihre Ausnahmen bedacht, wo Delikt/Bereicherung geprüft wird?
-5. Bei geduldeter Einwirkung vom Nachbargrundstück: § 906 Abs. 2 Satz 2 BGB analog geprüft — der Anspruch, den keine der fünf Gruppen führt?
+5. Bei einer Einwirkung vom Nachbargrundstück, die geduldet werden muss oder aus faktischen Gründen nicht abgewehrt werden konnte: § 906 Abs. 2 Satz 2 BGB geprüft (unmittelbar bei Duldung nach Satz 1, sonst entsprechend) — der Anspruch, den keine der fünf Gruppen führt?

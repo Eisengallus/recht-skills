@@ -83,7 +83,7 @@ Alle Beispiele sind fiktiv.
 | **A.unterschiede_uebergangen** | nur Gemeinsamkeiten aufgezählt | Gegenprobe fehlt | Unterschiede als unerheblich ausweisen |
 | **A.statt_umkehrschluss** | beredtes Schweigen als Lücke gedeutet | Ergebnis kehrt sich um | Materialien und Parallelnormen auswerten |
 | **A.umkehrschluss_vorschnell** | jede Nichtregelung als bewusst gedeutet | Analogie zu Unrecht verworfen | Planwidrigkeit ernsthaft prüfen |
-| **A.verbot_uebergangen** | belastende Analogie bei Strafe, Ordnungswidrigkeit, Freiheitsentziehung oder in einer ungeregelten Materie | unzulässig; bei Strafe verfassungswidrig | Verbot prüfen |
+| **A.verbot_uebergangen** | belastende Analogie bei Strafe, Ordnungswidrigkeit, grundsätzlich auch bei Disziplinarstrafen, Freiheitsentziehung oder in einer ungeregelten Materie | unzulässig; bei Strafe verfassungswidrig | Verbot prüfen |
 | **A.erst_recht_ohne_stufung** | „erst recht" als Verstärkungsfloskel | kein Argument | Stufenverhältnis auf der maßgeblichen Achse zeigen |
 | **A.rechtsanalogie_aus_einer_norm** | „allgemeiner Rechtsgedanke" aus einer Vorschrift | trägt nicht | weitere Normen heranziehen oder Gesetzesanalogie nennen |
 

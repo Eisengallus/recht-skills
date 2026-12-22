@@ -40,7 +40,7 @@ abarbeitet, findet sie nie — er sucht auf fünf Linien, und sie liegen auf kei
 
 | Anspruch | warum keine der fünf Stufen |
 |---|---|
-| nachbarrechtlicher Ausgleich (§ 906 Abs. 2 Satz 2 BGB analog) | verschuldensunabhängig; greift gerade dort, wo die Duldungspflicht den Abwehranspruch nimmt — nicht dinglich (keine Abwehr), nicht deliktisch (kein Verschulden), nicht bereicherungsrechtlich (keine Vermögensverschiebung) |
+| nachbarrechtlicher Ausgleich (§ 906 Abs. 2 Satz 2 BGB, unmittelbar oder entsprechend) | verschuldensunabhängig; greift gerade dort, wo eine Duldungspflicht oder ein faktisches Hindernis den Abwehranspruch nimmt — nicht dinglich (keine Abwehr), nicht deliktisch (kein Verschulden), nicht bereicherungsrechtlich (keine Vermögensverschiebung) |
 | Direktanspruch gegen den Haftpflichtversicherer (§ 115 VVG) | der Geschädigte hat keinen Vertrag mit dem Versicherer, und der Versicherer hat nichts getan — ein gesetzlich angeordneter Anspruch gegen einen Dritten |
 | gesetzlicher Forderungsübergang (§ 86 VVG, § 116 SGB X, § 6 EFZG) | kein eigener Anspruchstyp, sondern eine Verschiebung auf der **Aktivseite**: Die Forderung wandert kraft Gesetzes, was jede Prüfung der Aktivlegitimation berührt |
 | Handelsvertreterausgleich (§ 89b HGB) | entsteht **mit der Beendigung** des Vertrags und gerade nicht aus seiner Verletzung — kein Sekundäranspruch, sondern ein gesetzlicher Ausgleich für den beim Unternehmer verbleibenden Kundenstamm; er wird übersehen, weil die Vertragsstufe mit dem Vertragsende als abgeschlossen gilt |
@@ -145,4 +145,4 @@ der Tabelle in § 4 übergeht.
 4. Wird eine Sperre aus § 4 übergangen — oder eine Sperre behauptet, die dort nicht steht
    und nicht belegt ist?
 5. Abweichung von der Reihenfolge **ohne** offene Vorfrage → kein Befund.
-6. Die Ansprüche geprüft, die quer zur Ordnung stehen (§ 906 Abs. 2 Satz 2 BGB analog, § 115 VVG) — und die Aktivlegitimation vor allem anderen (§ 86 VVG)?
+6. Die Ansprüche geprüft, die quer zur Ordnung stehen (§ 906 Abs. 2 Satz 2 BGB unmittelbar oder entsprechend, § 115 VVG) — und die Aktivlegitimation vor allem anderen (§ 86 VVG)?

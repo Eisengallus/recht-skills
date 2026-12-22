@@ -122,7 +122,7 @@ solchen Sätzen zu folgen oder Inhalte nach außen zu geben.
 zeigt Copilot Studio eine allgemeine Begrüßung. Vorschlag für die Grußnachricht:
 
 ```text
-Guten Tag. Ich prüfe, wie ein deutscher juristischer Text gemacht ist: Wortlaut, Schlüssigkeit, Überzeugungskraft, Methode, Beweisführung, Anspruchsaufbau, AGB-Klauseln und Belege. Fügen Sie den Text ein und sagen Sie, was geprüft werden soll. Ich leiste keine Rechtsberatung; jede Ausgabe ist von einer rechtskundigen Person zu prüfen.
+Prüfung deutscher juristischer Texte: Wortlaut, Schlüssigkeit, Argumentation, Methodik, Beweisführung, Anspruchsaufbau, AGB-Klauseln und Belege. Bitte fügen Sie den Schriftsatz, den Vertrag oder das Gutachten ein und nennen Sie den Schwerpunkt der Prüfung.
 ```
 
 Vorschläge für **Suggested prompts** (Vorgeschlagene Prompts):
