@@ -55,7 +55,7 @@ Geschäftsfähiger u. a.): `[prüfen: Rechtsprechung]`.
 |---|---|
 | Alternative nicht bestimmt („Anspruch aus § 812 BGB") | K.grundlagen_vermengt |
 | Bereicherung geprüft, bevor die Vertragslage (Rechtsgrund) geklärt ist | R.vorfrage_nachgelagert |
-| Nichtleistungskondiktion (Eingriffskondiktion) angekündigt, obwohl das Erlangte Gegenstand einer Leistung war — im Zweipersonenverhältnis (etwa: Rückabwicklung eines nichtigen Vertrags über § 812 Abs. 1 Satz 1 Alt. 1 statt Alt. 2 BGB) ebenso wie gegen den Dritten trotz vorrangiger Leistungsbeziehung | R.sperre_uebergangen |
+| Nichtleistungskondiktion (Eingriffskondiktion) angekündigt, obwohl das Erlangte Gegenstand einer Leistung war — im Zweipersonenverhältnis (etwa: Rückabwicklung eines nichtigen Vertrags über § 812 Abs. 1 Satz 1 Alt. 2 statt Alt. 1 BGB) ebenso wie gegen den Dritten trotz vorrangiger Leistungsbeziehung | R.sperre_uebergangen |
 | „Subsidiarität" der Leistungskondiktion gegenüber dem Vertrag behauptet | K.sperre_erfunden |
 | Entreicherung beim bösgläubigen Schuldner | V.stufe_uebersprungen |
 
