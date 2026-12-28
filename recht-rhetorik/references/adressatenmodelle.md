@@ -39,8 +39,8 @@ Die Modelle sind Ausgangspunkt, keine Vorgabe. Was der Gegenstand über den konk
 - Wer ein Schreiben erhält — Verteiler, Kopie, Weiterleitung —, gehört zur Adressierung. Die Mitversendung
   selbst kann Material gegen den Absender schaffen, auch wenn keine einzelne Stelle mangelhaft ist (AD-5).
 - Lesen Adressaten mit verschiedenem Vorwissen denselben Text, muss er so viel Zusammenhang geben, dass
-  auch der Leser folgen kann, der am weitesten entfernt ist (für das Schiedsverfahren mit Schiedsrichtern
-  verschiedener Rechtskreise: Landbrecht, Rechtssprachliche Kommunikation, 2023, § 7).
+  auch der Leser folgen kann, der am weitesten entfernt ist (Übertragung aus dem Schiedsverfahren mit
+  Schiedsrichtern verschiedener Rechtskreise: Landbrecht, Rechtssprachliche Kommunikation, 2023, § 7).
 - Was ein Text ungesagt lassen darf, hängt am Vorwissen seines Adressaten: Gegenüber einem Fachadressaten
   darf fehlen, was zu dessen Standardwissen gehört; was dem Leser fremd ist, braucht eine Erklärung (zum Gedanken der
   zumutbaren Begründungslücke Winko u. a., Praktiken des Plausibilisierens, 2024, Kap. 8.2). Dieselbe

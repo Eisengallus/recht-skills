@@ -10,9 +10,8 @@ ihn prüft, und der Stelle.
 ## 1 Die vier Status
 
 Ein Streit lässt sich auf vier Ebenen führen. Jede verlangt etwas anderes zu zeigen, und jede kostet
-etwas anderes. Die Ebenen stammen aus der antiken Statuslehre; dass die römischen Juristen so
-argumentierten, beschreibt Babusiaux in Wagner-Egelhaaf (Hg.), Rhetoriken des Rechts, 2023. Ein
-Prüfraster für Schriftsätze ist das dort nicht; hier dient es der Lageanalyse.
+etwas anderes. Die Ebenen stammen aus der antiken Statuslehre; hier dienen sie der Lageanalyse, nicht als
+Prüfraster für Schriftsätze.
 
 | Ebene | Frage | was die Linie zeigen muss | was sie typisch kostet |
 |---|---|---|---|

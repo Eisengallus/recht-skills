@@ -1,95 +1,135 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-dunkel.png">
+  <img src="assets/readme-hell.png" alt="„Die Kündigung vom 26. März ist daher berechtigt.“ Markiert ist das Wort daher, dazu die Notiz: Der Schluss trägt nicht. Der Vertrag verlangt eine Nachfrist. Belegt ist keine." width="100%">
+</picture>
+
 # Eisengallus · Prüfwerkzeuge für juristische Texte
 
-Acht Skills für agentische Systeme (Claude Code, Cursor, Codex, Microsoft 365 Copilot). Sie prüfen die **Machart**
-juristischer Texte nach deutschem Recht: Wortlaut, Schluss, Überzeugungskraft, Methode, Beweisführung,
-Anspruchsaufbau, Klauseln und Belegform. Sie decken keine Rechtsgebiete ab und sagen nicht, wie ein Fall
-ausgeht. Geprüft wird, ob ein Text seine eigenen Schritte offenlegt und ob sie tragen.
+**Finden Sie die Schwachstelle in Ihrem Schriftsatz, bevor die Gegenseite sie findet.** Acht Skills für Claude Code,
+Cursor, Codex und Microsoft Copilot Studio prüfen, ob ein juristischer Text nach deutschem Recht trägt: vom Wortlaut
+über die Beweisführung bis zum Beleg.
+
+[Beispiel](#so-sieht-das-aus) · [Die acht Skills](#welcher-skill-passt) · [Installation](#installation) ·
+[Copilot Studio](copilot-studio/) · [Vertraulichkeit](#vertraulichkeit) · [Grenzen](#rechtlicher-rahmen)
 
 > **Keine Rechtsberatung.** Die Skills sind Werkzeuge und erbringen keine Rechtsdienstleistung im Sinne des
-> Rechtsdienstleistungsgesetzes. Jede Ausgabe ist von einer rechtskundigen Person zu prüfen. Siehe
-> [Rechtlicher Rahmen](#rechtlicher-rahmen).
+> Rechtsdienstleistungsgesetzes. Jede Ausgabe ist von einer rechtskundigen Person zu prüfen.
 
-## Die acht Skills
+## So sieht das aus
 
-| Skill | Frage | Kommandos |
+Ein erfundener Vermerk, geprüft mit `/recht-logik:pruefen`:
+
+> „Nach § 9 Abs. 1 des Rahmenvertrags darf die Auftraggeberin kündigen, wenn der Auftragnehmer mit einer Lieferung
+> mehr als 14 Tage in Rückstand ist und eine gesetzte Nachfrist fruchtlos verstrichen ist. Die zum 3. März
+> geschuldete Lieferung traf erst am 25. März ein. Die Kündigung vom 26. März ist daher berechtigt.“
+
+Das liest sich schlüssig, ist es aber nicht. Der Befund, hier verkürzt:
+
+| Stelle | Was fehlt | Behebung |
 |---|---|---|
-| [`recht-grammatik`](recht-grammatik/) | Lässt der Wortlaut nur die gemeinte Lesart zu? | `:mehrdeutigkeit` `:zeichensetzung` `:norm` `:umformulieren` |
-| [`recht-logik`](recht-logik/) | Ergibt sich das Ergebnis zwingend aus den Voraussetzungen? | `:pruefen` `:klausel` `:vergleich` `:norm` `:korrektur` |
-| [`recht-rhetorik`](recht-rhetorik/) | Überzeugt der Text den, für den er geschrieben ist? | `:stresstest` `:status` `:gliederung` `:adressat` `:schriftsatz` |
-| [`recht-methodik`](recht-methodik/) | Ist der Weg von der Norm zum Ergebnis tragfähig? | `:auslegung` `:analogie` `:relation` `:stil` |
-| [`recht-beweis`](recht-beweis/) | Trägt der Weg von der Behauptung zur Feststellung? | `:verfahren` `:last` `:vermutung` `:mass` `:angebot` |
-| [`recht-anspruch`](recht-anspruch/) | Sind die Anspruchsgrundlagen vollständig und in tragfähiger Ordnung geprüft? | `:schema` `:aufbau` `:vollstaendigkeit` `:konkurrenz` |
-| [`recht-agb`](recht-agb/) | Gibt es zu dieser Klausel eine Entscheidung? | `:abgleich` `:extraktion` `:register` |
-| [`recht-zitat`](recht-zitat/) | Ist jeder Nachweis so angegeben, dass man ihn findet? | `:pruefen` `:liste` |
+| Satz 3: „… ▸daher berechtigt◂ …“ | Der Vertrag verlangt Rückstand **und** Nachfrist. Belegt ist nur der Rückstand. | Nachfrist belegen |
 
-Ein Kommando wird mit dem Namen des Skills aufgerufen, etwa `/recht-beweis:last`. Ohne Kommando genügt eine
-Anfrage in eigenen Worten („prüfe die Beweisführung“). Jeder Ordner hat eine eigene `README.md` mit den Modi,
-den Grenzen und Beispielen für den Aufruf.
+Der Bericht hält auch fest, was trägt, hier der Rückstand von mehr als 14 Tagen, und was sich nicht prüfen ließ.
+Findet der Skill nichts, sagt er das ausdrücklich.
 
-## Wie die Skills zusammenarbeiten
+## Welcher Skill passt?
 
-**Ein Befund, ein Eigentümer.** Jede Fehlerart gehört genau einem Skill. Findet ein Skill etwas, das in die
-Zuständigkeit eines anderen fällt, prüft er es nicht selbst. Er gibt es mit einem Verweis ab, etwa
-`[→ recht-logik]`, und sammelt es am Ende seines Berichts unter „Zur Übergabe“.
+| Ihre Frage | Skill | Zum Ausprobieren |
+|---|---|---|
+| Lässt sich dieser Satz auch anders lesen? | [`recht-grammatik`](recht-grammatik/) | `/recht-grammatik:mehrdeutigkeit` |
+| Folgt mein Ergebnis wirklich aus den Gründen? | [`recht-logik`](recht-logik/) | `/recht-logik:pruefen` |
+| Wo wird die Gegenseite angreifen? | [`recht-rhetorik`](recht-rhetorik/) | `/recht-rhetorik:stresstest` |
+| Trägt meine Auslegung oder Analogie? | [`recht-methodik`](recht-methodik/) | `/recht-methodik:auslegung` |
+| Wer muss was beweisen, und reicht mein Beweisangebot? | [`recht-beweis`](recht-beweis/) | `/recht-beweis:last` |
+| Habe ich eine Anspruchsgrundlage übersehen? | [`recht-anspruch`](recht-anspruch/) | `/recht-anspruch:vollstaendigkeit` |
+| Hat ein Gericht über eine solche Klausel schon entschieden? | [`recht-agb`](recht-agb/) | `/recht-agb:abgleich` |
+| Lässt sich jede Fundstelle auffinden? | [`recht-zitat`](recht-zitat/) | `/recht-zitat:pruefen` |
 
-Über einem Schriftsatz bietet sich diese Reihenfolge an:
+Sie müssen keine Kommandos lernen. Es genügt eine Anfrage in eigenen Worten: „Prüfe die Beweisführung in diesem
+Schriftsatz.“
+
+<details>
+<summary>Alle Kommandos</summary>
+
+| Skill | Kommandos |
+|---|---|
+| `recht-grammatik` | `:mehrdeutigkeit` `:zeichensetzung` `:norm` `:umformulieren` |
+| `recht-logik` | `:pruefen` `:klausel` `:vergleich` `:norm` `:korrektur` |
+| `recht-rhetorik` | `:stresstest` `:status` `:gliederung` `:adressat` `:schriftsatz` |
+| `recht-methodik` | `:auslegung` `:analogie` `:relation` `:stil` |
+| `recht-beweis` | `:verfahren` `:last` `:vermutung` `:mass` `:angebot` |
+| `recht-anspruch` | `:schema` `:aufbau` `:vollstaendigkeit` `:konkurrenz` |
+| `recht-agb` | `:abgleich` `:extraktion` `:register` |
+| `recht-zitat` | `:pruefen` `:liste` |
+
+</details>
+
+## Worauf Sie sich verlassen können
+
+- **Kein Fehler um des Fehlers willen.** Ein Befund muss mehrere Proben bestehen, bevor er gemeldet wird. „Nichts zu
+  beanstanden“ ist ein normales Ergebnis.
+- **Keine Paragrafen aus dem Gedächtnis.** Hängt ein Schritt von einer Vorschrift oder Entscheidung ab, die nicht
+  vorliegt, steht dort `[prüfen: Norm]` oder `[prüfen: Rechtsprechung]`. Die Skills sind angewiesen, keine Fundstelle
+  zu erfinden.
+- **Ein Befund, ein Skill.** Gehört ein Fund in die Zuständigkeit eines anderen Skills, gibt der Bericht ihn mit einem
+  Verweis ab, etwa `[→ recht-logik]`, statt ihn doppelt zu melden.
+- **An Prüffällen gemessen.** Die Skills werden an erfundenen Texten gemessen: an fehlerhaften, in denen sie den Fehler
+  finden sollen, und an fehlerfreien, an denen sie nichts beanstanden dürfen.
+
+## Installation
+
+Die Skills sind Textdateien: keine Programme, kein Server. Sie können einen einzelnen oder alle acht installieren.
+
+**Claude Code unter macOS und Linux**
+
+```bash
+git clone https://github.com/Eisengallus/recht-skills.git
+mkdir -p ~/.claude/skills
+cp -r recht-skills/recht-* ~/.claude/skills/
+```
+
+**Claude Code unter Windows (PowerShell)**
+
+```powershell
+git clone https://github.com/Eisengallus/recht-skills.git
+New-Item -ItemType Directory -Force "$HOME\.claude\skills"
+Copy-Item -Recurse -Force recht-skills\recht-* "$HOME\.claude\skills\"
+```
+
+Danach Claude Code neu starten und einen erfundenen Text prüfen lassen.
+
+**Ohne Git:** Oben auf dieser Seite „Code“ und „Download ZIP“ wählen, entpacken und die Ordner `recht-…` vollständig
+kopieren, samt `references/`.
+
+| Werkzeug | Zielordner |
+|---|---|
+| Claude Code | `~/.claude/skills/` |
+| Cursor | `~/.cursor/skills/` |
+| Codex | `~/.agents/skills/` |
+| Microsoft Copilot Studio | kein Ordner, Einrichtung Schritt für Schritt unter [`copilot-studio/`](copilot-studio/), ZIP-Dateien beim [aktuellen Release](https://github.com/Eisengallus/recht-skills/releases/latest) |
+
+## Einen ganzen Schriftsatz prüfen
 
 ```
 /recht-grammatik:mehrdeutigkeit → /recht-methodik:auslegung → /recht-beweis:last
   → /recht-logik:pruefen → /recht-rhetorik:stresstest
 ```
 
-Erst der Wortlaut, dann die Gewinnung der Prämissen, dann ihre tatsächliche Grundlage, dann der Schluss aus
-ihnen, zuletzt die Wirkung auf den Adressaten.
+Erst der Wortlaut, dann der Weg von der Norm zum Ergebnis, dann die tatsächliche Grundlage, dann der Schluss,
+zuletzt die Wirkung auf den Adressaten.
 
-## Gemeinsame Grundsätze
+## Vertraulichkeit
 
-- **Der Nullbefund ist der Regelfall.** Der Abschnitt „Befunde“ ist kein Formularfeld, das gefüllt werden
-  will. Ein Befund muss mehrere Proben bestehen, bevor er gemeldet wird. Dass ein Ausschnitt kurz ist oder
-  eine Selbstverständlichkeit nicht ausspricht, ist kein Mangel.
-- **Kein Norminhalt aus dem Gedächtnis.** Hängt ein Schritt von einer Vorschrift oder Entscheidung ab, setzt
-  der Skill `[prüfen: Norm]` oder `[prüfen: Rechtsprechung]` und formuliert konditional. Fundstellen, die nicht
-  im Text stehen, werden nicht erfunden.
-- **Vertraulichkeit.** Namen, Aktenzeichen und Anschriften werden nur wiederholt, soweit die Beanstandung
-  ohne sie nicht verständlich wäre.
-
-## Installation
-
-Die Skills bestehen aus Textdateien: keine Programme, keine Server, keine Netzverbindung. Jeder Skill ist ein
-Ordner. Kopieren Sie den Ordner des gewünschten Skills in den Skill-Ordner Ihres Werkzeugs, bei Claude Code
-nach `~/.claude/skills/`, bei Cursor nach `~/.cursor/skills/` und bei Codex nach `~/.codex/skills/`.
-
-Nach dem Neustart des Werkzeugs steht der Skill bereit. Die Skills sind unabhängig voneinander. Sie können
-einen einzelnen oder alle acht installieren.
-
-Für **Microsoft 365 Copilot** gibt es keinen Skill-Ordner. Dort wird der Skill in Microsoft Copilot Studio
-einem Agenten als ZIP-Datei mit `SKILL.md`, `references/` und `commands/` hinzugefügt. Slash-Befehle gibt es
-dort nicht, den Modus nennen Sie in der Anfrage. Die Einrichtung Schritt für Schritt steht unter
-[`copilot-studio/`](copilot-studio/); die ZIP-Dateien liegen beim
-[aktuellen Release](https://github.com/Eisengallus/recht-skills/releases/latest).
-
-## Was dieses Repositorium enthält
-
-Enthalten sind die acht Skills: je Ordner die Anweisung (`SKILL.md`), die Referenztexte (`references/`), die
-Kommandos (`commands/`), die Manifeste, eine `README.md` und eine Kopie der `LICENSE`, damit der Lizenzvermerk
-mitgeht, wenn nur ein einzelner Ordner kopiert wird.
-
-Dazu kommt der Ordner [`copilot-studio/`](copilot-studio/) mit der Anleitung für Microsoft Copilot Studio und
-der Agentenanweisung (`agent-anweisung.md`). Die ZIP-Dateien für Copilot Studio liegen nicht im Repositorium,
-sie hängen am [Release](https://github.com/Eisengallus/recht-skills/releases/latest).
-
-## Wie die Skills geprüft werden
-
-Jede Fassung eines Skills wird an frei erfundenen Prüffällen gemessen: an fehlerhaften Texten, in denen der Skill
-den Fehler finden soll, und an fehlerfreien, an denen er nichts beanstanden darf. Eine Änderung wird nur
-übernommen, wenn sie auf keiner der beiden Seiten schlechter abschneidet.
+Die Skills selbst senden nichts. Ihr KI-Assistent überträgt aber jeden Text, den Sie ihm vorlegen, an den Betreiber des
+Sprachmodells. Legen Sie Mandatsunterlagen nur vor, wenn Datenfluss und Auftragsverarbeitung geklärt sind.
+Anonymisieren Sie, oder verwenden Sie Auszüge. Mehr dazu steht in der `README.md` jedes Skills.
 
 ## Rückmeldungen
 
-Fehler, Fehlalarme und Vorschläge melden Sie bitte als **Issue** über das Formular: mit dem geprüften Text,
-dem Kommando und der Antwort des Skills. Issues sind öffentlich: Verwenden Sie nur erfundene oder vollständig
-anonymisierte Texte, ohne Mandats-, Geschäfts- oder personenbezogene Daten. Pull Requests nimmt dieses
-Repositorium nicht an. Was aus einem Issue folgt, fließt über eine gemessene neue Fassung ein.
+Hat ein Skill etwas übersehen oder zu Unrecht beanstandet? Melden Sie es als
+[Issue](https://github.com/Eisengallus/recht-skills/issues), mit dem geprüften Text, dem Kommando und der Antwort.
+Issues sind öffentlich: Verwenden Sie nur erfundene oder vollständig anonymisierte Texte. Pull Requests nimmt dieses
+Repositorium nicht an.
 
 ## Rechtlicher Rahmen
 
@@ -111,8 +151,8 @@ ein Register oder eine Referenz eine Entscheidung nennt, ist es eine echte Entsc
 
 [MIT](LICENSE) · © 2026 Eisengallus
 
-Die Lizenz erfasst die Texte dieses Repositoriums. Der Name „Eisengallus“, das Signet und die Farbpalette sind
-Kennzeichen und werden von ihr nicht erfasst.
+Die Lizenz erfasst die Texte dieses Repositoriums. Der Name „Eisengallus“, das Signet, die Bilder im Ordner
+`assets/` und die Farbpalette sind Kennzeichen und werden von ihr nicht erfasst.
 
 Herkunft: `recht-grammatik`, `recht-rhetorik` und `recht-logik` gehen auf die MIT-lizenzierten Pakete
 [pravo-grammatika](https://github.com/sky-magenta/pravo-grammatika),

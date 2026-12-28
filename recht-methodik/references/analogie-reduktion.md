@@ -2,7 +2,7 @@
 
 **Zweck:** Prüfmaßstab für jeden Schritt, der den **möglichen Wortsinn verlässt** — also für die
 Rechtsfortbildung. Bewegt sich die Herleitung noch innerhalb des Wortlauts, ist stattdessen
-`auslegungskanones.md` einschlägig.
+`auslegungskanones.md` einschlägig. Soll eine Lücke in einem **Vertrag** geschlossen werden, gilt § 8.
 
 Alle Beispiele sind fiktiv.
 
@@ -225,3 +225,31 @@ Entlastung.
 - [ ] Analogieverbot geprüft (Strafrecht, Eingriffsrecht, abschließende Regelung)?
 - [ ] Bei Reduktion: Zweckwiderspruch gezeigt, nicht bloß Unbilligkeit?
 - [ ] Der Schritt ist im Text **als solcher benannt**?
+
+---
+
+## 8 Lücke in einem Vertrag
+
+Die Weiche (§ 1) und die Voraussetzungen der Analogie (§ 2) sind für **Gesetzesrecht** gebaut. Soll eine
+Lücke in einem **Vertrag** geschlossen werden, gilt der Maßstab der ergänzenden Vertragsauslegung. Prüfe,
+ob der Text diese vier Schritte geht:
+
+1. **Lücke.** Der Vertrag ist in einem regelungsbedürftigen Punkt planwidrig unvollständig; bloßes Schweigen des
+   Vertrags genügt nicht (BGH XII ZB 143/12 Rn. 14). Auf den Grund der Unvollständigkeit kommt es
+   grundsätzlich nicht an (BGH III ZR 96/03): Verlange nicht, dass die Lücke auf einem Versehen der
+   Parteien beruht.
+2. **Dispositives Recht.** Die Lücke besteht nur, wenn dispositives Recht sie nicht sachgerecht schließt
+   (BGH XII ZB 143/12 Rn. 14; KZR 101/20 Rn. 58); zumeist ist anzunehmen, dass die Parteien es beim dispositiven Recht
+   belassen (BGH VIII ZR 238/08). Der Schritt ist gegangen, wenn der Text sagt, dass dispositives Recht
+   die Frage nicht regelt oder warum es nicht passt; ob das zutrifft, bleibt `[prüfen: Norm]`. Beanstande
+   ihn nur, wenn der Text ihn **überspringt**.
+3. **Maßstab.** Maßgeblich ist, was die Parteien bei angemessener Abwägung ihrer Interessen nach Treu und
+   Glauben als redliche Vertragspartner vereinbart hätten, wenn sie den nicht geregelten Fall bedacht
+   hätten (BGH III ZR 96/03; KZR 101/20 Rn. 59).
+4. **Wahl unter mehreren Lösungen.** Kommen mehrere Gestaltungen in Betracht und ist kein Anhalt dafür erkennbar,
+   welche die Parteien gewählt hätten, scheidet die ergänzende Auslegung aus (BGH X ZR 108/03 Rn. 16; für eine
+   Lücke durch unwirksame oder nicht einbezogene AGB VII ZR 344/13 Rn. 24). Der Schritt ist gegangen, wenn der
+   Text einen Anhalt nennt, der die Wahl unter den in Betracht kommenden Gestaltungen trägt, etwa eine andere
+   Regelung des Vertrags oder Umstände der Verhandlung, die gerade diese Gestaltung nahelegen. Der Zweck der
+   Klausel allein genügt nicht, wenn er mit mehreren Gestaltungen vereinbar ist (BGH X ZR 108/03 Rn. 11 bis 16;
+   VII ZR 344/13 Rn. 25). Ein Beweis, dass keine andere Lösung denkbar ist, ist nicht zu verlangen.

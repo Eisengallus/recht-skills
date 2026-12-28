@@ -15,8 +15,8 @@ Alle Beispiele sind fiktiv.
 > Streit nicht.** Drei Stimmen, zwei Lager: Lege
 > sieht in ihr qualifizierende Induktion und damit Logik; Gröschner hält den
 > Justizsyllogismus für einen Schluss, der voraussetzt, was zu begründen wäre;
-> Sieckmann zeigt formal, dass von den klassischen Argumentformen allein das
-> *argumentum ad absurdum* zwingend ist. Keine Seite ist als gesichert
+> Sieckmann zeigt, dass die besonderen Argumentformen, auch das
+> *argumentum ad absurdum*, nur mit Prämissen tragen, die eigens zu begründen sind. Keine Seite ist als gesichert
 > auszugeben.
 >
 > **Was der Streit nicht berührt — und das ist der Punkt.** Beide Lager
@@ -32,7 +32,7 @@ Alle Beispiele sind fiktiv.
 > Maßstab, sondern **vertretbar und begründet** — daran misst sich auch die
 > Reichweite dieses Skills. `[prüfen: Rechtsprechung]`
 
-Vier Kanones, die **nebeneinander** stehen und nicht in fester Rangfolge:
+Vier Kanones, die **nebeneinander** stehen, ohne allgemein anerkannte feste Rangfolge:
 
 | Kanon | Frage | typisches Material |
 |---|---|---|
@@ -45,9 +45,9 @@ Vier Kanones, die **nebeneinander** stehen und nicht in fester Rangfolge:
 her" ist ein Befund; das Übergehen der Historie ohne Wort ist ein Defekt (**Kanon-Rosinenpickerei**).
 
 > **Kein Reihenfolgefehler.** Dass ein Verfasser teleologisch beginnt oder bei sprachlich klarem Text
-> zusätzlich Systematik und Historie anspricht, ist kein Defekt. Eine feste Rangfolge, gegen die man
-> verstoßen könnte, gibt es weder in der Methodenlehre noch in der Rechtsprechung; die Gerichte
-> gewichten von Fall zu Fall unterschiedlich. Prüfbar sind die **Wortlautgrenze** (§ 2), die
+> zusätzlich Systematik und Historie anspricht, ist kein Defekt. Eine allgemein anerkannte feste Rangfolge,
+> gegen die man verstoßen könnte, gibt es nicht; vertreten wird ein widerlegbarer Vorrang von
+> Wortlaut und Willen des Gesetzgebers. Prüfbar sind die **Wortlautgrenze** (§ 2), die
 > **Vollständigkeit** (diese Regel) und die **Aufrichtigkeit der Bezeichnung** — nicht die Abfolge.
 >
 > Die **logische Form** des Schlusses (etwa die umgekehrte Subsumtion aus der Verneinung) prüft

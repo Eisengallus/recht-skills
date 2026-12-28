@@ -22,7 +22,8 @@ bedeutet, ist eine Frage an `[→ recht-grammatik]`. Die Vorschriften unten sind
   Glauben, gilt er als eingetreten; führt die begünstigte ihn so herbei, gilt er als nicht
   eingetreten (§ 162 BGB).
 - **Befristung** ist an ein gewisses Ereignis geknüpft (Anfangs- oder Endtermin); für sie gelten
-  die Regeln der aufschiebenden oder auflösenden Bedingung entsprechend (§ 163 BGB).
+  die Vorschriften der §§ 158, 160 und 161 BGB über die aufschiebende und die auflösende Bedingung
+  entsprechend (§ 163 BGB).
 
 **Prüffragen.** Wird eine Bedingung als Pflicht behandelt oder umgekehrt (BG-7)? Schließt der
 Text aus dem Ausbleiben einer Bedingung auf eine Pflichtverletzung? Behandelt er eine Wirkung als
