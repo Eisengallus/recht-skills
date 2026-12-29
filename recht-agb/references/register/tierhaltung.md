@@ -7,8 +7,8 @@ siehe `README.md`, Abschnitt Herkunft).
 **Was die drei Einträge gemeinsam tragen:** Ob ein Mieter ein Tier halten darf,
 gehört nach dem BGH zum vertragsgemäßen Gebrauch nach § 535 Abs. 1 BGB und
 ist — soweit keine wirksame Vereinbarung vorliegt — durch eine **umfassende
-Abwägung der Interessen im Einzelfall** zu entscheiden; „jede schematische
-Lösung verbietet sich". Eine Formularklausel fällt deshalb, sobald sie diese
+Abwägung der Interessen im Einzelfall** zu entscheiden; es verbietet sich „jede
+schematische Lösung“. Eine Formularklausel fällt deshalb, sobald sie diese
 Abwägung durch ein Ergebnis ersetzt, das in jeder denkbaren Fallgestaltung
 gilt: durch ein Verbot ohne Ausnahme (VIII ZR 168/12), durch einen
 Zustimmungsvorbehalt, dessen Ausnahme zu eng gefasst ist (VIII ZR 340/06),

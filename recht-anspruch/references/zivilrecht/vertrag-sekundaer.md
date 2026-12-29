@@ -11,11 +11,11 @@ Obersatz — sie entscheidet über die zusätzlichen Voraussetzungen.
 | Anspruch | Grundlage | zusätzliche Voraussetzung |
 |---|---|---|
 | Schadensersatz **neben** der Leistung | § 280 Abs. 1 BGB | keine — Schuldverhältnis, Pflichtverletzung, Vertretenmüssen (vermutet, § 280 Abs. 1 Satz 2 BGB) |
-| Verzögerungsschaden | §§ 280 Abs. 1 und 2, 286 BGB | Verzug (Mahnung oder ihre Entbehrlichkeit, § 286 Abs. 2 BGB) |
+| Verzögerungsschaden | §§ 280 Abs. 1 und 2, 286 BGB | Verzug (Mahnung, ihre Entbehrlichkeit nach § 286 Abs. 2 BGB oder bei Entgeltforderungen Ablauf der 30 Tage nach § 286 Abs. 3 BGB; gegenüber Verbrauchern nur mit besonderem Hinweis in der Rechnung oder Zahlungsaufstellung) |
 | Schadensersatz **statt** der Leistung | §§ 280 Abs. 1 und 3, 281 BGB | erfolglose Fristsetzung oder ihre Entbehrlichkeit (§ 281 Abs. 2 BGB) |
 | — bei Schutzpflichtverletzung | §§ 280 Abs. 1 und 3, 282, 241 Abs. 2 BGB | Unzumutbarkeit der Leistung durch den Schuldner |
 | — bei nachträglicher Unmöglichkeit | §§ 280 Abs. 1 und 3, 283 BGB | Ausschluss der Leistungspflicht nach § 275 BGB |
-| — bei anfänglicher Unmöglichkeit | § 311a Abs. 2 BGB | Leistungshindernis bei Vertragsschluss; Kenntnis oder zu vertretende Unkenntnis |
+| — bei anfänglicher Unmöglichkeit | § 311a Abs. 2 BGB | Leistungshindernis bei Vertragsschluss; kein Anspruch, wenn der Schuldner es nicht kannte und seine Unkenntnis nicht zu vertreten hat (§ 311a Abs. 2 Satz 2 BGB, Entlastung durch den Schuldner) |
 | Aufwendungsersatz | § 284 BGB | **anstelle** des Schadensersatzes statt der Leistung — nicht daneben |
 
 **Der häufigste Aufbaufehler ist die falsche Weiche:** Schadensersatz statt der Leistung aus
@@ -39,11 +39,14 @@ die allgemeinen Rechte mit Modifikationen. Im Obersatz steht deshalb die Kette (
 
 - **Vorrang der Nacherfüllung** (§ 439 BGB; beim Werk § 635 BGB): Rücktritt, Minderung und
   Schadensersatz statt der Leistung setzen grundsätzlich die erfolglose Fristsetzung zur
-  Nacherfüllung voraus.
+  Nacherfüllung voraus. Entbehrlich ist sie nach § 281 Abs. 2 und § 323 Abs. 2 BGB, beim
+  Kauf außerdem nach § 440 BGB, beim Werk nach § 636 BGB. Beim Verbrauchsgüterkauf gilt
+  stattdessen § 475d BGB: Er zählt die Fälle selbst auf; für den Schadensersatz sind § 281
+  Abs. 2 und § 440 BGB dort nicht anzuwenden (§ 475d Abs. 2 Satz 2 BGB).
 - Maßgeblicher Zeitpunkt des Mangels: Gefahrübergang (§ 446 BGB; beim Werk Abnahme,
   § 640 BGB).
 - Beim Werkvertrag zusätzlich: Selbstvornahme (§ 637 BGB).
-- Sonderregeln des Verbrauchsgüterkaufs (§§ 474 ff. BGB): `[prüfen: Norm]`.
+- Weitere Sonderregeln des Verbrauchsgüterkaufs (§§ 474 ff. BGB): `[prüfen: Norm]`.
 
 ## Typische Fehlerquellen
 
@@ -65,6 +68,6 @@ konkurrierende Ansprüche erfassen, ist fallabhängig: `[prüfen: Rechtsprechung
 1. Spielart der §§ 280 ff. BGB im Obersatz — mit allen Gliedern der Kette?
 2. Zusätzliche Voraussetzung der Spielart geprüft (Verzug, Fristsetzung, § 275 BGB)?
 3. Bei Mangel: Verweisungskette und Nacherfüllungsvorrang?
-4. Vertretenmüssen: Vermutung des § 280 Abs. 1 Satz 2 BGB beachtet — nicht positiv
-   „festgestellt", wo sie greift?
+4. Vertretenmüssen: Vermutung des § 280 Abs. 1 Satz 2 BGB und die Entlastungsregel des
+   § 311a Abs. 2 Satz 2 BGB beachtet — nicht positiv „festgestellt", wo sie greift?
 5. Rücktritt/Minderung/Schadensersatz: Verhältnisse geklärt (§ 325 BGB)?

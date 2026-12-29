@@ -14,7 +14,10 @@ Eine vollständige AGB-Kontrolle nach §§ 305–310 BGB durchläuft drei Stufen
 arbeitet auf **einer** davon.
 
 **Stufe 1 — Einbeziehung (§ 305 Abs. 2 BGB).** Sind die AGB überhaupt Vertragsbestandteil
-geworden — Hinweis, zumutbare Kenntnisnahmemöglichkeit, Einverständnis? Das ist eine
+geworden — Hinweis, zumutbare Kenntnisnahmemöglichkeit, Einverständnis? (§ 305 Abs. 2 BGB gilt
+nicht gegenüber Unternehmern, juristischen Personen des öffentlichen Rechts und
+öffentlich-rechtlichen Sondervermögen und nicht bei Arbeitsverträgen: § 310 Abs. 1 Satz 1,
+Abs. 4 Satz 2 BGB.) Das ist eine
 Feststellung zum konkreten Vertragsschluss: Wer hat wann worauf hingewiesen, welche
 Gelegenheit zur Kenntnisnahme bestand. **Dieser Skill stellt das nicht fest.** Ein
 Registertreffer setzt voraus, dass die Klausel Vertragsbestandteil ist — er beantwortet die
@@ -39,13 +42,15 @@ einer bereits als inhaltlich unangemessen erklärten Klausel übereinstimmt. Er 
 
 ## Verbraucher- und Unternehmerverträge (§ 310 Abs. 1 BGB)
 
-Die §§ 308 und 309 BGB (siehe unten) gelten unmittelbar nur gegenüber Verbrauchern. Gegenüber
-Unternehmern, juristischen Personen des öffentlichen Rechts und öffentlich-rechtlichen
-Sondervermögen finden sie **keine unmittelbare** Anwendung — die Klausel wird stattdessen
-allein an der Generalklausel des § 307 Abs. 1 und 2 BGB gemessen, wobei die im
-unternehmerischen Geschäftsverkehr geltenden Gewohnheiten und Gebräuche angemessen zu
-berücksichtigen sind. In der Praxis strahlen die Wertungen der §§ 308, 309 BGB auf diese
-Prüfung aus, ohne sie zu binden.
+§ 309 BGB und die meisten Verbote des § 308 BGB (Nr. 1 und Nr. 2 bis 9; siehe unten) finden
+gegenüber Unternehmern, juristischen Personen des öffentlichen Rechts und
+öffentlich-rechtlichen Sondervermögen **keine unmittelbare** Anwendung (§ 310 Abs. 1 Satz 1
+BGB). Unmittelbar gelten auch dort § 308 Nr. 1a (Zahlungsfrist) und Nr. 1b (Überprüfungs- und
+Abnahmefrist). Im Übrigen wird die Klausel an § 307 Abs. 1 und 2 BGB gemessen; auf die im
+Handelsverkehr geltenden Gewohnheiten und Gebräuche ist angemessen Rücksicht zu nehmen
+(Satz 2). Für bestimmte Bank- und Finanzgeschäfte zwischen Unternehmern nimmt § 310 Abs. 1a
+BGB die §§ 307 und 308 Nr. 1a und 1b aus. In der Praxis strahlen die Wertungen des § 309 und
+der übrigen Verbote des § 308 BGB auf die Prüfung nach § 307 BGB aus, ohne sie zu binden.
 
 **Was das für einen Registertreffer bedeutet, ohne einen neuen Prüfschritt zu erzeugen:** Ein
 Registereintrag, der aus einer Entscheidung zu einem Verbrauchervertrag stammt, ist nicht
@@ -62,7 +67,8 @@ sind, wenn sie eine unangemessene Ausprägung erreichen — etwa eine „unangem
 Ob die konkrete Frist unangemessen ist, bleibt eine Wertungsfrage.
 
 § 309 BGB (**Klauselverbote ohne Wertungsmöglichkeit**) benennt Klauseltypen, die ohne
-Wertungsspielraum unwirksam sind — etwa der formularmäßige Ausschluss der Haftung für Vorsatz.
+Wertungsspielraum unwirksam sind — etwa der formularmäßige Ausschluss der Haftung für grobe
+Fahrlässigkeit (§ 309 Nr. 7 Buchst. b BGB).
 Liegt der Tatbestand vor, ist die Rechtsfolge zwingend.
 
 **Für einen Registerabgleich bedeutet dieser Unterschied nur eines:** Ein Registereintrag zu

@@ -12,11 +12,19 @@ Vertrag" als solcher.
 ### 1 Anspruch entstanden
 
 - **Vertragsschluss:** zwei übereinstimmende Willenserklärungen (Angebot und Annahme,
-  §§ 145 ff. BGB); bei Dissens kein Vertrag (§§ 154, 155 BGB).
+  §§ 145 ff. BGB); bei offenem Dissens im Zweifel kein Vertrag (§ 154 Abs. 1 BGB); bei
+  verstecktem Dissens gilt das Vereinbarte, sofern anzunehmen ist, dass der Vertrag auch ohne
+  eine Bestimmung über diesen Punkt geschlossen worden wäre (§ 155 BGB).
+- **Verbraucher:** Im elektronischen Geschäftsverkehr mit Verbrauchern kommt ein
+  zahlungspflichtiger Vertrag nur zustande, wenn der Unternehmer die Bestellung so gestaltet,
+  dass der Verbraucher seine Zahlungspflicht ausdrücklich bestätigt (§ 312j Abs. 3 und 4 BGB;
+  Ausnahme bei ausschließlich individueller Kommunikation, Abs. 5 Satz 1). Unbestellte Waren
+  oder Leistungen eines Unternehmers begründen keinen Anspruch gegen den Verbraucher
+  (§ 241a Abs. 1 BGB).
 - **Rechtshindernde Einwendungen** — der Anspruch entsteht nicht: Geschäftsunfähigkeit
   (§ 105 BGB), schwebende Unwirksamkeit bei beschränkter Geschäftsfähigkeit
   (§§ 107 ff. BGB), Formnichtigkeit (§ 125 BGB), Verbotsgesetz (§ 134 BGB),
-  Sittenwidrigkeit (§ 138 BGB), Scherzerklärung und Schein (§§ 117, 118 BGB).
+  Sittenwidrigkeit (§ 138 BGB), Schein- und Scherzgeschäft (§§ 117, 118 BGB).
 
 ### 2 Anspruch nicht erloschen
 
@@ -28,9 +36,14 @@ Vertrag" als solcher.
   rechtsvernichtend auf den zunächst wirksamen Vertrag)
 - Unmöglichkeit (§ 275 Abs. 1 BGB — der Primäranspruch ist ausgeschlossen; die Absätze 2
   und 3 geben dagegen **Einreden**, siehe Stufe 3)
+- Wegfall der Gegenleistung, wenn der Schuldner nach § 275 Abs. 1 bis 3 BGB nicht zu leisten
+  braucht (§ 326 Abs. 1 Satz 1 BGB); Ausnahmen in § 326 Abs. 1 Satz 2, Abs. 2 und 3 BGB
 - Rücktritt (§ 346 Abs. 1 BGB — die primären Leistungspflichten erlöschen, an ihre Stelle
   tritt das Rückgewährschuldverhältnis)
-- Widerruf bei Verbraucherverträgen (§ 355 BGB) — Einzelheiten `[prüfen: Norm]`
+- Verlangen von Schadensersatz statt der Leistung (§ 281 Abs. 4 BGB)
+- Widerruf bei Verbraucherverträgen (§ 355 BGB) — Einzelheiten `[prüfen: Norm]`; die
+  Rückabwicklung richtet sich nach §§ 355 ff. BGB, weitere Ansprüche gegen den Verbraucher
+  infolge des Widerrufs bestehen nicht (§ 361 Abs. 1 BGB)
 
 ### 3 Anspruch durchsetzbar
 

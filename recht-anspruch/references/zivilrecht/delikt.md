@@ -23,7 +23,7 @@ haben verschiedene Voraussetzungen und dürfen nicht als „§§ 823 ff. BGB" ve
    `reihenfolge.md` § 4) schließen sie aus. Zum Theorienstreit über Handlungs- und
    Erfolgsunrecht: **streitig**, für die Programmprüfung ohne Folgen, solange der Text
    seine Linie offenlegt.
-4. **Verschulden** (§ 276 BGB; Deliktsfähigkeit §§ 827, 828 BGB).
+4. **Verschulden** (§ 276 BGB; Deliktsfähigkeit §§ 827, 828 BGB; fehlt sie, Billigkeitshaftung nach § 829 BGB).
 5. **Schaden und haftungsausfüllende Kausalität** (§§ 249 ff. BGB).
 
 ## 2 § 823 Abs. 2 BGB i. V. m. einem Schutzgesetz
@@ -63,13 +63,14 @@ verwechselt die Kategorien Vertrag und Delikt.
 
 Freie Anspruchskonkurrenz mit dem Vertrag als Grundsatz, Durchwirkungen als begründungs-
 und belegpflichtige Ausnahme (`reihenfolge.md` § 5). In der Vindikationslage Sperre des
-§ 993 Abs. 1 Halbsatz 2 BGB mit den Ausnahmen der §§ 992, 989 f. BGB
+§ 993 Abs. 1 Halbsatz 2 BGB; ins Deliktsrecht führt nach dem Wortlaut der §§ 987 ff. BGB nur
+§ 992 BGB. §§ 989 bis 991 BGB sind eigene Haftungsgründe, keine Öffnung
 (`reihenfolge.md` § 4).
 
 ## Checkliste (Delikt)
 
 1. Je Grundlage ein Prüfungsgang, Schutzgesetz benannt?
-2. Verletztes Gut ein absolutes Recht — oder bloßes Vermögen (dann § 823 Abs. 2, § 826 BGB)?
+2. Verletztes Gut ein absolutes Recht — oder bloßes Vermögen (dann § 823 Abs. 2, § 824 oder § 826 BGB)?
 3. Rahmenrecht → Interessenabwägung statt Indizwirkung?
 4. § 831 BGB als eigene Anspruchsgrundlage mit Exkulpation behandelt?
 5. EBV-Sperre bedacht?

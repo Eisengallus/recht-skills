@@ -38,8 +38,9 @@ anderswo im Text.
 **R.sperre_uebergangen** — Eine gesicherte Sperrwirkung (`zivilrecht/reihenfolge.md` § 4)
 wird übergangen: Deliktshaftung des gutgläubigen unverklagten Besitzers in der
 Vindikationslage ohne Auseinandersetzung mit § 993 Abs. 1 Halbsatz 2 BGB;
-Nichtleistungskondiktion gegen den Dritten trotz vorrangiger Leistungsbeziehung, ohne die
-Konkurrenz zu erwähnen.
+Nichtleistungskondiktion für etwas, das Gegenstand einer Leistung war — gegen den Dritten trotz
+vorrangiger Leistungsbeziehung oder zwischen nur zwei Beteiligten (etwa beim nichtigen Vertrag) —,
+ohne die Konkurrenz zu erwähnen.
 *Gegenbild:* Die Sperre wird geprüft — und ihre Ausnahmen, wenn der Text sie braucht
 (§ 992 BGB, Bösgläubigkeit).
 

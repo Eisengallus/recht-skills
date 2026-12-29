@@ -4,6 +4,8 @@
 
 **Maßstab.** Für die Heilungsklausel nicht § 307 BGB, sondern § 550 BGB als zwingendes Recht (XII ZR 114/16 Rn. 35, 36, 39). Für die doppelte Schriftformklausel § 305b BGB (Vorrang der Individualabrede), den der Senat allein trägt; die Frage, ob sie nach § 307 BGB wirksam ist, ließ er offen (XII ZR 69/16 Rn. 16). Daneben § 242 BGB: Die Berufung auf den Schriftformmangel ist nur ausnahmsweise treuwidrig (XII ZR 114/16 Rn. 24), auch bei einer Heilungsklausel nicht schon deshalb (Rn. 25 bis 40).
 
+**Rechtslage seit 2025.** Die Entscheidungen betreffen die Schriftform nach altem Recht. Seit dem 01.01.2025, für Altverträge spätestens seit dem 02.01.2026, genügt bei Gewerberäumen die Textform (§ 578 Abs. 1 Satz 2, Abs. 2 BGB; Art. 229 § 70 Abs. 1 EGBGB). Ob die Sätze auf Klauseln zur Heilung von Textformmängeln übertragbar sind: `[prüfen: Übertragbarkeit]`
+
 **Abgrenzung zu Nachbardateien.**
 - Kündigungsausschluss und Laufzeit im Gewerberaummietvertrag: `kuendigungsverzicht.md`. § 550 BGB wirkt dort mittelbar, weil ein Schriftformmangel den befristeten Vertrag für unbestimmte Zeit gelten lässt.
 - Wertsicherung: `wertsicherungsklauseln.md` (XII ZR 114/16 betrifft als Sachverhalt eine schriftformwidrige Änderung der Wertsicherungsklausel, Rn. 22, hier ohne eigene Wertung der Indexklausel).

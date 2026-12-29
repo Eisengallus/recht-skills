@@ -35,14 +35,14 @@ konkreten Fall eine weitere Grundlage einschlägig ist, bleibt `[prüfen: Norm]`
 Manche Ansprüche fehlen in der Tabelle nicht, weil die Liste unvollständig wäre, sondern
 weil sie **keiner der fünf Stufen zugehören**. Ihr gemeinsames Merkmal: Sie richten sich
 gegen jemanden, der **nicht Schuldner der Grundbeziehung** ist, oder sie entstehen kraft
-Gesetzes ohne Verschulden und ohne Leistungsbeziehung. Wer die Kategorien der Reihe nach
+Gesetzes ohne Verschulden und ohne Leistungsbeziehung oder erst mit dem Ende des Vertrags. Wer die Kategorien der Reihe nach
 abarbeitet, findet sie nie — er sucht auf fünf Linien, und sie liegen auf keiner.
 
 | Anspruch | warum keine der fünf Stufen |
 |---|---|
 | nachbarrechtlicher Ausgleich (§ 906 Abs. 2 Satz 2 BGB, unmittelbar oder entsprechend) | verschuldensunabhängig; greift gerade dort, wo eine Duldungspflicht oder ein faktisches Hindernis den Abwehranspruch nimmt — nicht dinglich (keine Abwehr), nicht deliktisch (kein Verschulden), nicht bereicherungsrechtlich (keine Vermögensverschiebung) |
 | Direktanspruch gegen den Haftpflichtversicherer (§ 115 VVG) | der Geschädigte hat keinen Vertrag mit dem Versicherer, und der Versicherer hat nichts getan — ein gesetzlich angeordneter Anspruch gegen einen Dritten |
-| gesetzlicher Forderungsübergang (§ 86 VVG, § 116 SGB X, § 6 EFZG) | kein eigener Anspruchstyp, sondern eine Verschiebung auf der **Aktivseite**: Die Forderung wandert kraft Gesetzes, was jede Prüfung der Aktivlegitimation berührt |
+| gesetzlicher Forderungsübergang (§ 86 VVG, § 116 SGB X, § 6 EFZG) | kein eigener Anspruchstyp, sondern eine Verschiebung auf der **Aktivseite**: Die Forderung wandert kraft Gesetzes, soweit die jeweilige Vorschrift reicht (§ 116 Abs. 1 SGB X etwa nur für gleichartige Leistungen desselben Zeitraums), was jede Prüfung der Aktivlegitimation berührt |
 | Handelsvertreterausgleich (§ 89b HGB) | entsteht **mit der Beendigung** des Vertrags und gerade nicht aus seiner Verletzung — kein Sekundäranspruch, sondern ein gesetzlicher Ausgleich für den beim Unternehmer verbleibenden Kundenstamm; er wird übersehen, weil die Vertragsstufe mit dem Vertragsende als abgeschlossen gilt |
 
 **Wo sie im Gutachten hingehören:** hinter die fünf Stufen, aber ausdrücklich benannt — nicht
@@ -82,11 +82,12 @@ unstreitig, darf er unmittelbar mit Delikt oder Bereicherung fortfahren.
 
 | Sperre | Inhalt | Grundlage |
 |---|---|---|
-| EBV gegen Delikt | In der Vindikationslage haftet der gutgläubige, unverklagte Besitzer für Nutzungen und Schäden grundsätzlich **nicht** nach Deliktsrecht — die §§ 987 ff. BGB regeln das abschließend | § 993 Abs. 1 Halbsatz 2 BGB |
-| — Ausnahmen | deliktisch erlangter Besitz (§ 992 BGB); der bösgläubige oder verklagte Besitzer haftet nach §§ 987, 989 f. BGB; zum sogenannten Fremdbesitzerexzess `[prüfen: Rechtsprechung]` | § 992 BGB; §§ 987, 989, 990 BGB |
+| EBV gegen Delikt | In der Vindikationslage haftet der Besitzer für Nutzungen und Schäden grundsätzlich **nicht** nach § 823 Abs. 1 BGB — die §§ 987 ff. BGB regeln das insoweit abschließend. Liegen die Voraussetzungen der §§ 987 bis 992 BGB nicht vor, gibt der Besitzer nur Übermaßfrüchte nach Bereicherungsrecht heraus (§ 993 Abs. 1 Halbsatz 1 BGB); im Übrigen ist er weder zur Herausgabe von Nutzungen noch zum Schadensersatz verpflichtet (Halbsatz 2); die Sperre gegen § 823 Abs. 1 BGB gilt nach dem BGH aber **auch gegenüber dem bösgläubigen Besitzer** | § 993 Abs. 1 Halbsatz 2 BGB; BGH, Urteil vom 26.09.1989 – XI ZR 178/88, BGHZ 108, 353, unter II 1 |
+| — Öffnung: § 992 BGB | Wer sich den Besitz durch **verbotene Eigenmacht oder durch eine Straftat** verschafft hat, haftet nach den Vorschriften über den Schadensersatz wegen unerlaubter Handlungen. **Bösgläubigkeit allein öffnet § 823 Abs. 1 BGB nicht**: Der bösgläubige Besitzer haftet nach § 990 Abs. 1, der verklagte nach §§ 987, 989 BGB; wer sein Recht zum Besitz von einem mittelbaren Besitzer ableitet, hat auch als Gutgläubiger den Schaden nach § 989 BGB zu vertreten, soweit er dem mittelbaren Besitzer verantwortlich ist (§ 991 Abs. 2 BGB). Das sind Haftungsgründe **innerhalb** der §§ 987 ff., keine Öffnung. Der BGH hat §§ 823 Abs. 2 und 826 BGB in derselben Entscheidung (II 2 und 3) gesondert geprüft und im Fall verneint; wie weit die Sperre sie erfasst, ist `[prüfen: Rechtsprechung]`. Zum sogenannten Fremdbesitzerexzess ebenso `[prüfen: Rechtsprechung]` | § 992 BGB; §§ 987, 989 bis 991 BGB |
 | EBV gegen Bereicherung | Nutzungs- und Verwendungsfragen der Vindikationslage richten sich nach §§ 987 ff. BGB, nicht nach §§ 951, 812 BGB | BGHZ 41, 157; Fortgeltung der Sperre bestätigt, aber **Verwendungsbegriff geändert** durch BGH, Urteil vom 14.03.2025 – V ZR 153/23 (weiter Verwendungsbegriff, Maßstab objektive Verkehrswerterhöhung) |
-| — Ausnahmen | der **unentgeltliche** Besitzer gibt Nutzungen nach Bereicherungsrecht heraus (im Gesetz selbst angelegt); die Sperre trägt nur so weit wie ihre Grundlage — § 993 Abs. 1 Halbsatz 2 BGB betrifft den redlichen, unverklagten Besitzer, für den bösgläubigen oder verklagten gelten §§ 987, 990 BGB. Ob die Sperre auch die **Leistungskondiktion** gegen den rechtsgrundlos Besitzenden erfasst, ist **streitig** `[prüfen: Rechtsprechung]`; ob § 992 BGB — der seinem Wortlaut nach nur Schadensersatz wegen unerlaubter Handlungen nennt — auch die Bereicherungsseite öffnet: `[prüfen: Norm / Rechtsprechung]` | § 988 BGB; § 993 Abs. 1 Halbsatz 2 BGB; §§ 987, 990 BGB |
-| Vorrang der Leistungsbeziehung | In Mehrpersonenverhältnissen wird **innerhalb der Leistungsbeziehungen** rückabgewickelt; die Nichtleistungskondiktion gegen Dritte ist gegenüber einer vorrangigen Leistungsbeziehung ausgeschlossen — die Grenzen dieses Grundsatzes sind **streitig** (Wertungskorrekturen anerkannt) | RGZ 60, 24; BGHZ 40, 272 |
+| — Ausnahmen | **Übermaßfrüchte** gibt der Besitzer nach Bereicherungsrecht heraus (§ 993 Abs. 1 Halbsatz 1 BGB); ebenso der **unentgeltliche** Besitzer Nutzungen (im Gesetz selbst angelegt) — nach dem Wortlaut des § 988 BGB nur, wenn er die Sache **als ihm gehörig** oder **zur Ausübung eines ihm in Wirklichkeit nicht zustehenden Nutzungsrechts** besitzt, den Besitz **unentgeltlich erlangt** hat und es um Nutzungen geht, die er **vor Eintritt der Rechtshängigkeit** zieht; ob die Vorschrift darüber hinaus, etwa für den bloß rechtsgrundlos Besitzenden, trägt, steht nicht im Wortlaut `[prüfen: Rechtsprechung]`; die Sperre trägt nur so weit wie ihre Grundlage — § 993 Abs. 1 Halbsatz 2 BGB betrifft den redlichen, unverklagten Besitzer, für den bösgläubigen oder verklagten gelten §§ 987, 990 BGB. Ob die Sperre auch die **Leistungskondiktion** gegen den rechtsgrundlos Besitzenden erfasst, ist **streitig** `[prüfen: Rechtsprechung]`; ob § 992 BGB — der seinem Wortlaut nach nur Schadensersatz wegen unerlaubter Handlungen nennt — auch die Bereicherungsseite öffnet: `[prüfen: Norm / Rechtsprechung]` | § 988 BGB; § 993 Abs. 1 BGB; §§ 987, 990 BGB |
+| Vorrang der Leistungsbeziehung | War das Erlangte **Gegenstand einer Leistung**, ist die Nichtleistungskondiktion (§ 812 Abs. 1 Satz 1 Alt. 2 BGB) insoweit ausgeschlossen — **auch zwischen nur zwei Beteiligten** (etwa bei der Übergabe auf einen nichtigen Vertrag: Leistungskondiktion Alt. 1, nicht Eingriffskondiktion) | BGHZ 40, 272 (278); BGH, Urteil vom 21.10.2004 – III ZR 38/04, NJW 2005, 60 unter II 2; BGH, Urteil vom 31.01.2018 – VIII ZR 39/17, Rn. 16 |
+| — im Mehrpersonenverhältnis | Es wird **innerhalb der Leistungsbeziehungen** rückabgewickelt; die Nichtleistungskondiktion gegen Dritte ist gegenüber einer vorrangigen Leistungsbeziehung ausgeschlossen — die Grenzen dieses Grundsatzes sind **streitig** (Wertungskorrekturen anerkannt) | RGZ 60, 24; BGHZ 40, 272 |
 | Berechtigte GoA | schließt als Rechtfertigungs- und Rechtsgrund deliktische Rechtswidrigkeit und Eingriffskondiktion aus | §§ 677, 683 BGB |
 
 Jede behauptete Sperre im geprüften Text ist an dieser Tabelle zu messen: Steht sie hier
@@ -116,9 +117,20 @@ Geschäftsunfähiger). Fundstellen: BGH NJW 1992, 1501 (fehlerhafter Beitritt); 
 Anspruchskonkurrenz** — der Vertrag sperrt das Delikt nicht. Zwei Durchwirkungen sind
 anerkannt, ihre Reichweite im Einzelnen aber fallabhängig:
 
-- **Vertragliche Haftungsmaßstäbe** (etwa gesetzlich gemilderte Haftung) können auf die
-  konkurrierende Deliktshaftung durchschlagen, damit die Milderung nicht leerläuft — ob und
-  wie weit, ist je Vorschrift **streitig**: `[prüfen: Rechtsprechung]`.
+- **Gesetzlich gemilderte Haftungsmaßstäbe** schlagen auf die konkurrierende Deliktshaftung
+  durch, damit die Milderung nicht leerläuft. Gesichert ist das für **§ 680 BGB**
+  (Geschäftsführung ohne Auftrag zur Abwendung einer dem Geschäftsherrn drohenden dringenden Gefahr: nur Vorsatz und grobe
+  Fahrlässigkeit): Die Beschränkung gilt auch für einen Anspruch aus § 823 BGB (BGH, Urteil vom
+  14.06.2018 - III ZR 54/17, Rn. 48, mit Nachweis auf BGH, Urteil vom 30.11.1971 - VI ZR 100/70,
+  NJW 1972, 475; ob § 680 BGB auch für einen Anspruch aus § 839 BGB gilt, lässt III ZR 54/17
+  Rn. 48 offen). Dasselbe gilt für eine gesetzliche Beschränkung der Vertragshaftung auf
+  Vorsatz und grobe Fahrlässigkeit überhaupt: Sie schließt nach Deliktsrecht eine strengere
+  Haftung wegen desselben Verhaltens aus, auch die Gefährdungshaftung nach § 833 Satz 1 BGB
+  (BGH, Urteil vom 15.12.2020 - VI ZR 224/20, Rn. 8). Danach schließt § 1664 Abs. 1 BGB (Eltern
+  gegenüber dem Kind bei der Ausübung der elterlichen Sorge, Sorgfalt in eigenen Angelegenheiten) einen Anspruch aus § 833 Satz 1 BGB
+  aus (ebenda). Für **andere** gesetzlich gemilderte Maßstäbe (etwa § 1359 BGB: in
+  VI ZR 224/20 Rn. 8 nur als angenommen mit Gegenstimmen dargestellt) ist, ob und wie weit die
+  Durchwirkung gilt, **streitig**: `[prüfen: Rechtsprechung]`.
 - **Die kurze Verjährung des § 548 BGB** erfasst nach ständiger Rechtsprechung auch
   konkurrierende Ansprüche des Vermieters aus unerlaubter Handlung und aus dem Eigentum wegen
   Veränderungen oder Verschlechterungen der Mietsache (BGH, Urteil vom 31.08.2022 - VIII ZR 132/20,

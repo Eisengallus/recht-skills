@@ -27,9 +27,9 @@ Die §§ 987 ff. BGB regeln Nutzungen, Schäden und Verwendungen in der Vindikat
 
 | Frage | gutgläubig, unverklagt | verklagt / bösgläubig | deliktischer Besitzer |
 |---|---|---|---|
-| Nutzungen | grundsätzlich behalten (§ 993 Abs. 1 BGB); Ausnahme Übermaßfrüchte | Herausgabe (§§ 987, 990 BGB) | §§ 987, 990, 992 BGB |
+| Nutzungen | grundsätzlich behalten (§ 993 Abs. 1 Halbsatz 2 BGB); Ausnahmen: Übermaßfrüchte (§ 993 Abs. 1 Halbsatz 1 BGB) und unentgeltlich erlangter Besitz (§ 988 BGB) | Herausgabe (§§ 987, 990 BGB) | §§ 987, 990, 992 BGB |
 | Schadensersatz | grundsätzlich keiner (§ 993 Abs. 1 Halbsatz 2 BGB) | §§ 989, 990 BGB | § 992 BGB — Deliktsrecht eröffnet |
-| Verwendungen | notwendige: § 994 BGB; nützliche: § 996 BGB | eingeschränkt (§ 994 Abs. 2 BGB) | eingeschränkt |
+| Verwendungen | notwendige: § 994 BGB; nützliche: § 996 BGB | notwendige: nur nach den Vorschriften über die GoA (§ 994 Abs. 2 BGB); andere: kein Ersatz nach § 996 BGB | wie links, je nachdem, ob er gutgläubig und unverklagt oder verklagt / bösgläubig ist (§§ 994, 996 BGB knüpfen nicht an § 992 BGB an) |
 
 Zum **Verwendungsbegriff**: Der Bundesgerichtshof hat den engen Begriff teilweise aufgegeben —
 Verwendungen sind auch Vermögensaufwendungen, die die Sache grundlegend verändern; Maßstab
@@ -65,8 +65,13 @@ Ganzes herausverlangen kann. Der Erbschaftsanspruch erspart den Nachweis des Eig
 jedem einzelnen Gegenstand — es genügt der Nachweis des Erbrechts und dass der Gegenstand aus
 der Erbschaft stammt.
 
-Die Haftung des Erbschaftsbesitzers folgt den §§ 2021 ff. BGB, die auf das EBV verweisen; die
-Abstufung nach Gut- und Bösgläubigkeit gilt entsprechend.
+Der Erbschaftsbesitzer gibt die gezogenen Nutzungen auch dann heraus, wenn er gutgläubig ist
+(§ 2020 BGB). Soweit er zur Herausgabe außerstande ist, haftet er nach Bereicherungsrecht
+(§ 2021 BGB); Verwendungen auf die Erbschaft sind ihm grundsätzlich alle zu ersetzen (§ 2022
+Abs. 1 BGB). Ab Rechtshängigkeit und bei Bösgläubigkeit gelten für Schadensersatz, Nutzungen
+und Verwendungen die Regeln des EBV für den verklagten Besitzer (§§ 2023, 2024 BGB), bei
+Straftat oder verbotener Eigenmacht das Deliktsrecht nach Maßgabe des § 2025 BGB. Das gilt auch
+gegenüber Einzelansprüchen wie § 985 BGB (§ 2029 BGB).
 
 ## 6 Der nachbarrechtliche Ausgleichsanspruch (§ 906 Abs. 2 Satz 2 BGB, unmittelbar und entsprechend)
 

@@ -10,7 +10,8 @@ i. V. m. § 311 Abs. 2, § 241 Abs. 2 BGB haben." Alle drei Normen gehören in d
 **Stufen:**
 
 1. **Vorvertragliches Schuldverhältnis** (§ 311 Abs. 2 BGB): Vertragsverhandlungen,
-   Vertragsanbahnung oder ähnliche geschäftliche Kontakte.
+   Vertragsanbahnung oder ähnliche geschäftliche Kontakte; es kann auch zu Dritten
+   entstehen, die besonderes Vertrauen in Anspruch nehmen (§ 311 Abs. 3 BGB).
 2. **Pflichtverletzung** (§ 241 Abs. 2 BGB): Rücksichtnahme-, Schutz- oder
    Aufklärungspflicht. Welche Aufklärung geschuldet ist, ist fallabhängig —
    `[prüfen: Rechtsprechung]`.
@@ -30,10 +31,10 @@ Aufwendungsersatz aus §§ 677, 683 Satz 1, 670 BGB haben."
 
 | Gestalt | Voraussetzungen | Hauptfolgen |
 |---|---|---|
-| echte berechtigte GoA | fremdes Geschäft, Fremdgeschäftsführungswille, ohne Auftrag, im Interesse und mit wirklichem oder mutmaßlichem Willen des Geschäftsherrn (§ 683 BGB) | Aufwendungsersatz (§§ 683, 670 BGB); **Rechtfertigungs- und Rechtsgrund** (`reihenfolge.md` § 4) |
-| echte unberechtigte GoA | wie oben, aber gegen Interesse oder Willen | Haftung des Geschäftsführers (§ 678 BGB); Herausgabe nur nach Bereicherungsrecht (§ 684 Satz 1 BGB) |
+| echte berechtigte GoA | fremdes Geschäft, Fremdgeschäftsführungswille, ohne Auftrag, im Interesse und mit wirklichem oder mutmaßlichem Willen des Geschäftsherrn (§ 683 BGB); ein entgegenstehender Wille ist in den Fällen des § 679 BGB unbeachtlich (§ 683 Satz 2 BGB) | Aufwendungsersatz (§§ 683, 670 BGB); **Rechtfertigungs- und Rechtsgrund** (`reihenfolge.md` § 4) |
+| echte unberechtigte GoA | wie oben, aber gegen Interesse oder Willen, ohne dass § 679 BGB greift | Haftung nach § 678 BGB, wenn die Übernahme dem Willen widersprach und der Geschäftsführer das erkennen musste; Herausgabe nach Bereicherungsrecht (§ 684 Satz 1 BGB), bei Genehmigung Aufwendungsersatz (§ 684 Satz 2 BGB) |
 | irrtümliche Eigengeschäftsführung | fremdes Geschäft, aber ohne Fremdgeschäftsführungswillen (§ 687 Abs. 1 BGB) | **keine** GoA-Folgen |
-| angemaßte Eigengeschäftsführung | wissentliche Führung eines fremden Geschäfts als eigenes (§ 687 Abs. 2 BGB) | Geschäftsherr **kann** die GoA-Folgen wählen |
+| angemaßte Eigengeschäftsführung | wissentliche Führung eines fremden Geschäfts als eigenes (§ 687 Abs. 2 BGB) | Geschäftsherr **kann** die GoA-Folgen wählen — wählt er sie, schuldet er dem Geschäftsführer Herausgabe nach § 684 Satz 1 BGB (§ 687 Abs. 2 Satz 2 BGB) |
 
 **Das „auch-fremde Geschäft":** Wer eigene Pflichten erfüllt und zugleich objektiv im
 Interessenkreis eines anderen tätig wird, kann ein auch-fremdes Geschäft führen; der
