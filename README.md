@@ -21,7 +21,7 @@ Ein erfundener Vermerk, geprüft mit `/recht-logik:pruefen`:
 
 > „Nach § 9 Abs. 1 des Rahmenvertrags darf die Auftraggeberin kündigen, wenn der Auftragnehmer mit einer Lieferung
 > mehr als 14 Tage in Rückstand ist und eine gesetzte Nachfrist fruchtlos verstrichen ist. Die zum 3. März
-> geschuldete Lieferung traf erst am 25. März ein. Die Kündigung vom 26. März ist daher berechtigt.“
+> geschuldete Lieferung stand am 26. März noch aus. Die Kündigung vom 26. März ist daher berechtigt.“
 
 Das liest sich schlüssig, ist es aber nicht. Der Befund, hier verkürzt:
 
@@ -42,8 +42,8 @@ Findet der Skill nichts, sagt er das ausdrücklich.
 | Trägt meine Auslegung oder Analogie? | [`recht-methodik`](recht-methodik/) | `/recht-methodik:auslegung` |
 | Wer muss was beweisen, und reicht mein Beweisangebot? | [`recht-beweis`](recht-beweis/) | `/recht-beweis:last` |
 | Habe ich eine Anspruchsgrundlage übersehen? | [`recht-anspruch`](recht-anspruch/) | `/recht-anspruch:vollstaendigkeit` |
-| Hat ein Gericht über eine solche Klausel schon entschieden? | [`recht-agb`](recht-agb/) | `/recht-agb:abgleich` |
-| Lässt sich jede Fundstelle auffinden? | [`recht-zitat`](recht-zitat/) | `/recht-zitat:pruefen` |
+| Steht eine solche Klausel im mitgelieferten Register entschiedener Klauseln? | [`recht-agb`](recht-agb/) | `/recht-agb:abgleich` |
+| Reichen meine Angaben, um jede Fundstelle zu finden? | [`recht-zitat`](recht-zitat/) | `/recht-zitat:pruefen` |
 
 Sie müssen keine Kommandos lernen. Es genügt eine Anfrage in eigenen Worten: „Prüfe die Beweisführung in diesem
 Schriftsatz.“
@@ -64,7 +64,9 @@ Schriftsatz.“
 
 </details>
 
-## Worauf Sie sich verlassen können
+## Wie die Skills prüfen
+
+Bei einer freien Frage wählt die KI ihren Prüfweg selbst. Ein Skill gibt ihn vor. Fehler schließt das nicht aus.
 
 - **Kein Fehler um des Fehlers willen.** Ein Befund muss mehrere Proben bestehen, bevor er gemeldet wird. „Nichts zu
   beanstanden“ ist ein normales Ergebnis.
@@ -78,7 +80,24 @@ Schriftsatz.“
 
 ## Installation
 
-Die Skills sind Textdateien: keine Programme, kein Server. Sie können einen einzelnen oder alle acht installieren.
+Skills sind Anleitungen in Textform, nach denen Ihr KI-Assistent arbeitet: keine Programme, kein Server. Voraussetzung
+ist eines der unten genannten Werkzeuge, eingerichtet und mit eigenem Zugang; dafür können beim Anbieter Kosten
+anfallen. Sie können einen einzelnen Skill oder alle acht installieren.
+
+**Ohne Kommandozeile**
+
+1. Oben auf dieser Seite „Code“ und „Download ZIP“ wählen und die Datei entpacken.
+2. Den entpackten Ordner öffnen, bis Sie die Ordner `recht-…` sehen. Diese vollständig, samt `references/`, in den
+   Zielordner Ihres Werkzeugs kopieren. Fehlt er, legen Sie ihn an. `~` steht für Ihren Benutzerordner; für Claude Code
+   unter Windows ist der Zielordner also `C:\Users\Ihr Name\.claude\skills`.
+3. Das Werkzeug neu starten.
+
+| Werkzeug | Zielordner |
+|---|---|
+| Claude Code | `~/.claude/skills/` |
+| Cursor | `~/.cursor/skills/` |
+| Codex | `~/.agents/skills/` |
+| Microsoft Copilot Studio | kein Ordner, Einrichtung Schritt für Schritt unter [`copilot-studio/`](copilot-studio/), ZIP-Dateien beim [aktuellen Release](https://github.com/Eisengallus/recht-skills/releases/latest) |
 
 **Claude Code unter macOS und Linux**
 
@@ -96,19 +115,16 @@ New-Item -ItemType Directory -Force "$HOME\.claude\skills"
 Copy-Item -Recurse -Force recht-skills\recht-* "$HOME\.claude\skills\"
 ```
 
-Danach Claude Code neu starten und einen erfundenen Text prüfen lassen.
+Danach Claude Code neu starten. Für Cursor ersetzen Sie in den Befehlen `.claude` durch `.cursor`, für Codex durch
+`.agents`.
 
-**Ohne Git:** Oben auf dieser Seite „Code“ und „Download ZIP“ wählen, entpacken und die Ordner `recht-…` vollständig
-kopieren, samt `references/`.
-
-| Werkzeug | Zielordner |
-|---|---|
-| Claude Code | `~/.claude/skills/` |
-| Cursor | `~/.cursor/skills/` |
-| Codex | `~/.agents/skills/` |
-| Microsoft Copilot Studio | kein Ordner, Einrichtung Schritt für Schritt unter [`copilot-studio/`](copilot-studio/), ZIP-Dateien beim [aktuellen Release](https://github.com/Eisengallus/recht-skills/releases/latest) |
+**Zum Ausprobieren** legen Sie den Vermerk aus dem [Beispiel](#so-sieht-das-aus) vor, in Claude Code mit
+`/recht-logik:pruefen`, sonst mit der Bitte „Prüfe, ob das Ergebnis aus den Gründen folgt“. Der Bericht sollte die
+fehlende Nachfrist nennen.
 
 ## Einen ganzen Schriftsatz prüfen
+
+Geben Sie die Kommandos einzeln nacheinander ein:
 
 ```
 /recht-grammatik:mehrdeutigkeit → /recht-methodik:auslegung → /recht-beweis:last
@@ -121,8 +137,9 @@ zuletzt die Wirkung auf den Adressaten.
 ## Vertraulichkeit
 
 Die Skills selbst senden nichts. Ihr KI-Assistent überträgt aber jeden Text, den Sie ihm vorlegen, an den Betreiber des
-Sprachmodells. Legen Sie Mandatsunterlagen nur vor, wenn Datenfluss und Auftragsverarbeitung geklärt sind.
-Anonymisieren Sie, oder verwenden Sie Auszüge. Mehr dazu steht in der `README.md` jedes Skills.
+Sprachmodells. Legen Sie Mandatsunterlagen nur vor, wenn Datenfluss, Auftragsverarbeitung und
+Berufsverschwiegenheit (§ 203 StGB, § 43e BRAO) geklärt sind. Sonst verwenden Sie nur vollständig anonymisierte Texte;
+auch ein Auszug kann vertraulich sein. Mehr dazu steht in der `README.md` jedes Skills.
 
 ## Rückmeldungen
 
@@ -133,19 +150,24 @@ Repositorium nicht an.
 
 ## Rechtlicher Rahmen
 
-Die Skills erbringen **keine Rechtsdienstleistung** im Sinne des Rechtsdienstleistungsgesetzes. Sie geben
-keine Auskunft über die Rechtslage, empfehlen kein Vorgehen und ersetzen keine anwaltliche Prüfung. Sie prüfen,
-ob ein Text seine eigenen Schritte offenlegt und ob sie zueinander passen.
+Die Skills erbringen **keine Rechtsdienstleistung** im Sinne des Rechtsdienstleistungsgesetzes und ersetzen keine
+anwaltliche Prüfung. Sie untersuchen den vorgelegten Text und weisen auf Lücken und mögliche Behebungen hin. Ob ein
+Hinweis zutrifft und was daraus folgt, entscheidet eine rechtskundige Person.
 
 Ob der Einsatz unter die KI-Verordnung (Verordnung (EU) 2024/1689) fällt, ist für das konkrete
 Einsatzszenario zu prüfen. Anwendungen in der Rechtspflege können als Hochrisiko einzustufen sein; das ist
 nicht pauschal zu verneinen.
+
+<details>
+<summary>Urheberrecht: Was die Skills übernehmen und was nicht</summary>
 
 Gesetze und Gerichtsentscheidungen im Volltext sind gemeinfrei (§ 5 Abs. 1 UrhG). Leitsätze kommerzieller
 Anbieter, DIN-Normen und Kommentarliteratur sind urheberrechtlich geschützt. Die Skills übernehmen Leitsätze
 nicht und geben Kommentarliteratur nicht wieder. Zulässig sind Paraphrase und Fundstelle. Von DIN-Normen
 nennen sie nur Nummer, Titel, Ausgabestand und Abschnitt. Die Beispiele in den Skills sind frei erfunden. Wo
 ein Register oder eine Referenz eine Entscheidung nennt, ist es eine echte Entscheidung mit Fundstelle.
+
+</details>
 
 ## Lizenz
 
@@ -161,6 +183,11 @@ Herkunft: `recht-grammatik`, `recht-rhetorik` und `recht-logik` gehen auf die MI
 [logika](https://github.com/EvilFreelancer/logika) von Pavel Rykov. Sie sind für das deutsche Recht neu
 geschrieben und enthalten keinen Text der Vorbilder.
 
+<details>
+<summary>Kennzeichen anderer Anbieter</summary>
+
 „Claude“, „Claude Code“, „Anthropic“, „Cursor“, „Codex“, „Microsoft 365 Copilot“ und „Copilot Studio“ sind
 Kennzeichen ihrer jeweiligen Inhaber. Sie werden ausschließlich beschreibend zur Angabe der Kompatibilität
 verwendet. Eine Verbindung, Unterstützung oder Billigung durch die Inhaber besteht nicht.
+
+</details>

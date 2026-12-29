@@ -132,7 +132,7 @@ references/
 
 Der Skill besteht aus Textdateien: keine Programme, keine Server, keine Netzverbindung. Kopieren Sie den
 Ordner `recht-grammatik/` in den Skill-Ordner Ihres Werkzeugs, bei Claude Code nach `~/.claude/skills/`,
-bei Cursor nach `~/.cursor/skills/` und bei Codex nach `~/.codex/skills/`.
+bei Cursor nach `~/.cursor/skills/` und bei Codex nach `~/.agents/skills/`.
 
 Der Ordner enthält `SKILL.md` und `references/`, die Slash-Befehle liegen in `commands/`. Nach dem Neustart
 des Werkzeugs steht der Skill bereit.

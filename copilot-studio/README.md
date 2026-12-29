@@ -1,6 +1,7 @@
 # Eisengallus in Microsoft Copilot Studio
 
-So richten Sie die acht Skills in einem Agenten in Microsoft Copilot Studio ein. Jeder Skill kommt als
+Mit dieser Anleitung entsteht aus den acht Skills ein Agent, der Schriftsätze, Verträge und Gutachten in Microsoft
+Copilot oder Teams auf Schwachstellen prüft: vom Wortlaut über die Beweisführung bis zum Beleg. Jeder Skill kommt als
 ZIP-Datei mit `SKILL.md`, `references/`, `commands/` und `LICENSE`. Programme müssen Sie dafür weder
 installieren noch ausführen.
 
@@ -8,13 +9,25 @@ installieren noch ausführen.
 > Rechtsdienstleistungsgesetzes. Jede Ausgabe ist von einer rechtskundigen Person zu prüfen. Siehe
 > [Rechtlicher Rahmen](../README.md#rechtlicher-rahmen).
 
+## Vor dem Start klären
+
+Klären Sie diese vier Punkte mit den Zuständigen, bevor Sie etwas einrichten.
+
+- **Copilot Credits.** Die Abrechnung ist verbrauchsabhängig: Auch Bauen, Testen und Auswerten können Credits
+  verbrauchen, nicht erst der Betrieb. Klären Sie vorher, wer sie trägt,
+  und setzen Sie eine Obergrenze.
+- **Datenverarbeitung.** Claude-Modelle sind für Mandanten in der EU, der EFTA und dem Vereinigten Königreich ab Werk ausgeschaltet. Klären Sie vor der Freigabe mit Ihrer Administration, wo die Daten verarbeitet werden ([Microsoft Learn](https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor)).
+- **Gespeicherte Dateien:** Copilot Studio speichert angehängte und vom Agenten erzeugte Dateien mit dem Gespräch und
+  löscht sie 28 Tage nach der letzten Aktivität darin
+  ([Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/attachments-overview)).
+  Klären Sie das, bevor Sie Mandatsdaten eingeben.
+- **Nutzerkreis.** Beginnen Sie mit wenigen Personen und erfundenen Texten. Erweitern Sie den Kreis erst, wenn die
+  Ergebnisse überzeugen.
+
 ## Was Sie brauchen
 
 - **Copilot Studio** mit der Möglichkeit, Agenten auf dem **Microsoft Copilot harness** anzulegen. Skills
   lassen sich nur dort hochladen.
-- **Copilot Credits.** Die Abrechnung ist verbrauchsabhängig: Auch Bauen, Testen und Auswerten können Credits
-  verbrauchen, nicht erst der Betrieb. Klären Sie vorher, wer sie trägt,
-  und setzen Sie eine Obergrenze.
 - **Die Dateien aus dem [aktuellen Release](https://github.com/Eisengallus/recht-skills/releases/latest):**
   die acht ZIP-Dateien und `agent-anweisung.md`.
 
@@ -38,11 +51,9 @@ Wählen Sie im Reiter **Build** (Erstellen) in der Liste **Model** ein bestimmte
 **Auto** wählt Copilot Studio das Modell selbst und kann es später wechseln; Ergebnisse sind dann schlechter
 vergleichbar.
 
-Claude-Modelle sind für Mandanten in der EU, der EFTA und dem Vereinigten Königreich ab Werk ausgeschaltet. Klären
-Sie vor der Freigabe mit Ihrer Administration, wo die Daten verarbeitet werden
-([Microsoft Learn](https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor)).
-
 ## Einrichten
+
+Schritt 6 ist freiwillig, alle anderen sind nötig. Die Schritte 4 und 5 schützen Ihre Daten: Lassen Sie sie nicht aus.
 
 Copilot Studio zeigt die Oberfläche je nach Spracheinstellung englisch oder deutsch. Die Schritte nennen die
 englische Bezeichnung und in Klammern die deutsche; „Skills“ heißen in der deutschen Oberfläche je nach Stand
@@ -142,7 +153,14 @@ Vorschläge für **Suggested prompts** (Vorgeschlagene Prompts):
 
 1. Prüfen Sie in den Einstellungen unter **Safety & access** (Sicherheit und Zugriff), dass sich Nutzer mit ihrem
    Microsoft-Konto anmelden müssen. Mit **No authentication** kann jeder den Agenten ohne Anmeldung nutzen.
-2. Testen Sie den Agenten im Reiter **Preview** (Vorschau).
+2. Testen Sie den Agenten im Reiter **Preview** (Vorschau) mit diesem erfundenen Vermerk:
+
+   ```text
+   Prüfe, ob das Ergebnis in diesem Text aus seinen Gründen folgt. Hier ist der Text: Nach § 9 Abs. 1 des Rahmenvertrags darf die Auftraggeberin kündigen, wenn der Auftragnehmer mit einer Lieferung mehr als 14 Tage in Rückstand ist und eine gesetzte Nachfrist fruchtlos verstrichen ist. Die zum 3. März geschuldete Lieferung stand am 26. März noch aus. Die Kündigung vom 26. März ist daher berechtigt.
+   ```
+
+   Vergleichen Sie den Bericht mit dem [Beispiel auf der Startseite](../README.md#so-sieht-das-aus). Fehlt der Hinweis
+   auf die Nachfrist, prüfen Sie, ob `recht-logik` in der Liste der Skills steht.
 3. Wählen Sie oben rechts **Review** (Überprüfen). Dort steht, was das Veröffentlichen verhindert oder beachtet
    werden sollte.
 4. Wählen Sie **Publish** (Veröffentlichen) und legen Sie im Dialog fest, wo der Agent erscheint, etwa in Microsoft
@@ -161,10 +179,6 @@ Bedarf den Modus, etwa „Prüfe die Beweisführung, Modus Last“. Testen Sie z
   [Issue](https://github.com/Eisengallus/recht-skills/issues).
 - **Darstellung:** Läuft ein Bericht trotzdem weit nach rechts, schreiben Sie in die Anfrage „Gib den Bericht ohne
   Tabelle und ohne Codeblock aus“.
-- **Gespeicherte Dateien:** Copilot Studio speichert angehängte und vom Agenten erzeugte Dateien mit dem Gespräch und
-  löscht sie 28 Tage nach der letzten Aktivität darin
-  ([Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/attachments-overview)).
-  Klären Sie das, bevor Sie Mandatsdaten eingeben.
 - **Lange Anhänge:** Prüfen Sie, ob der Agent einen langen Schriftsatz ganz gelesen hat, etwa mit einer Frage
   nach dem letzten Abschnitt.
 

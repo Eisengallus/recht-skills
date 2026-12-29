@@ -132,7 +132,7 @@ Ein erfundener Auszug aus einem Vermerk, vorgelegt mit `/recht-logik:pruefen`:
 
 > „Nach § 9 Abs. 1 des Rahmenvertrags darf die Auftraggeberin kündigen, wenn der Auftragnehmer mit einer Lieferung
 > mehr als 14 Tage in Rückstand ist und eine gesetzte Nachfrist fruchtlos verstrichen ist. Die zum 3. März
-> geschuldete Lieferung traf erst am 25. März ein. Die Kündigung vom 26. März ist daher berechtigt.“
+> geschuldete Lieferung stand am 26. März noch aus. Die Kündigung vom 26. März ist daher berechtigt.“
 
 Der Bericht ist etwa so aufgebaut (Skizze des Formats, nicht der Wortlaut einer tatsächlichen Ausgabe):
 
