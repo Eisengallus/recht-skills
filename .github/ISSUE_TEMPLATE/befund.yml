@@ -1,0 +1,62 @@
+name: Falscher oder fehlender Befund
+description: Ein Skill hat etwas übersehen, zu Unrecht beanstandet oder rechtlich falsch dargestellt.
+title: "Befund: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke, dass Sie sich die Zeit nehmen. Ihr Beispiel hilft, den Skill für alle zu verbessern. Oft genügen ein oder zwei Sätze.
+
+        **Diese Seite ist öffentlich.** Bitte nur erfundene oder vollständig anonymisierte Texte einfügen.
+  - type: dropdown
+    id: art
+    attributes:
+      label: Worum geht es?
+      options:
+        - Der Skill hat einen Fehler übersehen
+        - Der Skill beanstandet etwas, das in Ordnung ist
+        - Eine Aussage zu Gesetz oder Rechtsprechung stimmt nicht
+    validations:
+      required: true
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Welcher Skill?
+      description: Freiwillig.
+      options:
+        - recht-grammatik
+        - recht-logik
+        - recht-rhetorik
+        - recht-methodik
+        - recht-beweis
+        - recht-anspruch
+        - recht-agb
+        - recht-zitat
+        - mehrere oder unklar
+  - type: textarea
+    id: text
+    attributes:
+      label: Textstelle
+      description: Der Satz oder Absatz, um den es geht. Ein nachgebildetes Beispiel ist genauso gut.
+      placeholder: "Beispiel: „Der Auftragnehmer haftet nur für Vorsatz und grobe Fahrlässigkeit.“"
+    validations:
+      required: true
+  - type: textarea
+    id: erwartung
+    attributes:
+      label: Was hätte der Skill sagen sollen?
+      description: Ein Satz reicht. Eine Fundstelle hilft, ist aber nicht nötig.
+    validations:
+      required: true
+  - type: textarea
+    id: antwort
+    attributes:
+      label: Antwort des Skills
+      description: Freiwillig. Der Teil, um den es geht, genügt. Gern auch Programm und Aufruf, zum Beispiel „Claude Code, /recht-agb:abgleich“.
+  - type: checkboxes
+    id: vertraulichkeit
+    attributes:
+      label: Vertraulichkeit
+      options:
+        - label: Mein Text enthält keine Mandats-, Geschäfts- oder personenbezogenen Daten.
+          required: true

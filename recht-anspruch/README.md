@@ -149,6 +149,10 @@ Prüfauftrag des Textes.
 Was in die Zuständigkeit eines Nachbarskills fällt, gibt der Skill per Flag ab und schließt dann mit einer
 Übergabezeile. Die Regel dazu steht in der `SKILL.md`.
 
+Etwas übersehen oder zu Unrecht beanstandet?
+[Schicken Sie ein kurzes Beispiel](https://github.com/Eisengallus/recht-skills/issues/new/choose), bitte nur mit
+erfundenem oder vollständig anonymisiertem Text.
+
 ## Vertraulichkeit
 
 Der Skill wiederholt identifizierende Angaben nicht ohne Not. Die Regel steht in der `SKILL.md` unter „Form

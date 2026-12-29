@@ -1,0 +1,28 @@
+name: Frage, Vorschlag oder Installation
+description: Etwas funktioniert nicht, fehlt Ihnen oder ist unklar.
+title: "Frage: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Schreiben Sie einfach, was Sie brauchen. Fragen zu einem konkreten Rechtsfall können hier nicht beantwortet werden.
+
+        **Diese Seite ist öffentlich.** Bitte keine Mandats-, Geschäfts- oder personenbezogenen Daten einfügen, auch nicht auf Bildschirmfotos.
+  - type: textarea
+    id: anliegen
+    attributes:
+      label: Ihr Anliegen
+      placeholder: "Was möchten Sie erreichen, und was passiert stattdessen?"
+    validations:
+      required: true
+  - type: dropdown
+    id: programm
+    attributes:
+      label: Womit arbeiten Sie?
+      description: Freiwillig.
+      options:
+        - Claude Code
+        - Microsoft Copilot Studio
+        - Cursor
+        - Codex
+        - anderes Programm

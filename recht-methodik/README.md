@@ -155,6 +155,10 @@ dem Vorlauf übernommen“ auf, prüft ihn nicht erneut und zählt ihn nicht als
 er unter „Zur Übergabe“, was in die Zuständigkeit eines Nachbarskills fällt: Hinter dem Pflichtblock steht eine
 Übergabezeile (Skill · Modus · Fundstelle — Befund). Die Regel dazu steht in der `SKILL.md`.
 
+Etwas übersehen oder zu Unrecht beanstandet?
+[Schicken Sie ein kurzes Beispiel](https://github.com/Eisengallus/recht-skills/issues/new/choose), bitte nur mit
+erfundenem oder vollständig anonymisiertem Text.
+
 ## Vertraulichkeit
 
 Der Skill wiederholt identifizierende Angaben nicht ohne Not. Aus dem geprüften Text zitiert er nur so viel,

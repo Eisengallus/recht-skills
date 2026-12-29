@@ -1,1 +1,8 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Installation und erste Schritte
+    url: https://github.com/Eisengallus/recht-skills#readme
+    about: Anleitung für alle unterstützten Programme
+  - name: Einrichtung in Microsoft Copilot Studio
+    url: https://github.com/Eisengallus/recht-skills/tree/main/copilot-studio#readme
+    about: Anleitung Schritt für Schritt

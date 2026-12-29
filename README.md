@@ -143,10 +143,10 @@ auch ein Auszug kann vertraulich sein. Mehr dazu steht in der `README.md` jedes 
 
 ## Rückmeldungen
 
-Hat ein Skill etwas übersehen oder zu Unrecht beanstandet? Melden Sie es als
-[Issue](https://github.com/Eisengallus/recht-skills/issues), mit dem geprüften Text, dem Kommando und der Antwort.
-Issues sind öffentlich: Verwenden Sie nur erfundene oder vollständig anonymisierte Texte. Pull Requests nimmt dieses
-Repositorium nicht an.
+Hat ein Skill etwas übersehen oder zu Unrecht beanstandet?
+[Schicken Sie ein kurzes Beispiel](https://github.com/Eisengallus/recht-skills/issues/new/choose), zwei Sätze genügen.
+Auch Fragen und Vorschläge sind willkommen. Alle Meldungen sind öffentlich: Verwenden Sie nur erfundene oder vollständig
+anonymisierte Texte. Pull Requests nimmt dieses Repositorium nicht an.
 
 ## Rechtlicher Rahmen
 

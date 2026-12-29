@@ -167,6 +167,10 @@ Was in die Zuständigkeit eines Nachbarskills fällt, sammelt der Skill unter �
 Pflichtblock steht eine Übergabezeile (Skill · Modus · Fundstelle — Befund). Die Regel dazu steht in der
 `SKILL.md`.
 
+Etwas übersehen oder zu Unrecht beanstandet?
+[Schicken Sie ein kurzes Beispiel](https://github.com/Eisengallus/recht-skills/issues/new/choose), bitte nur mit
+erfundenem oder vollständig anonymisiertem Text.
+
 ## Vertraulichkeit
 
 Der Skill wiederholt identifizierende Angaben nicht ohne Not. Namen der Vertragsparteien, Anschriften und
